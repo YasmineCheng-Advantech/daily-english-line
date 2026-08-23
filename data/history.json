@@ -6972,5 +6972,70 @@
     "example_rom": "dung day",
     "example_zh": "站這裡",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-08-23",
+    "pushed_at": "2026-08-23 09:58:03.377256",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "distraction",
+    "pos": "n.",
+    "meaning": "分心",
+    "example": "Phone notifications are a common distraction during discussions.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "distraction"
+  },
+  {
+    "date": "2026-08-23",
+    "pushed_at": "2026-08-23 09:58:03.377256",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "interruption",
+    "pos": "n.",
+    "meaning": "打斷",
+    "example": "The call was full of interruptions from background noise.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "distraction"
+  },
+  {
+    "date": "2026-08-23",
+    "pushed_at": "2026-08-23 09:58:03.377256",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "liaise",
+    "pos": "v.",
+    "meaning": "聯繫；協調",
+    "example": "She liaises with vendors to confirm delivery schedules.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "distraction"
+  },
+  {
+    "date": "2026-08-23",
+    "pushed_at": "2026-08-23 09:58:03.377256",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "succinct",
+    "pos": "adj.",
+    "meaning": "簡明扼要的",
+    "example": "The report was succinct yet covered all key points.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "distraction"
+  },
+  {
+    "date": "2026-08-23",
+    "pushed_at": "2026-08-23 09:58:03.377256",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "coherent",
+    "pos": "adj.",
+    "meaning": "連貫的",
+    "example": "The proposal presented a coherent growth strategy.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "distraction"
   }
 ]
