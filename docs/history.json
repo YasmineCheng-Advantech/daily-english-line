@@ -7127,5 +7127,70 @@
     "example_rom": "zao buoi toy chi",
     "example_zh": "晚安（對女性）",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-08-24",
+    "pushed_at": "2026-08-24 09:55:51.267317",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "reshoring",
+    "pos": "n.",
+    "meaning": "回岸生產",
+    "example": "Reshoring brought manufacturing jobs back home.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "reshoring"
+  },
+  {
+    "date": "2026-08-24",
+    "pushed_at": "2026-08-24 09:55:51.267317",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "offshoring",
+    "pos": "n.",
+    "meaning": "海外外包",
+    "example": "Offshoring production cut labor costs significantly.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "reshoring"
+  },
+  {
+    "date": "2026-08-24",
+    "pushed_at": "2026-08-24 09:55:51.267317",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "freight",
+    "pos": "n.",
+    "meaning": "貨運",
+    "example": "Rising freight costs squeezed profit margins.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "reshoring"
+  },
+  {
+    "date": "2026-08-24",
+    "pushed_at": "2026-08-24 09:55:51.267317",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "supply chain",
+    "pos": "phr.",
+    "meaning": "供應鏈",
+    "example": "The pandemic exposed weaknesses in the global supply chain.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "reshoring"
+  },
+  {
+    "date": "2026-08-24",
+    "pushed_at": "2026-08-24 09:55:51.267317",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "lead time",
+    "pos": "phr.",
+    "meaning": "前置時間",
+    "example": "Longer lead times delayed the product launch.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "reshoring"
   }
 ]
