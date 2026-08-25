@@ -7282,5 +7282,70 @@
     "example_rom": "khong sao dau",
     "example_zh": "沒關係啦",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-08-25",
+    "pushed_at": "2026-08-25 09:50:20.225046",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "brand equity",
+    "pos": "phr.",
+    "meaning": "品牌價值",
+    "example": "Decades of consistent quality built strong brand equity.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-08-25",
+    "pushed_at": "2026-08-25 09:50:20.225046",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "target demographic",
+    "pos": "phr.",
+    "meaning": "目標客群",
+    "example": "The campaign was tailored to a younger target demographic.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-08-25",
+    "pushed_at": "2026-08-25 09:50:20.225046",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "outreach",
+    "pos": "n.",
+    "meaning": "推廣接觸",
+    "example": "The team launched an outreach program to attract new clients.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-08-25",
+    "pushed_at": "2026-08-25 09:50:20.225046",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "niche",
+    "pos": "n.",
+    "meaning": "利基市場",
+    "example": "The company found success by targeting a profitable niche.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-08-25",
+    "pushed_at": "2026-08-25 09:50:20.225046",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "viral",
+    "pos": "adj.",
+    "meaning": "病毒式的",
+    "example": "The video campaign went viral within days of launch.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
   }
 ]
