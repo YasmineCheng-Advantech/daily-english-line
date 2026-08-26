@@ -7437,5 +7437,70 @@
     "example_rom": "zao nay the nao",
     "example_zh": "最近怎樣？",
     "grammar_point": "dạo này=最近"
+  },
+  {
+    "date": "2026-08-26",
+    "pushed_at": "2026-08-26 09:56:19.324866",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "accountable",
+    "pos": "adj.",
+    "meaning": "負責任的",
+    "example": "Managers are held accountable for their team's results.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-08-26",
+    "pushed_at": "2026-08-26 09:56:19.324866",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "scalable",
+    "pos": "adj.",
+    "meaning": "可擴展的",
+    "example": "Investors favored the startup's scalable business model.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-08-26",
+    "pushed_at": "2026-08-26 09:56:19.324866",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "long-term viability",
+    "pos": "phr.",
+    "meaning": "長期可行性",
+    "example": "Analysts questioned the long-term viability of the business model.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-08-26",
+    "pushed_at": "2026-08-26 09:56:19.324866",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "culpable",
+    "pos": "adj.",
+    "meaning": "應負責的",
+    "example": "The audit found the manager culpable for the error.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-08-26",
+    "pushed_at": "2026-08-26 09:56:19.324866",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "non-negotiable",
+    "pos": "adj.",
+    "meaning": "不可協商的",
+    "example": "The delivery date was non-negotiable for the client.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
   }
 ]
