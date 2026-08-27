@@ -7592,5 +7592,70 @@
     "example_rom": "cho toi ka fe sua da",
     "example_zh": "給我冰煉乳咖啡。",
     "grammar_point": "đá=冰塊，放最後"
+  },
+  {
+    "date": "2026-08-27",
+    "pushed_at": "2026-08-27 17:43:13.783355",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "motivate",
+    "pos": "v.",
+    "meaning": "激勵",
+    "example": "Bonuses alone rarely motivate employees long term.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "motivate"
+  },
+  {
+    "date": "2026-08-27",
+    "pushed_at": "2026-08-27 17:43:13.783355",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "inspire",
+    "pos": "v.",
+    "meaning": "激勵;啟發",
+    "example": "A good leader inspires the whole team to excel.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "motivate"
+  },
+  {
+    "date": "2026-08-27",
+    "pushed_at": "2026-08-27 17:43:13.783355",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "drive",
+    "pos": "n.",
+    "meaning": "幹勁;驅動力",
+    "example": "His drive to succeed impressed the whole board.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "motivate"
+  },
+  {
+    "date": "2026-08-27",
+    "pushed_at": "2026-08-27 17:43:13.783355",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "galvanize",
+    "pos": "v.",
+    "meaning": "激勵；鼓舞",
+    "example": "The speech galvanized the team ahead of the product launch.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "motivate"
+  },
+  {
+    "date": "2026-08-27",
+    "pushed_at": "2026-08-27 17:43:13.783355",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "foster",
+    "pos": "v.",
+    "meaning": "培養；促進",
+    "example": "Leadership training aims to foster collaboration across teams.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "motivate"
   }
 ]
