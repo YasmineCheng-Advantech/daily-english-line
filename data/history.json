@@ -7747,5 +7747,70 @@
     "example_rom": "duoc zoi",
     "example_zh": "可以了",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-08-28",
+    "pushed_at": "2026-08-28 19:19:59.913328",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "unresponsive",
+    "pos": "adj.",
+    "meaning": "不回應的",
+    "example": "The vendor remained unresponsive despite several messages.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "unresponsive"
+  },
+  {
+    "date": "2026-08-28",
+    "pushed_at": "2026-08-28 19:19:59.913328",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "responsive",
+    "pos": "adj.",
+    "meaning": "反應迅速的",
+    "example": "A responsive support team keeps customers satisfied.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "unresponsive"
+  },
+  {
+    "date": "2026-08-28",
+    "pushed_at": "2026-08-28 19:19:59.913328",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "rebuttal",
+    "pos": "n.",
+    "meaning": "反駁",
+    "example": "The legal team prepared a rebuttal to the claims.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "unresponsive"
+  },
+  {
+    "date": "2026-08-28",
+    "pushed_at": "2026-08-28 19:19:59.913328",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "paraphrase",
+    "pos": "v.",
+    "meaning": "改述",
+    "example": "He paraphrased the client's concerns to confirm understanding.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "unresponsive"
+  },
+  {
+    "date": "2026-08-28",
+    "pushed_at": "2026-08-28 19:19:59.913328",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "digress",
+    "pos": "v.",
+    "meaning": "離題",
+    "example": "Please don't digress from the meeting agenda.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "unresponsive"
   }
 ]
