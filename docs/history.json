@@ -7902,5 +7902,70 @@
     "example_rom": "an o nha hang",
     "example_zh": "在餐廳吃。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-08-29",
+    "pushed_at": "2026-08-29 15:01:08.480371",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "testimonial",
+    "pos": "n.",
+    "meaning": "客戶見證",
+    "example": "Customer testimonials were featured prominently on the site.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-08-29",
+    "pushed_at": "2026-08-29 15:01:08.480371",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "loyalty program",
+    "pos": "phr.",
+    "meaning": "忠誠度計畫",
+    "example": "The loyalty program rewards frequent shoppers with discounts.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-08-29",
+    "pushed_at": "2026-08-29 15:01:08.480371",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "click-through rate",
+    "pos": "phr.",
+    "meaning": "點閱率",
+    "example": "A compelling headline can raise the click-through rate.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-08-29",
+    "pushed_at": "2026-08-29 15:01:08.480371",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "brand awareness",
+    "pos": "phr.",
+    "meaning": "品牌知名度",
+    "example": "The campaign was designed to increase brand awareness.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-08-29",
+    "pushed_at": "2026-08-29 15:01:08.480371",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "promotional",
+    "pos": "adj.",
+    "meaning": "促銷的",
+    "example": "Promotional pricing drove a spike in holiday sales.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
   }
 ]
