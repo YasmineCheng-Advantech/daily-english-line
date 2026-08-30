@@ -8057,5 +8057,70 @@
     "example_rom": "khong duoc dau",
     "example_zh": "不行喔",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-08-30",
+    "pushed_at": "2026-08-30 13:20:54.971538",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "recruitment",
+    "pos": "n.",
+    "meaning": "招募",
+    "example": "The recruitment drive targeted recent graduates.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-08-30",
+    "pushed_at": "2026-08-30 13:20:54.971538",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "shipment",
+    "pos": "n.",
+    "meaning": "裝運；貨物",
+    "example": "The shipment was delayed due to customs inspection.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-08-30",
+    "pushed_at": "2026-08-30 13:20:54.971538",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "infringement",
+    "pos": "n.",
+    "meaning": "侵權",
+    "example": "The lawsuit alleged patent infringement.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-08-30",
+    "pushed_at": "2026-08-30 13:20:54.971538",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "settlement",
+    "pos": "n.",
+    "meaning": "和解",
+    "example": "Both parties reached a settlement outside of court.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-08-30",
+    "pushed_at": "2026-08-30 13:20:54.971538",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "indictment",
+    "pos": "n.",
+    "meaning": "起訴",
+    "example": "The indictment accused the firm of fraud.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
   }
 ]
