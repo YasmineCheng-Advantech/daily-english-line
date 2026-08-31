@@ -8212,5 +8212,70 @@
     "example_rom": "moi mat",
     "example_zh": "眼睛痠。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-08-31",
+    "pushed_at": "2026-08-31 13:29:36.632065",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overview",
+    "pos": "n.",
+    "meaning": "概觀",
+    "example": "She started with a brief overview before covering the details.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "overview"
+  },
+  {
+    "date": "2026-08-31",
+    "pushed_at": "2026-08-31 13:29:36.632065",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "summary",
+    "pos": "n.",
+    "meaning": "摘要",
+    "example": "The report ends with a short summary of key findings.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "overview"
+  },
+  {
+    "date": "2026-08-31",
+    "pushed_at": "2026-08-31 13:29:36.632065",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "outline",
+    "pos": "n.",
+    "meaning": "大綱",
+    "example": "She followed a clear outline to keep the talk organized.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "overview"
+  },
+  {
+    "date": "2026-08-31",
+    "pushed_at": "2026-08-31 13:29:36.632065",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "rhetorical",
+    "pos": "adj.",
+    "meaning": "修辭的",
+    "example": "The question was rhetorical, not meant to be answered.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "overview"
+  },
+  {
+    "date": "2026-08-31",
+    "pushed_at": "2026-08-31 13:29:36.632065",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "compelling",
+    "pos": "adj.",
+    "meaning": "引人入勝的",
+    "example": "The presentation made a compelling case for investment.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "overview"
   }
 ]
