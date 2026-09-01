@@ -8367,5 +8367,70 @@
     "example_rom": "ban khwe khong",
     "example_zh": "你好嗎？",
     "grammar_point": "形容詞+không? = 是不是…？疑問句型"
+  },
+  {
+    "date": "2026-09-01",
+    "pushed_at": "2026-09-01 08:34:53.105554",
+    "trigger": "manual",
+    "lang": "en",
+    "word": "intangible",
+    "pos": "adj.",
+    "meaning": "無形的",
+    "example": "Patents are recorded as intangible assets.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "intangible"
+  },
+  {
+    "date": "2026-09-01",
+    "pushed_at": "2026-09-01 08:34:53.105554",
+    "trigger": "manual",
+    "lang": "en",
+    "word": "tangible",
+    "pos": "adj.",
+    "meaning": "有形的",
+    "example": "Machinery is a tangible asset on the balance sheet.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "intangible"
+  },
+  {
+    "date": "2026-09-01",
+    "pushed_at": "2026-09-01 08:34:53.105554",
+    "trigger": "manual",
+    "lang": "en",
+    "word": "amortize",
+    "pos": "v.",
+    "meaning": "分期攤銷",
+    "example": "The firm will amortize the software cost over five years.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "intangible"
+  },
+  {
+    "date": "2026-09-01",
+    "pushed_at": "2026-09-01 08:34:53.105554",
+    "trigger": "manual",
+    "lang": "en",
+    "word": "ledger",
+    "pos": "n.",
+    "meaning": "分類帳",
+    "example": "All transactions are recorded in the general ledger.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "intangible"
+  },
+  {
+    "date": "2026-09-01",
+    "pushed_at": "2026-09-01 08:34:53.105554",
+    "trigger": "manual",
+    "lang": "en",
+    "word": "overhead",
+    "pos": "n.",
+    "meaning": "營運成本",
+    "example": "Cutting overhead helped improve the company's profit margin.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "intangible"
   }
 ]
