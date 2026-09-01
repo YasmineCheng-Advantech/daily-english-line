@@ -8432,5 +8432,70 @@
     "source": "bank",
     "cluster_mode": "antonym",
     "cluster_key": "intangible"
+  },
+  {
+    "date": "2026-09-01",
+    "pushed_at": "2026-09-01 13:03:33.298140",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "photolithography",
+    "pos": "n.",
+    "meaning": "光刻",
+    "example": "Photolithography defines the circuit pattern on the wafer.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "semiconductor"
+  },
+  {
+    "date": "2026-09-01",
+    "pushed_at": "2026-09-01 13:03:33.298140",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "etching",
+    "pos": "n.",
+    "meaning": "蝕刻",
+    "example": "Dry etching was used to remove the unwanted layer.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "semiconductor"
+  },
+  {
+    "date": "2026-09-01",
+    "pushed_at": "2026-09-01 13:03:33.298140",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "deposition",
+    "pos": "n.",
+    "meaning": "沉積",
+    "example": "Thin-film deposition must be tightly controlled.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "semiconductor"
+  },
+  {
+    "date": "2026-09-01",
+    "pushed_at": "2026-09-01 13:03:33.298140",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "implantation",
+    "pos": "n.",
+    "meaning": "離子佈植",
+    "example": "Ion implantation changed the electrical properties of the layer.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "semiconductor"
+  },
+  {
+    "date": "2026-09-01",
+    "pushed_at": "2026-09-01 13:03:33.298140",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "doping",
+    "pos": "n.",
+    "meaning": "摻雜",
+    "example": "Doping is used to control conductivity in the material.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "semiconductor"
   }
 ]
