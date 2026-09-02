@@ -8587,5 +8587,70 @@
     "example_rom": "cha tien man",
     "example_zh": "付現金。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-02",
+    "pushed_at": "2026-09-02 12:28:46.293118",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "present value",
+    "pos": "n.",
+    "meaning": "現值",
+    "example": "The present value of future cash flows was calculated.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pre- (事前)"
+  },
+  {
+    "date": "2026-09-02",
+    "pushed_at": "2026-09-02 12:28:46.293118",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "prepaid expense",
+    "pos": "n.",
+    "meaning": "預付費用",
+    "example": "Prepaid rent is recorded as an asset until used.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pre- (事前)"
+  },
+  {
+    "date": "2026-09-02",
+    "pushed_at": "2026-09-02 12:28:46.293118",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "prepayment",
+    "pos": "n.",
+    "meaning": "預付款",
+    "example": "The prepayment covers rent for the next six months.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pre- (事前)"
+  },
+  {
+    "date": "2026-09-02",
+    "pushed_at": "2026-09-02 12:28:46.293118",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "presumption",
+    "pos": "n.",
+    "meaning": "推定；假設",
+    "example": "His presumption that the deal was done turned out to be wrong.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pre- (事前)"
+  },
+  {
+    "date": "2026-09-02",
+    "pushed_at": "2026-09-02 12:28:46.293118",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "preemptive",
+    "pos": "adj.",
+    "meaning": "先發制人的",
+    "example": "The company took preemptive action to avoid a shortage.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pre- (事前)"
   }
 ]
