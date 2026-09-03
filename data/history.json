@@ -8742,5 +8742,70 @@
     "example_rom": "ko ay la zao vien",
     "example_zh": "她是老師。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-03",
+    "pushed_at": "2026-09-03 12:21:06.440730",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "oversee",
+    "pos": "v.",
+    "meaning": "監督",
+    "example": "She was hired to oversee the entire production process.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "oversee"
+  },
+  {
+    "date": "2026-09-03",
+    "pushed_at": "2026-09-03 12:21:06.440730",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "supervise",
+    "pos": "v.",
+    "meaning": "監督;督導",
+    "example": "He supervises a team of ten engineers.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "oversee"
+  },
+  {
+    "date": "2026-09-03",
+    "pushed_at": "2026-09-03 12:21:06.440730",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "task force",
+    "pos": "phr.",
+    "meaning": "專案小組",
+    "example": "A task force was assembled to address the supply crisis.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "oversee"
+  },
+  {
+    "date": "2026-09-03",
+    "pushed_at": "2026-09-03 12:21:06.440730",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "hands-on",
+    "pos": "adj.",
+    "meaning": "親力親為的",
+    "example": "Her hands-on management style earned employee trust.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "oversee"
+  },
+  {
+    "date": "2026-09-03",
+    "pushed_at": "2026-09-03 12:21:06.440730",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "executive",
+    "pos": "n.",
+    "meaning": "高階主管",
+    "example": "The executive team approved the expansion plan.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "oversee"
   }
 ]
