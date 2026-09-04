@@ -8897,5 +8897,70 @@
     "example_rom": "nuoc mia mat",
     "example_zh": "甘蔗汁清涼",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-04",
+    "pushed_at": "2026-09-04 12:27:52.711664",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "understaffed",
+    "pos": "adj.",
+    "meaning": "人力不足的",
+    "example": "The department was understaffed during peak season.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "understaffed"
+  },
+  {
+    "date": "2026-09-04",
+    "pushed_at": "2026-09-04 12:27:52.711664",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overstaffed",
+    "pos": "adj.",
+    "meaning": "人力過剩的",
+    "example": "The morning shift was overstaffed compared to demand.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "understaffed"
+  },
+  {
+    "date": "2026-09-04",
+    "pushed_at": "2026-09-04 12:27:52.711664",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "outsource",
+    "pos": "v.",
+    "meaning": "外包",
+    "example": "The firm decided to outsource its customer support.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "understaffed"
+  },
+  {
+    "date": "2026-09-04",
+    "pushed_at": "2026-09-04 12:27:52.711664",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "contingency",
+    "pos": "n.",
+    "meaning": "應變計畫",
+    "example": "A contingency plan was prepared for supply disruptions.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "understaffed"
+  },
+  {
+    "date": "2026-09-04",
+    "pushed_at": "2026-09-04 12:27:52.711664",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "bottleneck",
+    "pos": "n.",
+    "meaning": "瓶頸",
+    "example": "The approval process became a major bottleneck.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "understaffed"
   }
 ]
