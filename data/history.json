@@ -9052,5 +9052,70 @@
     "example_rom": "mau zi",
     "example_zh": "什麼顏色？",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-05",
+    "pushed_at": "2026-09-05 12:22:41.244130",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "bureaucracy",
+    "pos": "n.",
+    "meaning": "官僚體制",
+    "example": "Reformers criticized the slow-moving bureaucracy.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-09-05",
+    "pushed_at": "2026-09-05 12:22:41.244130",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "hegemony",
+    "pos": "n.",
+    "meaning": "霸權",
+    "example": "The rise of new powers challenges the old hegemony.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-09-05",
+    "pushed_at": "2026-09-05 12:22:41.244130",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "secession",
+    "pos": "n.",
+    "meaning": "脫離、分離",
+    "example": "Several states threatened secession from the union.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-09-05",
+    "pushed_at": "2026-09-05 12:22:41.244130",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "clemency",
+    "pos": "n.",
+    "meaning": "寬大、赦免",
+    "example": "The governor granted clemency to the aging prisoner.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-09-05",
+    "pushed_at": "2026-09-05 12:22:41.244130",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "amnesty",
+    "pos": "n.",
+    "meaning": "大赦",
+    "example": "The government offered amnesty to political exiles.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
   }
 ]
