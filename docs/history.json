@@ -9117,5 +9117,70 @@
     "source": "bank",
     "cluster_mode": "theme",
     "cluster_key": "politics"
+  },
+  {
+    "date": "2026-09-06",
+    "pushed_at": "2026-09-06 12:34:03.885995",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "repossession",
+    "pos": "n.",
+    "meaning": "收回",
+    "example": "Repossession is a last resort for lenders.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-09-06",
+    "pushed_at": "2026-09-06 12:34:03.885995",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "return on investment",
+    "pos": "n.",
+    "meaning": "投資報酬率",
+    "example": "The campaign generated a strong return on investment.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-09-06",
+    "pushed_at": "2026-09-06 12:34:03.885995",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "remittance",
+    "pos": "n.",
+    "meaning": "匯款",
+    "example": "Migrant workers send remittances to their families.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-09-06",
+    "pushed_at": "2026-09-06 12:34:03.885995",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "retained earnings",
+    "pos": "n.",
+    "meaning": "保留盈餘",
+    "example": "Retained earnings increased after a profitable year.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-09-06",
+    "pushed_at": "2026-09-06 12:34:03.885995",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "residual value",
+    "pos": "n.",
+    "meaning": "剩餘價值",
+    "example": "The lease specifies a residual value at expiration.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
   }
 ]
