@@ -9272,5 +9272,70 @@
     "example_rom": "toi chi sem thoi",
     "example_zh": "我只是看看。",
     "grammar_point": "chỉ...thôi=只是…而已"
+  },
+  {
+    "date": "2026-09-07",
+    "pushed_at": "2026-09-07 12:35:33.544673",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "powder keg",
+    "pos": "phr.",
+    "meaning": "火藥桶（局勢危險）",
+    "example": "Analysts warned the fragile truce could turn the region into a powder keg.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "powder keg"
+  },
+  {
+    "date": "2026-09-07",
+    "pushed_at": "2026-09-07 12:35:33.544673",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "tinderbox",
+    "pos": "n.",
+    "meaning": "一觸即發的地區/情勢",
+    "example": "The disputed border region has long been a tinderbox of ethnic tension.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "powder keg"
+  },
+  {
+    "date": "2026-09-07",
+    "pushed_at": "2026-09-07 12:35:33.544673",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "unprecedented",
+    "pos": "adj.",
+    "meaning": "前所未有的",
+    "example": "The wildfire caused unprecedented damage to the region's infrastructure.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "powder keg"
+  },
+  {
+    "date": "2026-09-07",
+    "pushed_at": "2026-09-07 12:35:33.544673",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "allegation",
+    "pos": "n.",
+    "meaning": "指控",
+    "example": "The senator denied the allegations of misconduct.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "powder keg"
+  },
+  {
+    "date": "2026-09-07",
+    "pushed_at": "2026-09-07 12:35:33.544673",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "aftermath",
+    "pos": "n.",
+    "meaning": "餘波;後果",
+    "example": "Rescue teams worked around the clock in the aftermath of the earthquake.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "powder keg"
   }
 ]
