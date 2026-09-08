@@ -9427,5 +9427,70 @@
     "example_rom": "sin loi anh",
     "example_zh": "不好意思哥。",
     "grammar_point": "也可用來叫住陌生人"
+  },
+  {
+    "date": "2026-09-08",
+    "pushed_at": "2026-09-08 12:31:24.105721",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "trustworthy",
+    "pos": "adj.",
+    "meaning": "值得信賴的",
+    "example": "A trustworthy brand keeps customers coming back.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "trustworthy"
+  },
+  {
+    "date": "2026-09-08",
+    "pushed_at": "2026-09-08 12:31:24.105721",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "unreliable",
+    "pos": "adj.",
+    "meaning": "不可靠的",
+    "example": "An unreliable delivery service frustrates customers.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "trustworthy"
+  },
+  {
+    "date": "2026-09-08",
+    "pushed_at": "2026-09-08 12:31:24.105721",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "word-of-mouth",
+    "pos": "phr.",
+    "meaning": "口碑",
+    "example": "Word-of-mouth referrals remain a powerful sales driver.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "trustworthy"
+  },
+  {
+    "date": "2026-09-08",
+    "pushed_at": "2026-09-08 12:31:24.105721",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "value proposition",
+    "pos": "phr.",
+    "meaning": "價值主張",
+    "example": "A clear value proposition sets the product apart.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "trustworthy"
+  },
+  {
+    "date": "2026-09-08",
+    "pushed_at": "2026-09-08 12:31:24.105721",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "affiliate marketing",
+    "pos": "phr.",
+    "meaning": "聯盟行銷",
+    "example": "Affiliate marketing drives a significant share of online sales.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "trustworthy"
   }
 ]
