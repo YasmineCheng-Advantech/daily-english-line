@@ -9582,5 +9582,70 @@
     "example_rom": "dat fong zoi",
     "example_zh": "已訂房",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-09",
+    "pushed_at": "2026-09-09 12:37:31.914543",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "deliberate",
+    "pos": "adj.",
+    "meaning": "深思熟慮的",
+    "example": "The decision was deliberate and carefully researched.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "communication"
+  },
+  {
+    "date": "2026-09-09",
+    "pushed_at": "2026-09-09 12:37:31.914543",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "candid",
+    "pos": "adj.",
+    "meaning": "坦率的",
+    "example": "The manager gave candid feedback on the proposal.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "communication"
+  },
+  {
+    "date": "2026-09-09",
+    "pushed_at": "2026-09-09 12:37:31.914543",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "ambiguous",
+    "pos": "adj.",
+    "meaning": "模糊不清的",
+    "example": "The ambiguous wording in the contract caused confusion.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "communication"
+  },
+  {
+    "date": "2026-09-09",
+    "pushed_at": "2026-09-09 12:37:31.914543",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "constructive feedback",
+    "pos": "phr.",
+    "meaning": "建設性回饋",
+    "example": "Managers should give constructive feedback regularly.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "communication"
+  },
+  {
+    "date": "2026-09-09",
+    "pushed_at": "2026-09-09 12:37:31.914543",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "active listening",
+    "pos": "phr.",
+    "meaning": "主動傾聽",
+    "example": "Active listening improves client relationships.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "communication"
   }
 ]
