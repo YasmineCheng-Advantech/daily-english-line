@@ -9737,5 +9737,70 @@
     "example_rom": "toy nho",
     "example_zh": "我記得",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-10",
+    "pushed_at": "2026-09-10 12:37:40.352334",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "receivership",
+    "pos": "n.",
+    "meaning": "破產管理",
+    "example": "The retailer was placed into receivership.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-09-10",
+    "pushed_at": "2026-09-10 12:37:40.352334",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "receiver",
+    "pos": "n.",
+    "meaning": "破產管理人",
+    "example": "The receiver sold off the company's remaining assets.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-09-10",
+    "pushed_at": "2026-09-10 12:37:40.352334",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "review engagement",
+    "pos": "n.",
+    "meaning": "核閱委任",
+    "example": "The review engagement provided limited assurance.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-09-10",
+    "pushed_at": "2026-09-10 12:37:40.352334",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "reversing entry",
+    "pos": "n.",
+    "meaning": "迴轉分錄",
+    "example": "A reversing entry simplifies bookkeeping in the new period.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-09-10",
+    "pushed_at": "2026-09-10 12:37:40.352334",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "reconciliation statement",
+    "pos": "n.",
+    "meaning": "調節表",
+    "example": "The reconciliation statement explained the discrepancy between records.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
   }
 ]
