@@ -9892,5 +9892,70 @@
     "example_rom": "gan toi zoi",
     "example_zh": "快到了。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-11",
+    "pushed_at": "2026-09-11 12:35:21.631417",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "investigative journalism",
+    "pos": "n.",
+    "meaning": "調查性新聞報導",
+    "example": "Her investigative journalism exposed years of fraud.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "investigative journalism"
+  },
+  {
+    "date": "2026-09-11",
+    "pushed_at": "2026-09-11 12:35:21.631417",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "muckraking",
+    "pos": "n.",
+    "meaning": "揭醜新聞報導",
+    "example": "Early 20th-century muckraking journalism exposed corruption in city government.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "investigative journalism"
+  },
+  {
+    "date": "2026-09-11",
+    "pushed_at": "2026-09-11 12:35:21.631417",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "anchor",
+    "pos": "n.",
+    "meaning": "主播",
+    "example": "The evening news anchor delivered the breaking story calmly.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "investigative journalism"
+  },
+  {
+    "date": "2026-09-11",
+    "pushed_at": "2026-09-11 12:35:21.631417",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "newscast",
+    "pos": "n.",
+    "meaning": "新聞節目",
+    "example": "Ratings for the ten o'clock newscast dropped last quarter.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "investigative journalism"
+  },
+  {
+    "date": "2026-09-11",
+    "pushed_at": "2026-09-11 12:35:21.631417",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "sound bite",
+    "pos": "n.",
+    "meaning": "簡短談話片段",
+    "example": "The candidate's sound bite was replayed on every channel.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "investigative journalism"
   }
 ]
