@@ -10047,5 +10047,70 @@
     "example_rom": "tat nyen zoi",
     "example_zh": "當然啦。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-12",
+    "pushed_at": "2026-09-12 12:30:34.820386",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "structured",
+    "pos": "adj.",
+    "meaning": "有條理的",
+    "example": "A well-structured presentation is easier to remember.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "structured"
+  },
+  {
+    "date": "2026-09-12",
+    "pushed_at": "2026-09-12 12:30:34.820386",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "unstructured",
+    "pos": "adj.",
+    "meaning": "無條理的",
+    "example": "The unstructured talk jumped between topics without warning.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "structured"
+  },
+  {
+    "date": "2026-09-12",
+    "pushed_at": "2026-09-12 12:30:34.820386",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "slide",
+    "pos": "n.",
+    "meaning": "投影片",
+    "example": "The final slide summarized the key takeaways of the talk.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "structured"
+  },
+  {
+    "date": "2026-09-12",
+    "pushed_at": "2026-09-12 12:30:34.820386",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "slideshow",
+    "pos": "n.",
+    "meaning": "投影片簡報",
+    "example": "The slideshow included charts to support each argument.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "structured"
+  },
+  {
+    "date": "2026-09-12",
+    "pushed_at": "2026-09-12 12:30:34.820386",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "deck",
+    "pos": "n.",
+    "meaning": "簡報檔案",
+    "example": "She emailed the deck to the client before the call.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "structured"
   }
 ]
