@@ -10202,5 +10202,70 @@
     "example_rom": "them da",
     "example_zh": "加冰",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-13",
+    "pushed_at": "2026-09-13 12:42:54.654294",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "robust",
+    "pos": "adj.",
+    "meaning": "強健的;穩固的",
+    "example": "The economy showed robust growth this quarter.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "academic"
+  },
+  {
+    "date": "2026-09-13",
+    "pushed_at": "2026-09-13 12:42:54.654294",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "aggregate",
+    "pos": "n.",
+    "meaning": "總計;合計",
+    "example": "The aggregate of the test scores was higher than expected.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "academic"
+  },
+  {
+    "date": "2026-09-13",
+    "pushed_at": "2026-09-13 12:42:54.654294",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "salient",
+    "pos": "adj.",
+    "meaning": "顯著的;突出的",
+    "example": "The salient features of the design are simplicity and function.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "academic"
+  },
+  {
+    "date": "2026-09-13",
+    "pushed_at": "2026-09-13 12:42:54.654294",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "culminate",
+    "pos": "v.",
+    "meaning": "達到高潮;告終",
+    "example": "Years of research culminated in a groundbreaking discovery.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "academic"
+  },
+  {
+    "date": "2026-09-13",
+    "pushed_at": "2026-09-13 12:42:54.654294",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "correlate",
+    "pos": "v.",
+    "meaning": "使相關;有關聯",
+    "example": "Higher education levels correlate with higher income.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "academic"
   }
 ]
