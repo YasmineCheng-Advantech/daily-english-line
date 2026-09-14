@@ -10357,5 +10357,70 @@
     "example_rom": "cha fong nye",
     "example_zh": "退房喔",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-14",
+    "pushed_at": "2026-09-14 12:51:09.842093",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "proviso",
+    "pos": "n.",
+    "meaning": "附帶條件",
+    "example": "The offer came with a proviso that approval be obtained first.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pro- (支持/向前)"
+  },
+  {
+    "date": "2026-09-14",
+    "pushed_at": "2026-09-14 12:51:09.842093",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "protectionism",
+    "pos": "n.",
+    "meaning": "保護主義",
+    "example": "Rising protectionism threatens global trade.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pro- (支持/向前)"
+  },
+  {
+    "date": "2026-09-14",
+    "pushed_at": "2026-09-14 12:51:09.842093",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "provisional",
+    "pos": "adj.",
+    "meaning": "暫時的",
+    "example": "A provisional deal was struck until the board approved it.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pro- (支持/向前)"
+  },
+  {
+    "date": "2026-09-14",
+    "pushed_at": "2026-09-14 12:51:09.842093",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "provision",
+    "pos": "n.",
+    "meaning": "條款規定",
+    "example": "The provision requires 30 days' written notice.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pro- (支持/向前)"
+  },
+  {
+    "date": "2026-09-14",
+    "pushed_at": "2026-09-14 12:51:09.842093",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "prospective",
+    "pos": "adj.",
+    "meaning": "未來適用的",
+    "example": "The new rule applies only prospectively.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pro- (支持/向前)"
   }
 ]
