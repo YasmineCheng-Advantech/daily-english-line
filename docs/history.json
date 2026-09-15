@@ -10512,5 +10512,70 @@
     "example_rom": "noi cham hon nhe",
     "example_zh": "說慢一點喔。",
     "grammar_point": "hơn=更(比較)"
+  },
+  {
+    "date": "2026-09-15",
+    "pushed_at": "2026-09-15 12:50:28.751276",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "clandestine",
+    "pos": "adj.",
+    "meaning": "秘密的",
+    "example": "Investigators uncovered a clandestine arms deal.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "clandestine"
+  },
+  {
+    "date": "2026-09-15",
+    "pushed_at": "2026-09-15 12:50:28.751276",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "covert",
+    "pos": "adj.",
+    "meaning": "隱密的",
+    "example": "The agency ran a covert operation abroad.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "clandestine"
+  },
+  {
+    "date": "2026-09-15",
+    "pushed_at": "2026-09-15 12:50:28.751276",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "turmoil",
+    "pos": "n.",
+    "meaning": "動盪",
+    "example": "The country has been in political turmoil since the coup.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "clandestine"
+  },
+  {
+    "date": "2026-09-15",
+    "pushed_at": "2026-09-15 12:50:28.751276",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "uphold",
+    "pos": "v.",
+    "meaning": "維持;支持",
+    "example": "The court upheld the lower ruling on press freedom.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "clandestine"
+  },
+  {
+    "date": "2026-09-15",
+    "pushed_at": "2026-09-15 12:50:28.751276",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "condemn",
+    "pos": "v.",
+    "meaning": "譴責",
+    "example": "World leaders condemned the attack on civilians.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "clandestine"
   }
 ]
