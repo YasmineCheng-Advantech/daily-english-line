@@ -10667,5 +10667,70 @@
     "example_rom": "toi ko ba kai",
     "example_zh": "我有三個。",
     "grammar_point": "cái=最通用的量詞"
+  },
+  {
+    "date": "2026-09-16",
+    "pushed_at": "2026-09-16 12:45:42.905420",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "induce",
+    "pos": "v.",
+    "meaning": "誘導;引起",
+    "example": "The medication may induce drowsiness.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "induce"
+  },
+  {
+    "date": "2026-09-16",
+    "pushed_at": "2026-09-16 12:45:42.905420",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "deter",
+    "pos": "v.",
+    "meaning": "阻止;嚇阻",
+    "example": "Higher fines are meant to deter reckless driving.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "induce"
+  },
+  {
+    "date": "2026-09-16",
+    "pushed_at": "2026-09-16 12:45:42.905420",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "discern",
+    "pos": "v.",
+    "meaning": "辨別;看出",
+    "example": "It was hard to discern any pattern in the data.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "induce"
+  },
+  {
+    "date": "2026-09-16",
+    "pushed_at": "2026-09-16 12:45:42.905420",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "ubiquitous",
+    "pos": "adj.",
+    "meaning": "無所不在的",
+    "example": "Smartphones have become ubiquitous in modern life.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "induce"
+  },
+  {
+    "date": "2026-09-16",
+    "pushed_at": "2026-09-16 12:45:42.905420",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "inherent",
+    "pos": "adj.",
+    "meaning": "內在的;固有的",
+    "example": "There is an inherent risk in any investment.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "induce"
   }
 ]
