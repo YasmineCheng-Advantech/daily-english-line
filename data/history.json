@@ -10822,5 +10822,70 @@
     "example_rom": "ko a-te-em gan day khong",
     "example_zh": "附近有ATM嗎？",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-17",
+    "pushed_at": "2026-09-17 12:48:45.719949",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "governance",
+    "pos": "n.",
+    "meaning": "治理",
+    "example": "Strong governance reduces the risk of corporate scandals.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "management"
+  },
+  {
+    "date": "2026-09-17",
+    "pushed_at": "2026-09-17 12:48:45.719949",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "allocate",
+    "pos": "v.",
+    "meaning": "分配",
+    "example": "The finance team will allocate more budget to marketing next quarter.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "management"
+  },
+  {
+    "date": "2026-09-17",
+    "pushed_at": "2026-09-17 12:48:45.719949",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "allocation",
+    "pos": "n.",
+    "meaning": "分配額度",
+    "example": "The allocation of resources was reviewed by senior management.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "management"
+  },
+  {
+    "date": "2026-09-17",
+    "pushed_at": "2026-09-17 12:48:45.719949",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "implement",
+    "pos": "v.",
+    "meaning": "實施;落實",
+    "example": "The company plans to implement the new policy next month.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "management"
+  },
+  {
+    "date": "2026-09-17",
+    "pushed_at": "2026-09-17 12:48:45.719949",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "implementation",
+    "pos": "n.",
+    "meaning": "實施;執行",
+    "example": "The implementation of the new system took three weeks.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "management"
   }
 ]
