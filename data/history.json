@@ -10977,5 +10977,70 @@
     "example_rom": "dung tuk zan",
     "example_zh": "別生氣。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-18",
+    "pushed_at": "2026-09-18 12:39:12.464213",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "interest rate hike",
+    "pos": "phr.",
+    "meaning": "升息",
+    "example": "The interest rate hike raised borrowing costs for businesses.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "inter- (之間/相互)"
+  },
+  {
+    "date": "2026-09-18",
+    "pushed_at": "2026-09-18 12:39:12.464213",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "intermediary",
+    "pos": "n.",
+    "meaning": "中間人",
+    "example": "An intermediary helped bridge the gap between the parties.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "inter- (之間/相互)"
+  },
+  {
+    "date": "2026-09-18",
+    "pushed_at": "2026-09-18 12:39:12.464213",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "interrupt",
+    "pos": "v.",
+    "meaning": "打斷",
+    "example": "Please don't interrupt while someone else is speaking.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "inter- (之間/相互)"
+  },
+  {
+    "date": "2026-09-18",
+    "pushed_at": "2026-09-18 12:39:12.464213",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "interdependent",
+    "pos": "adj.",
+    "meaning": "相互依賴的",
+    "example": "The departments are highly interdependent.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "inter- (之間/相互)"
+  },
+  {
+    "date": "2026-09-18",
+    "pushed_at": "2026-09-18 12:39:12.464213",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "interdependence",
+    "pos": "n.",
+    "meaning": "相互依賴",
+    "example": "The interdependence of teams requires close coordination.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "inter- (之間/相互)"
   }
 ]
