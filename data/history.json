@@ -11132,5 +11132,70 @@
     "example_rom": "noi cham",
     "example_zh": "說慢一點",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-19",
+    "pushed_at": "2026-09-19 12:33:52.437827",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overhaul",
+    "pos": "n./v.",
+    "meaning": "全面改革;大修",
+    "example": "The firm launched a complete overhaul of its systems.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "overhaul"
+  },
+  {
+    "date": "2026-09-19",
+    "pushed_at": "2026-09-19 12:33:52.437827",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "revamp",
+    "pos": "v.",
+    "meaning": "改造;翻新",
+    "example": "They plan to revamp the entire supply process.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "overhaul"
+  },
+  {
+    "date": "2026-09-19",
+    "pushed_at": "2026-09-19 12:33:52.437827",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "supervision",
+    "pos": "n.",
+    "meaning": "監督",
+    "example": "The interns work under close supervision.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "overhaul"
+  },
+  {
+    "date": "2026-09-19",
+    "pushed_at": "2026-09-19 12:33:52.437827",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "coordinate",
+    "pos": "v.",
+    "meaning": "協調",
+    "example": "She coordinates logistics between the two departments.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "overhaul"
+  },
+  {
+    "date": "2026-09-19",
+    "pushed_at": "2026-09-19 12:33:52.437827",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "coordination",
+    "pos": "n.",
+    "meaning": "協調",
+    "example": "Good coordination between teams prevents delays.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "overhaul"
   }
 ]
