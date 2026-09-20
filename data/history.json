@@ -11287,5 +11287,70 @@
     "example_rom": "di cho",
     "example_zh": "去市場。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-20",
+    "pushed_at": "2026-09-20 12:50:24.071515",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "zoom in",
+    "pos": "phr.",
+    "meaning": "聚焦細節",
+    "example": "Let's zoom in on the numbers for the third quarter.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "zoom in"
+  },
+  {
+    "date": "2026-09-20",
+    "pushed_at": "2026-09-20 12:50:24.071515",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "zoom out",
+    "pos": "phr.",
+    "meaning": "拉遠檢視全局",
+    "example": "Zooming out shows how this fits the company's long-term goals.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "zoom in"
+  },
+  {
+    "date": "2026-09-20",
+    "pushed_at": "2026-09-20 12:50:24.071515",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "visual aid",
+    "pos": "phr.",
+    "meaning": "視覺輔助工具",
+    "example": "A simple visual aid can make complex data easier to grasp.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "zoom in"
+  },
+  {
+    "date": "2026-09-20",
+    "pushed_at": "2026-09-20 12:50:24.071515",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "handout",
+    "pos": "n.",
+    "meaning": "講義",
+    "example": "Attendees received a handout summarizing the main points.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "zoom in"
+  },
+  {
+    "date": "2026-09-20",
+    "pushed_at": "2026-09-20 12:50:24.071515",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "agenda",
+    "pos": "n.",
+    "meaning": "議程",
+    "example": "The presenter shared the agenda before diving into details.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "zoom in"
   }
 ]
