@@ -11442,5 +11442,70 @@
     "example_rom": "kom zang ga",
     "example_zh": "雞肉炒飯。",
     "grammar_point": "rang=炒(北部);南部用chiên"
+  },
+  {
+    "date": "2026-09-21",
+    "pushed_at": "2026-09-21 12:51:11.401312",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "subsidy",
+    "pos": "n.",
+    "meaning": "補貼",
+    "example": "Government subsidies support the renewable energy sector.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "economics"
+  },
+  {
+    "date": "2026-09-21",
+    "pushed_at": "2026-09-21 12:51:11.401312",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "recession",
+    "pos": "n.",
+    "meaning": "經濟衰退",
+    "example": "The recession led to widespread layoffs.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "economics"
+  },
+  {
+    "date": "2026-09-21",
+    "pushed_at": "2026-09-21 12:51:11.401312",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "inflation",
+    "pos": "n.",
+    "meaning": "通貨膨脹",
+    "example": "Rising inflation eroded consumers' purchasing power.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "economics"
+  },
+  {
+    "date": "2026-09-21",
+    "pushed_at": "2026-09-21 12:51:11.401312",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "volatility",
+    "pos": "n.",
+    "meaning": "波動性",
+    "example": "Market volatility made investors cautious.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "economics"
+  },
+  {
+    "date": "2026-09-21",
+    "pushed_at": "2026-09-21 12:51:11.401312",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "stagflation",
+    "pos": "n.",
+    "meaning": "停滯性通膨",
+    "example": "Stagflation combines high inflation with stagnant growth.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "economics"
   }
 ]
