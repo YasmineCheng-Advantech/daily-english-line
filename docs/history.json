@@ -11597,5 +11597,70 @@
     "example_rom": "muoi nghin dong",
     "example_zh": "一萬盾。",
     "grammar_point": "越南盾常以千為單位"
+  },
+  {
+    "date": "2026-09-22",
+    "pushed_at": "2026-09-22 12:50:26.179974",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "commissioning",
+    "pos": "n.",
+    "meaning": "啟用；試運轉",
+    "example": "Commissioning of the new plant is scheduled for spring.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-tion/-sion (名詞化:動作結果)"
+  },
+  {
+    "date": "2026-09-22",
+    "pushed_at": "2026-09-22 12:50:26.179974",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "acquisition",
+    "pos": "n.",
+    "meaning": "收購",
+    "example": "The acquisition expanded the company's product line.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-tion/-sion (名詞化:動作結果)"
+  },
+  {
+    "date": "2026-09-22",
+    "pushed_at": "2026-09-22 12:50:26.179974",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "vertical integration",
+    "pos": "phr.",
+    "meaning": "垂直整合",
+    "example": "Vertical integration gave the firm control over its supply chain.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-tion/-sion (名詞化:動作結果)"
+  },
+  {
+    "date": "2026-09-22",
+    "pushed_at": "2026-09-22 12:50:26.179974",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "portfolio diversification",
+    "pos": "phr.",
+    "meaning": "投資組合多元化",
+    "example": "Portfolio diversification reduced overall investment risk.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-tion/-sion (名詞化:動作結果)"
+  },
+  {
+    "date": "2026-09-22",
+    "pushed_at": "2026-09-22 12:50:26.179974",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "injunction",
+    "pos": "n.",
+    "meaning": "禁制令",
+    "example": "The court issued an injunction to halt production.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-tion/-sion (名詞化:動作結果)"
   }
 ]
