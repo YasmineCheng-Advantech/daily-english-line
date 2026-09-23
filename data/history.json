@@ -11752,5 +11752,70 @@
     "example_rom": "toi no zoi",
     "example_zh": "我飽了。",
     "grammar_point": "rồi=已經(表完成)"
+  },
+  {
+    "date": "2026-09-23",
+    "pushed_at": "2026-09-23 12:41:24.525207",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "brand voice",
+    "pos": "phr.",
+    "meaning": "品牌口吻",
+    "example": "Every email should reflect the company's consistent brand voice.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brand voice"
+  },
+  {
+    "date": "2026-09-23",
+    "pushed_at": "2026-09-23 12:41:24.525207",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "brand tone",
+    "pos": "n.",
+    "meaning": "品牌語氣",
+    "example": "The brand tone stayed witty even in customer service replies.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brand voice"
+  },
+  {
+    "date": "2026-09-23",
+    "pushed_at": "2026-09-23 12:41:24.525207",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "footfall",
+    "pos": "n.",
+    "meaning": "到店人流",
+    "example": "The new storefront design increased footfall by 20 percent.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brand voice"
+  },
+  {
+    "date": "2026-09-23",
+    "pushed_at": "2026-09-23 12:41:24.525207",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "campaign",
+    "pos": "n.",
+    "meaning": "（宣傳）活動",
+    "example": "The marketing team launched a new campaign to boost holiday sales.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brand voice"
+  },
+  {
+    "date": "2026-09-23",
+    "pushed_at": "2026-09-23 12:41:24.525207",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "tagline",
+    "pos": "n.",
+    "meaning": "標語；廣告詞",
+    "example": "The brand's new tagline captures its commitment to sustainability.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brand voice"
   }
 ]
