@@ -11907,5 +11907,70 @@
     "example_rom": "them thit",
     "example_zh": "加肉",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-24",
+    "pushed_at": "2026-09-24 12:45:13.602048",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "unscripted",
+    "pos": "adj.",
+    "meaning": "無腳本的",
+    "example": "The unscripted Q&A revealed his deep knowledge of the topic.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "unscripted"
+  },
+  {
+    "date": "2026-09-24",
+    "pushed_at": "2026-09-24 12:45:13.602048",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "scripted",
+    "pos": "adj.",
+    "meaning": "照稿唸的",
+    "example": "The scripted answers felt stiff compared to his usual style.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "unscripted"
+  },
+  {
+    "date": "2026-09-24",
+    "pushed_at": "2026-09-24 12:45:13.602048",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "rehearse",
+    "pos": "v.",
+    "meaning": "預演；排練",
+    "example": "The speaker rehearsed her presentation three times beforehand.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "unscripted"
+  },
+  {
+    "date": "2026-09-24",
+    "pushed_at": "2026-09-24 12:45:13.602048",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "rehearsal",
+    "pos": "n.",
+    "meaning": "預演",
+    "example": "A final rehearsal helped smooth out the transitions.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "unscripted"
+  },
+  {
+    "date": "2026-09-24",
+    "pushed_at": "2026-09-24 12:45:13.602048",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "delivery",
+    "pos": "n.",
+    "meaning": "表達方式；台風",
+    "example": "His confident delivery kept the audience engaged.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "unscripted"
   }
 ]
