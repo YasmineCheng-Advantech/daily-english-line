@@ -12062,5 +12062,70 @@
     "example_rom": "dam vi",
     "example_zh": "味道重",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-25",
+    "pushed_at": "2026-09-25 12:53:22.448870",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "urbanization",
+    "pos": "n.",
+    "meaning": "都市化",
+    "example": "Rapid urbanization has led to overcrowded housing in many cities.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "society"
+  },
+  {
+    "date": "2026-09-25",
+    "pushed_at": "2026-09-25 12:53:22.448870",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "aging population",
+    "pos": "phr.",
+    "meaning": "高齡化人口",
+    "example": "Many developed nations face challenges from an aging population.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "society"
+  },
+  {
+    "date": "2026-09-25",
+    "pushed_at": "2026-09-25 12:53:22.448870",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "birthrate",
+    "pos": "n.",
+    "meaning": "出生率",
+    "example": "The country's birthrate has declined steadily over the past decade.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "society"
+  },
+  {
+    "date": "2026-09-25",
+    "pushed_at": "2026-09-25 12:53:22.448870",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "fertility rate",
+    "pos": "phr.",
+    "meaning": "生育率",
+    "example": "A falling fertility rate raises concerns about future labor shortages.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "society"
+  },
+  {
+    "date": "2026-09-25",
+    "pushed_at": "2026-09-25 12:53:22.448870",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "gentrification",
+    "pos": "n.",
+    "meaning": "仕紳化",
+    "example": "Gentrification often displaces long-term residents from urban neighborhoods.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "society"
   }
 ]
