@@ -12217,5 +12217,70 @@
     "example_rom": "toi bi mat vi",
     "example_zh": "我錢包丟了。",
     "grammar_point": "mất=丟失;ví=錢包"
+  },
+  {
+    "date": "2026-09-26",
+    "pushed_at": "2026-09-26 12:53:34.065389",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "preliminary",
+    "pos": "adj.",
+    "meaning": "初步的",
+    "example": "The preliminary results were promising.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pre- (事前)"
+  },
+  {
+    "date": "2026-09-26",
+    "pushed_at": "2026-09-26 12:53:34.065389",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "predetermine",
+    "pos": "v.",
+    "meaning": "預先決定",
+    "example": "The budget was predetermined by head office.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pre- (事前)"
+  },
+  {
+    "date": "2026-09-26",
+    "pushed_at": "2026-09-26 12:53:34.065389",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "predictive model",
+    "pos": "n.",
+    "meaning": "預測模型",
+    "example": "The predictive model forecasted next quarter's demand.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pre- (事前)"
+  },
+  {
+    "date": "2026-09-26",
+    "pushed_at": "2026-09-26 12:53:34.065389",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "predictive analytics",
+    "pos": "n.",
+    "meaning": "預測性分析",
+    "example": "Predictive analytics flagged customers likely to cancel.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pre- (事前)"
+  },
+  {
+    "date": "2026-09-26",
+    "pushed_at": "2026-09-26 12:53:34.065389",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "precautionary measure",
+    "pos": "n.",
+    "meaning": "預防措施",
+    "example": "Precautionary measures reduced the risk of data leaks.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "pre- (事前)"
   }
 ]
