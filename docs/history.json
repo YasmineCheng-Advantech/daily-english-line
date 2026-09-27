@@ -12372,5 +12372,70 @@
     "example_rom": "toy no zoi",
     "example_zh": "我飽了",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-27",
+    "pushed_at": "2026-09-27 13:14:44.643774",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "brand asset",
+    "pos": "n.",
+    "meaning": "品牌資產素材",
+    "example": "Every brand asset, from the logo to icons, lives in one shared library.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brand asset"
+  },
+  {
+    "date": "2026-09-27",
+    "pushed_at": "2026-09-27 13:14:44.643774",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "creative asset",
+    "pos": "n.",
+    "meaning": "創意素材",
+    "example": "All creative assets were uploaded to a shared folder for the production team.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brand asset"
+  },
+  {
+    "date": "2026-09-27",
+    "pushed_at": "2026-09-27 13:14:44.643774",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "minimalism",
+    "pos": "n.",
+    "meaning": "極簡風格",
+    "example": "Minimalism reduces distractions in product design.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brand asset"
+  },
+  {
+    "date": "2026-09-27",
+    "pushed_at": "2026-09-27 13:14:44.643774",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "iteration",
+    "pos": "n.",
+    "meaning": "反覆改進",
+    "example": "Each iteration brought the product closer to launch readiness.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brand asset"
+  },
+  {
+    "date": "2026-09-27",
+    "pushed_at": "2026-09-27 13:14:44.643774",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "refinement",
+    "pos": "n.",
+    "meaning": "精緻化",
+    "example": "The final refinement improved the interface details.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brand asset"
   }
 ]
