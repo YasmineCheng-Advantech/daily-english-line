@@ -12527,5 +12527,70 @@
     "example_rom": "toi khat nuoc",
     "example_zh": "我口渴。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-28",
+    "pushed_at": "2026-09-28 13:18:47.754462",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "mumble",
+    "pos": "v.",
+    "meaning": "喃喃自語",
+    "example": "She mumbled an apology and quickly left the room.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "mumble"
+  },
+  {
+    "date": "2026-09-28",
+    "pushed_at": "2026-09-28 13:18:47.754462",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "enunciate",
+    "pos": "v.",
+    "meaning": "清楚地發音",
+    "example": "He was told to enunciate more clearly on the conference call.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "mumble"
+  },
+  {
+    "date": "2026-09-28",
+    "pushed_at": "2026-09-28 13:18:47.754462",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "nonverbal cues",
+    "pos": "phr.",
+    "meaning": "非語言暗示",
+    "example": "Skilled negotiators pay attention to nonverbal cues.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "mumble"
+  },
+  {
+    "date": "2026-09-28",
+    "pushed_at": "2026-09-28 13:18:47.754462",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "assertive",
+    "pos": "adj.",
+    "meaning": "果斷自信的",
+    "example": "Being assertive helped him negotiate a better deal.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "mumble"
+  },
+  {
+    "date": "2026-09-28",
+    "pushed_at": "2026-09-28 13:18:47.754462",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "clarify",
+    "pos": "v.",
+    "meaning": "澄清",
+    "example": "Let me clarify the terms before we proceed.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "mumble"
   }
 ]
