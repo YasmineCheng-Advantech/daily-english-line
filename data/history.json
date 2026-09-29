@@ -12682,5 +12682,70 @@
     "example_rom": "mon nay chua",
     "example_zh": "這道是酸的。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-09-29",
+    "pushed_at": "2026-09-29 13:40:14.066685",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "indemnity",
+    "pos": "n.",
+    "meaning": "賠償條款",
+    "example": "The supplier provided an indemnity against product defects.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-09-29",
+    "pushed_at": "2026-09-29 13:40:14.066685",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "non-disclosure",
+    "pos": "phr.",
+    "meaning": "保密協議",
+    "example": "Both parties signed a non-disclosure agreement before sharing data.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-09-29",
+    "pushed_at": "2026-09-29 13:40:14.066685",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "covenant",
+    "pos": "n.",
+    "meaning": "契約承諾",
+    "example": "The loan agreement includes a covenant restricting further borrowing.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-09-29",
+    "pushed_at": "2026-09-29 13:40:14.066685",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "rescind",
+    "pos": "v.",
+    "meaning": "撤銷(合約)",
+    "example": "The buyer decided to rescind the contract after due diligence.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-09-29",
+    "pushed_at": "2026-09-29 13:40:14.066685",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "binding",
+    "pos": "adj.",
+    "meaning": "具約束力的",
+    "example": "Once signed, the agreement becomes legally binding.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
   }
 ]
