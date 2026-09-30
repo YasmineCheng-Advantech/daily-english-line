@@ -12837,5 +12837,70 @@
     "example_rom": "may zo cha fong",
     "example_zh": "幾點退房？",
     "grammar_point": "trả phòng=退房"
+  },
+  {
+    "date": "2026-09-30",
+    "pushed_at": "2026-09-30 13:28:30.877316",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "default",
+    "pos": "n.",
+    "meaning": "違約",
+    "example": "Late payment constitutes a default under the agreement.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "de- (去除/相反)"
+  },
+  {
+    "date": "2026-09-30",
+    "pushed_at": "2026-09-30 13:28:30.877316",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "default risk",
+    "pos": "n.",
+    "meaning": "違約風險",
+    "example": "Lenders price loans according to default risk.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "de- (去除/相反)"
+  },
+  {
+    "date": "2026-09-30",
+    "pushed_at": "2026-09-30 13:28:30.877316",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "derivative",
+    "pos": "n.",
+    "meaning": "衍生性金融商品",
+    "example": "The bank trades derivatives to hedge risk.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "de- (去除/相反)"
+  },
+  {
+    "date": "2026-09-30",
+    "pushed_at": "2026-09-30 13:28:30.877316",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "deferred tax",
+    "pos": "n.",
+    "meaning": "遞延稅款",
+    "example": "Deferred tax arises from timing differences.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "de- (去除/相反)"
+  },
+  {
+    "date": "2026-09-30",
+    "pushed_at": "2026-09-30 13:28:30.877316",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "depletion",
+    "pos": "n.",
+    "meaning": "耗竭",
+    "example": "Depletion accounts for the use of natural resources.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "de- (去除/相反)"
   }
 ]
