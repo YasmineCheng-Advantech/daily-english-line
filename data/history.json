@@ -12992,5 +12992,70 @@
     "example_rom": "toi noi tieng viet chua zoi",
     "example_zh": "我越南語還不太好。",
     "grammar_point": "chưa+形容詞=還不…;giỏi=厲害"
+  },
+  {
+    "date": "2026-10-01",
+    "pushed_at": "2026-10-01 13:47:11.169031",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "win-win",
+    "pos": "adj.",
+    "meaning": "雙贏的",
+    "example": "They aimed for a win-win outcome that satisfied both parties.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "win-win"
+  },
+  {
+    "date": "2026-10-01",
+    "pushed_at": "2026-10-01 13:47:11.169031",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "mutually beneficial",
+    "pos": "adj.",
+    "meaning": "互惠互利的",
+    "example": "They structured a mutually beneficial licensing arrangement.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "win-win"
+  },
+  {
+    "date": "2026-10-01",
+    "pushed_at": "2026-10-01 13:47:11.169031",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "haggle",
+    "pos": "v.",
+    "meaning": "討價還價",
+    "example": "The vendors haggled over the final price for nearly an hour.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "win-win"
+  },
+  {
+    "date": "2026-10-01",
+    "pushed_at": "2026-10-01 13:47:11.169031",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "concede",
+    "pos": "v.",
+    "meaning": "讓步/承認",
+    "example": "The union conceded on the overtime pay clause.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "win-win"
+  },
+  {
+    "date": "2026-10-01",
+    "pushed_at": "2026-10-01 13:47:11.169031",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "ultimatum",
+    "pos": "n.",
+    "meaning": "最後通牒",
+    "example": "The supplier issued an ultimatum demanding payment within a week.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "win-win"
   }
 ]
