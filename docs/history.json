@@ -13147,5 +13147,70 @@
     "example_rom": "lay kai kia",
     "example_zh": "拿那個",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-02",
+    "pushed_at": "2026-10-02 13:31:57.696134",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "implicit",
+    "pos": "adj.",
+    "meaning": "隱含的;暗示的",
+    "example": "There was an implicit assumption in his argument.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "implicit"
+  },
+  {
+    "date": "2026-10-02",
+    "pushed_at": "2026-10-02 13:31:57.696134",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "explicit",
+    "pos": "adj.",
+    "meaning": "明確的;明示的",
+    "example": "The teacher gave explicit instructions for the assignment.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "implicit"
+  },
+  {
+    "date": "2026-10-02",
+    "pushed_at": "2026-10-02 13:31:57.696134",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "arduous",
+    "pos": "adj.",
+    "meaning": "艱鉅的;費力的",
+    "example": "Climbing the mountain was an arduous task.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "implicit"
+  },
+  {
+    "date": "2026-10-02",
+    "pushed_at": "2026-10-02 13:31:57.696134",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "viable",
+    "pos": "adj.",
+    "meaning": "可行的;能存活的",
+    "example": "The startup needs a viable business model to survive.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "implicit"
+  },
+  {
+    "date": "2026-10-02",
+    "pushed_at": "2026-10-02 13:31:57.696134",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "skeptical",
+    "pos": "adj.",
+    "meaning": "懷疑的",
+    "example": "Many scientists remain skeptical of the new claim.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "implicit"
   }
 ]
