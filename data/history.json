@@ -13302,5 +13302,70 @@
     "example_rom": "toi biet",
     "example_zh": "我知道。",
     "grammar_point": "biết也表「會(某技能)」"
+  },
+  {
+    "date": "2026-10-03",
+    "pushed_at": "2026-10-03 13:14:00.203270",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "trade-off",
+    "pos": "n.",
+    "meaning": "取捨",
+    "example": "Every negotiation involves some trade-off between price and quality.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "negotiation"
+  },
+  {
+    "date": "2026-10-03",
+    "pushed_at": "2026-10-03 13:14:00.203270",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "middle ground",
+    "pos": "n.",
+    "meaning": "折衷點",
+    "example": "The two teams finally found middle ground on delivery dates.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "negotiation"
+  },
+  {
+    "date": "2026-10-03",
+    "pushed_at": "2026-10-03 13:14:00.203270",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "zero-sum",
+    "pos": "adj.",
+    "meaning": "零和的",
+    "example": "He viewed the negotiation as a zero-sum game.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "negotiation"
+  },
+  {
+    "date": "2026-10-03",
+    "pushed_at": "2026-10-03 13:14:00.203270",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "posture",
+    "pos": "v.",
+    "meaning": "擺姿態/虛張聲勢",
+    "example": "The buyer postured as if he had other offers on the table.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "negotiation"
+  },
+  {
+    "date": "2026-10-03",
+    "pushed_at": "2026-10-03 13:14:00.203270",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "clout",
+    "pos": "n.",
+    "meaning": "影響力",
+    "example": "The large retailer used its clout to demand lower prices.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "negotiation"
   }
 ]
