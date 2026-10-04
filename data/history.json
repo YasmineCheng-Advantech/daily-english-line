@@ -13457,5 +13457,70 @@
     "example_rom": "chung chien",
     "example_zh": "煎蛋",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-04",
+    "pushed_at": "2026-10-04 13:47:52.800086",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "solvency",
+    "pos": "n.",
+    "meaning": "償債能力",
+    "example": "The bank reviewed the firm's solvency before approving the loan.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ance/-ence (性質狀態)"
+  },
+  {
+    "date": "2026-10-04",
+    "pushed_at": "2026-10-04 13:47:52.800086",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "resilience",
+    "pos": "n.",
+    "meaning": "韌性",
+    "example": "The organization's resilience was tested during the downturn.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ance/-ence (性質狀態)"
+  },
+  {
+    "date": "2026-10-04",
+    "pushed_at": "2026-10-04 13:47:52.800086",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "compliance",
+    "pos": "n.",
+    "meaning": "法規遵循",
+    "example": "The HR team ensures compliance with labor laws.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ance/-ence (性質狀態)"
+  },
+  {
+    "date": "2026-10-04",
+    "pushed_at": "2026-10-04 13:47:52.800086",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "competency",
+    "pos": "n.",
+    "meaning": "職能；能力",
+    "example": "The assessment measures core managerial competencies.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ance/-ence (性質狀態)"
+  },
+  {
+    "date": "2026-10-04",
+    "pushed_at": "2026-10-04 13:47:52.800086",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "quality assurance",
+    "pos": "phr.",
+    "meaning": "品質保證",
+    "example": "The quality assurance team inspects every batch.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ance/-ence (性質狀態)"
   }
 ]
