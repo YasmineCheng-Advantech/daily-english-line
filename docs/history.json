@@ -13612,5 +13612,70 @@
     "example_rom": "lay kai kia",
     "example_zh": "拿那個",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-05",
+    "pushed_at": "2026-10-05 13:33:55.271770",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "displacement",
+    "pos": "n.",
+    "meaning": "流離失所",
+    "example": "The conflict caused mass displacement of civilians.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "displacement"
+  },
+  {
+    "date": "2026-10-05",
+    "pushed_at": "2026-10-05 13:33:55.271770",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "exile",
+    "pos": "n./v.",
+    "meaning": "流放",
+    "example": "The former leader lived in exile for twenty years.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "displacement"
+  },
+  {
+    "date": "2026-10-05",
+    "pushed_at": "2026-10-05 13:33:55.271770",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "ramifications",
+    "pos": "n.",
+    "meaning": "影響;後果",
+    "example": "Analysts are still assessing the ramifications of the policy shift.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "displacement"
+  },
+  {
+    "date": "2026-10-05",
+    "pushed_at": "2026-10-05 13:33:55.271770",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "mounting",
+    "pos": "adj.",
+    "meaning": "日益增加的",
+    "example": "There is mounting pressure on officials to resign.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "displacement"
+  },
+  {
+    "date": "2026-10-05",
+    "pushed_at": "2026-10-05 13:33:55.271770",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "coalition",
+    "pos": "n.",
+    "meaning": "聯盟",
+    "example": "A coalition of opposition parties called for new elections.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "displacement"
   }
 ]
