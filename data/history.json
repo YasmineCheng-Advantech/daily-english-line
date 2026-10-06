@@ -13767,5 +13767,70 @@
     "example_rom": "di som",
     "example_zh": "早點去",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-06",
+    "pushed_at": "2026-10-06 14:16:01.663209",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "eligible",
+    "pos": "adj.",
+    "meaning": "符合資格的",
+    "example": "Employees are eligible for leave after six months.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "eligible"
+  },
+  {
+    "date": "2026-10-06",
+    "pushed_at": "2026-10-06 14:16:01.663209",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "ineligible",
+    "pos": "adj.",
+    "meaning": "不符資格的",
+    "example": "Part-time staff were ineligible for the scheme.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "eligible"
+  },
+  {
+    "date": "2026-10-06",
+    "pushed_at": "2026-10-06 14:16:01.663209",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "workforce",
+    "pos": "n.",
+    "meaning": "勞動力",
+    "example": "The company plans to expand its workforce next year.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "eligible"
+  },
+  {
+    "date": "2026-10-06",
+    "pushed_at": "2026-10-06 14:16:01.663209",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "layoff",
+    "pos": "n.",
+    "meaning": "裁員",
+    "example": "The layoffs affected nearly ten percent of staff.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "eligible"
+  },
+  {
+    "date": "2026-10-06",
+    "pushed_at": "2026-10-06 14:16:01.663209",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "tenure",
+    "pos": "n.",
+    "meaning": "任期；年資",
+    "example": "Employees with longer tenure receive additional benefits.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "eligible"
   }
 ]
