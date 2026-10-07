@@ -13922,5 +13922,70 @@
     "example_rom": "zao nay the nao",
     "example_zh": "最近怎樣？",
     "grammar_point": "dạo này=最近"
+  },
+  {
+    "date": "2026-10-07",
+    "pushed_at": "2026-10-07 13:54:26.443766",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "isolationism",
+    "pos": "n.",
+    "meaning": "孤立主義",
+    "example": "The nation's foreign policy shifted toward isolationism.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-10-07",
+    "pushed_at": "2026-10-07 13:54:26.443766",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "interventionism",
+    "pos": "n.",
+    "meaning": "干涉主義",
+    "example": "Critics accused the superpower of interventionism in regional affairs.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-10-07",
+    "pushed_at": "2026-10-07 13:54:26.443766",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "bilateral",
+    "pos": "adj.",
+    "meaning": "雙邊的",
+    "example": "The two countries signed a bilateral trade agreement.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-10-07",
+    "pushed_at": "2026-10-07 13:54:26.443766",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "armistice",
+    "pos": "n.",
+    "meaning": "停戰協定",
+    "example": "An armistice was signed after years of fighting.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-10-07",
+    "pushed_at": "2026-10-07 13:54:26.443766",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "reparations",
+    "pos": "n.",
+    "meaning": "賠款",
+    "example": "The country demanded reparations for wartime damages.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
   }
 ]
