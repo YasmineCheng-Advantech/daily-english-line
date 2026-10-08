@@ -14077,5 +14077,70 @@
     "example_rom": "tam zo",
     "example_zh": "八點",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-08",
+    "pushed_at": "2026-10-08 13:58:22.771828",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "corporate governance",
+    "pos": "phr.",
+    "meaning": "公司治理",
+    "example": "Investors praised the firm's transparent corporate governance.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ance/-ence (性質狀態)"
+  },
+  {
+    "date": "2026-10-08",
+    "pushed_at": "2026-10-08 13:58:22.771828",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "strategic alliance",
+    "pos": "phr.",
+    "meaning": "策略聯盟",
+    "example": "The two firms formed a strategic alliance to enter new markets.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ance/-ence (性質狀態)"
+  },
+  {
+    "date": "2026-10-08",
+    "pushed_at": "2026-10-08 13:58:22.771828",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "core competency",
+    "pos": "phr.",
+    "meaning": "核心競爭力",
+    "example": "Manufacturing efficiency is the firm's core competency.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ance/-ence (性質狀態)"
+  },
+  {
+    "date": "2026-10-08",
+    "pushed_at": "2026-10-08 13:58:22.771828",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "due diligence",
+    "pos": "phr.",
+    "meaning": "盡職調查",
+    "example": "Investors conducted due diligence before the acquisition.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ance/-ence (性質狀態)"
+  },
+  {
+    "date": "2026-10-08",
+    "pushed_at": "2026-10-08 13:58:22.771828",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "negligence",
+    "pos": "n.",
+    "meaning": "疏失",
+    "example": "The company was sued for negligence in handling data.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ance/-ence (性質狀態)"
   }
 ]
