@@ -14232,5 +14232,70 @@
     "example_rom": "doi tyen",
     "example_zh": "換錢",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-09",
+    "pushed_at": "2026-10-09 14:04:09.499340",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "persecution",
+    "pos": "n.",
+    "meaning": "迫害",
+    "example": "Minorities face ongoing persecution in the region.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "persecution"
+  },
+  {
+    "date": "2026-10-09",
+    "pushed_at": "2026-10-09 14:04:09.499340",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "oppression",
+    "pos": "n.",
+    "meaning": "壓迫",
+    "example": "The uprising was a response to decades of oppression.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "persecution"
+  },
+  {
+    "date": "2026-10-09",
+    "pushed_at": "2026-10-09 14:04:09.499340",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "ceasefire",
+    "pos": "n.",
+    "meaning": "停火",
+    "example": "Both sides agreed to a temporary ceasefire.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "persecution"
+  },
+  {
+    "date": "2026-10-09",
+    "pushed_at": "2026-10-09 14:04:09.499340",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "humanitarian",
+    "pos": "adj.",
+    "meaning": "人道主義的",
+    "example": "Aid agencies warned of a worsening humanitarian crisis.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "persecution"
+  },
+  {
+    "date": "2026-10-09",
+    "pushed_at": "2026-10-09 14:04:09.499340",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "sanctions",
+    "pos": "n.",
+    "meaning": "制裁",
+    "example": "The council imposed fresh sanctions on the regime.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "persecution"
   }
 ]
