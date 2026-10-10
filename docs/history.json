@@ -14387,5 +14387,70 @@
     "example_rom": "chung chien",
     "example_zh": "煎蛋",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-10",
+    "pushed_at": "2026-10-10 13:47:23.588555",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "go short",
+    "pos": "phr.",
+    "meaning": "放空操作",
+    "example": "Traders went short ahead of the earnings report.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "go short"
+  },
+  {
+    "date": "2026-10-10",
+    "pushed_at": "2026-10-10 13:47:23.588555",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "go long",
+    "pos": "phr.",
+    "meaning": "做多操作",
+    "example": "The fund manager decided to go long on tech stocks.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "go short"
+  },
+  {
+    "date": "2026-10-10",
+    "pushed_at": "2026-10-10 13:47:23.588555",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "asset",
+    "pos": "n.",
+    "meaning": "資產",
+    "example": "The company's most valuable asset is its patent portfolio.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "go short"
+  },
+  {
+    "date": "2026-10-10",
+    "pushed_at": "2026-10-10 13:47:23.588555",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "cash flow",
+    "pos": "phr.",
+    "meaning": "現金流",
+    "example": "Positive cash flow is essential for day-to-day operations.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "go short"
+  },
+  {
+    "date": "2026-10-10",
+    "pushed_at": "2026-10-10 13:47:23.588555",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "revenue",
+    "pos": "n.",
+    "meaning": "營收",
+    "example": "Quarterly revenue exceeded analysts' expectations.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "go short"
   }
 ]
