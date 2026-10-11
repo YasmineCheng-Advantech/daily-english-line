@@ -14542,5 +14542,70 @@
     "example_rom": "o gok",
     "example_zh": "在角落",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-11",
+    "pushed_at": "2026-10-11 13:41:34.212439",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "tariff",
+    "pos": "n.",
+    "meaning": "關稅",
+    "example": "New tariffs raised the cost of imported steel.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-10-11",
+    "pushed_at": "2026-10-11 13:41:34.212439",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "embargo",
+    "pos": "n.",
+    "meaning": "禁運",
+    "example": "The trade embargo halted exports to the country.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-10-11",
+    "pushed_at": "2026-10-11 13:41:34.212439",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "quota",
+    "pos": "n.",
+    "meaning": "配額",
+    "example": "The import quota limited the volume of foreign goods.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-10-11",
+    "pushed_at": "2026-10-11 13:41:34.212439",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "trade surplus",
+    "pos": "phr.",
+    "meaning": "貿易順差",
+    "example": "A trade surplus boosted the nation's currency reserves.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-10-11",
+    "pushed_at": "2026-10-11 13:41:34.212439",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "exchange rate",
+    "pos": "phr.",
+    "meaning": "匯率",
+    "example": "A weaker exchange rate made exports more competitive.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
   }
 ]
