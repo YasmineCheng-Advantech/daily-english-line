@@ -14697,5 +14697,70 @@
     "example_rom": "ko wai-fai khong",
     "example_zh": "有wifi嗎？",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-12",
+    "pushed_at": "2026-10-12 13:51:27.478586",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "contingency clause",
+    "pos": "phr.",
+    "meaning": "或有條款",
+    "example": "The contingency clause voids the deal if financing falls through.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "co-/con- (共同)"
+  },
+  {
+    "date": "2026-10-12",
+    "pushed_at": "2026-10-12 13:51:27.478586",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "collateral",
+    "pos": "n.",
+    "meaning": "抵押品",
+    "example": "The loan was secured against real estate as collateral.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "co-/con- (共同)"
+  },
+  {
+    "date": "2026-10-12",
+    "pushed_at": "2026-10-12 13:51:27.478586",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "commodity",
+    "pos": "n.",
+    "meaning": "大宗商品",
+    "example": "Oil is one of the world's most traded commodities.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "co-/con- (共同)"
+  },
+  {
+    "date": "2026-10-12",
+    "pushed_at": "2026-10-12 13:51:27.478586",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "collaborative",
+    "pos": "adj.",
+    "meaning": "合作的",
+    "example": "They adopted a collaborative approach to reach agreement.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "co-/con- (共同)"
+  },
+  {
+    "date": "2026-10-12",
+    "pushed_at": "2026-10-12 13:51:27.478586",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "collaborate",
+    "pos": "v.",
+    "meaning": "合作",
+    "example": "The two firms collaborated on a joint pricing strategy.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "co-/con- (共同)"
   }
 ]
