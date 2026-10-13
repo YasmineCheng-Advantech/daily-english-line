@@ -14852,5 +14852,70 @@
     "example_rom": "chung chien",
     "example_zh": "煎蛋",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-13",
+    "pushed_at": "2026-10-13 14:44:27.426036",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "reliable",
+    "pos": "adj.",
+    "meaning": "可靠的",
+    "example": "The support line is fast and reliable.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "reliable"
+  },
+  {
+    "date": "2026-10-13",
+    "pushed_at": "2026-10-13 14:44:27.426036",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "dependable",
+    "pos": "adj.",
+    "meaning": "可靠的",
+    "example": "A dependable delivery service keeps customers coming back.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "reliable"
+  },
+  {
+    "date": "2026-10-13",
+    "pushed_at": "2026-10-13 14:44:27.426036",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "hospitality",
+    "pos": "n.",
+    "meaning": "好客;款待",
+    "example": "The hotel is known for its warm hospitality.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "reliable"
+  },
+  {
+    "date": "2026-10-13",
+    "pushed_at": "2026-10-13 14:44:27.426036",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "reassurance",
+    "pos": "n.",
+    "meaning": "安撫",
+    "example": "Customers often just need reassurance, not a solution.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "reliable"
+  },
+  {
+    "date": "2026-10-13",
+    "pushed_at": "2026-10-13 14:44:27.426036",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "apologize",
+    "pos": "v.",
+    "meaning": "道歉",
+    "example": "The manager apologized personally for the delay.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "reliable"
   }
 ]
