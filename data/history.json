@@ -15007,5 +15007,70 @@
     "example_rom": "ngon nyung dat",
     "example_zh": "好吃但貴。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-14",
+    "pushed_at": "2026-10-14 12:48:29.085898",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "budget surplus",
+    "pos": "n.",
+    "meaning": "預算盈餘",
+    "example": "The city posted a budget surplus for the first time in years.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "budget surplus"
+  },
+  {
+    "date": "2026-10-14",
+    "pushed_at": "2026-10-14 12:48:29.085898",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "budget deficit",
+    "pos": "n.",
+    "meaning": "預算赤字",
+    "example": "The government's budget deficit widened last year.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "budget surplus"
+  },
+  {
+    "date": "2026-10-14",
+    "pushed_at": "2026-10-14 12:48:29.085898",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "GDP",
+    "pos": "n.",
+    "meaning": "國內生產毛額",
+    "example": "GDP growth slowed amid weaker consumer demand.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "budget surplus"
+  },
+  {
+    "date": "2026-10-14",
+    "pushed_at": "2026-10-14 12:48:29.085898",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "monetary policy",
+    "pos": "phr.",
+    "meaning": "貨幣政策",
+    "example": "The central bank tightened monetary policy to curb inflation.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "budget surplus"
+  },
+  {
+    "date": "2026-10-14",
+    "pushed_at": "2026-10-14 12:48:29.085898",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "fiscal policy",
+    "pos": "phr.",
+    "meaning": "財政政策",
+    "example": "Expansionary fiscal policy increased government spending.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "budget surplus"
   }
 ]
