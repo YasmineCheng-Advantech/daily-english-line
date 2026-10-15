@@ -15162,5 +15162,70 @@
     "example_rom": "an o nha hang",
     "example_zh": "在餐廳吃。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-15",
+    "pushed_at": "2026-10-15 12:32:58.713743",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "regulatory",
+    "pos": "adj.",
+    "meaning": "法規的",
+    "example": "New regulatory requirements increased compliance costs.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "compliance_risk"
+  },
+  {
+    "date": "2026-10-15",
+    "pushed_at": "2026-10-15 12:32:58.713743",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "fiduciary",
+    "pos": "adj.",
+    "meaning": "受託人的",
+    "example": "Directors have a fiduciary duty to shareholders.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "compliance_risk"
+  },
+  {
+    "date": "2026-10-15",
+    "pushed_at": "2026-10-15 12:32:58.713743",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "mitigate",
+    "pos": "v.",
+    "meaning": "減輕風險",
+    "example": "Insurance helps mitigate financial losses from disasters.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "compliance_risk"
+  },
+  {
+    "date": "2026-10-15",
+    "pushed_at": "2026-10-15 12:32:58.713743",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "statute",
+    "pos": "n.",
+    "meaning": "法規；法令",
+    "example": "The statute requires annual financial disclosures.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "compliance_risk"
+  },
+  {
+    "date": "2026-10-15",
+    "pushed_at": "2026-10-15 12:32:58.713743",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "defendant",
+    "pos": "n.",
+    "meaning": "被告",
+    "example": "The defendant argued the contract was never binding.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "compliance_risk"
   }
 ]
