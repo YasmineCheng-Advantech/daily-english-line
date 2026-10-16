@@ -15317,5 +15317,70 @@
     "example_rom": "ngon nyung dat",
     "example_zh": "好吃但貴。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-16",
+    "pushed_at": "2026-10-16 12:27:11.902632",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "class action",
+    "pos": "phr.",
+    "meaning": "集體訴訟",
+    "example": "Customers filed a class action over hidden fees.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-tion/-sion (名詞化:動作結果)"
+  },
+  {
+    "date": "2026-10-16",
+    "pushed_at": "2026-10-16 12:27:11.902632",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "sanction",
+    "pos": "n.",
+    "meaning": "制裁",
+    "example": "Trade sanctions restricted exports to the region.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-tion/-sion (名詞化:動作結果)"
+  },
+  {
+    "date": "2026-10-16",
+    "pushed_at": "2026-10-16 12:27:11.902632",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "fallback position",
+    "pos": "n.",
+    "meaning": "備用立場",
+    "example": "Always prepare a fallback position before entering talks.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-tion/-sion (名詞化:動作結果)"
+  },
+  {
+    "date": "2026-10-16",
+    "pushed_at": "2026-10-16 12:27:11.902632",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "escalation",
+    "pos": "n.",
+    "meaning": "升級",
+    "example": "The escalation of demands threatened to end talks.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-tion/-sion (名詞化:動作結果)"
+  },
+  {
+    "date": "2026-10-16",
+    "pushed_at": "2026-10-16 12:27:11.902632",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "viable option",
+    "pos": "n.",
+    "meaning": "可行方案",
+    "example": "A phased rollout emerged as the most viable option.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-tion/-sion (名詞化:動作結果)"
   }
 ]
