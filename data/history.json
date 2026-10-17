@@ -15472,5 +15472,70 @@
     "example_rom": "tam biet, hen gap lai!",
     "example_zh": "再見，下次見！",
     "grammar_point": "hẹn gặp lại = 期待再相見（下次見的固定說法）"
+  },
+  {
+    "date": "2026-10-17",
+    "pushed_at": "2026-10-17 12:20:37.433612",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "mood board",
+    "pos": "n.",
+    "meaning": "情緒板／氛圍板",
+    "example": "The designer pinned fabric swatches and photos to the mood board to set the campaign's tone.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "mood board"
+  },
+  {
+    "date": "2026-10-17",
+    "pushed_at": "2026-10-17 12:20:37.433612",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "concept board",
+    "pos": "n.",
+    "meaning": "概念板",
+    "example": "The concept board displayed three different creative directions side by side.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "mood board"
+  },
+  {
+    "date": "2026-10-17",
+    "pushed_at": "2026-10-17 12:20:37.433612",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "bleed",
+    "pos": "n.",
+    "meaning": "出血位",
+    "example": "Add bleed before sending the file to print.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "mood board"
+  },
+  {
+    "date": "2026-10-17",
+    "pushed_at": "2026-10-17 12:20:37.433612",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "callout",
+    "pos": "n.",
+    "meaning": "標註",
+    "example": "The callout highlights the product’s key feature.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "mood board"
+  },
+  {
+    "date": "2026-10-17",
+    "pushed_at": "2026-10-17 12:20:37.433612",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "canvas",
+    "pos": "n.",
+    "meaning": "畫布",
+    "example": "The blank canvas gives the designer more freedom to explore ideas.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "mood board"
   }
 ]
