@@ -15627,5 +15627,70 @@
     "example_rom": "it duong",
     "example_zh": "少糖",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-18",
+    "pushed_at": "2026-10-18 12:26:48.550839",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "non-transferable",
+    "pos": "adj.",
+    "meaning": "不可轉讓的",
+    "example": "The membership is strictly non-transferable.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "non-transferable"
+  },
+  {
+    "date": "2026-10-18",
+    "pushed_at": "2026-10-18 12:26:48.550839",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "transferable",
+    "pos": "adj.",
+    "meaning": "可轉讓的",
+    "example": "The warranty is transferable to a new owner.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "non-transferable"
+  },
+  {
+    "date": "2026-10-18",
+    "pushed_at": "2026-10-18 12:26:48.550839",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "ratify",
+    "pos": "v.",
+    "meaning": "正式批准",
+    "example": "The board must ratify the merger agreement before it takes effect.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "non-transferable"
+  },
+  {
+    "date": "2026-10-18",
+    "pushed_at": "2026-10-18 12:26:48.550839",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "terminate",
+    "pos": "v.",
+    "meaning": "終止(合約)",
+    "example": "Either party may terminate the contract with 60 days' notice.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "non-transferable"
+  },
+  {
+    "date": "2026-10-18",
+    "pushed_at": "2026-10-18 12:26:48.550839",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "draft",
+    "pos": "v.",
+    "meaning": "起草",
+    "example": "Our legal team will draft the licensing agreement.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "non-transferable"
   }
 ]
