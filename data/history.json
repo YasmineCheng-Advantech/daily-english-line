@@ -15782,5 +15782,70 @@
     "example_rom": "khong a anh",
     "example_zh": "不是（對男性）",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-19",
+    "pushed_at": "2026-10-19 12:35:04.444288",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "apology",
+    "pos": "n.",
+    "meaning": "道歉",
+    "example": "A sincere apology can defuse most complaints.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "customer_service"
+  },
+  {
+    "date": "2026-10-19",
+    "pushed_at": "2026-10-19 12:35:04.444288",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "refund",
+    "pos": "n./v.",
+    "meaning": "退款",
+    "example": "The store issued a full refund without question.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "customer_service"
+  },
+  {
+    "date": "2026-10-19",
+    "pushed_at": "2026-10-19 12:35:04.444288",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "reimburse",
+    "pos": "v.",
+    "meaning": "退還費用",
+    "example": "The company reimbursed her for the shipping cost.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "customer_service"
+  },
+  {
+    "date": "2026-10-19",
+    "pushed_at": "2026-10-19 12:35:04.444288",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "reimbursement",
+    "pos": "n.",
+    "meaning": "退費",
+    "example": "Reimbursement requests are processed within five days.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "customer_service"
+  },
+  {
+    "date": "2026-10-19",
+    "pushed_at": "2026-10-19 12:35:04.444288",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "exchange",
+    "pos": "v./n.",
+    "meaning": "換貨",
+    "example": "The customer exchanged the item for a different size.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "customer_service"
   }
 ]
