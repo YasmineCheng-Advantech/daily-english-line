@@ -15937,5 +15937,70 @@
     "example_rom": "o gok",
     "example_zh": "在角落",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-20",
+    "pushed_at": "2026-10-20 12:44:13.214000",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "flexible",
+    "pos": "adj.",
+    "meaning": "有彈性的",
+    "example": "The seller remained flexible on payment terms.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-10-20",
+    "pushed_at": "2026-10-20 12:44:13.214000",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "amenable",
+    "pos": "adj.",
+    "meaning": "願意順從的",
+    "example": "The client was amenable to a revised schedule.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-10-20",
+    "pushed_at": "2026-10-20 12:44:13.214000",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "unworkable",
+    "pos": "adj.",
+    "meaning": "不可行的",
+    "example": "The proposed schedule proved unworkable for the factory.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-10-20",
+    "pushed_at": "2026-10-20 12:44:13.214000",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "enforceable",
+    "pos": "adj.",
+    "meaning": "可強制執行的",
+    "example": "The agreement must be enforceable in both jurisdictions.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-10-20",
+    "pushed_at": "2026-10-20 12:44:13.214000",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "unenforceable",
+    "pos": "adj.",
+    "meaning": "無法強制執行的",
+    "example": "A vague clause may be ruled unenforceable.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
   }
 ]
