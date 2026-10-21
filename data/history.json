@@ -16092,5 +16092,70 @@
     "example_rom": "tam zo",
     "example_zh": "八點",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-21",
+    "pushed_at": "2026-10-21 12:40:53.921489",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "national debt",
+    "pos": "n.",
+    "meaning": "國債",
+    "example": "The national debt climbed after years of stimulus spending.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "national debt"
+  },
+  {
+    "date": "2026-10-21",
+    "pushed_at": "2026-10-21 12:40:53.921489",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "public debt",
+    "pos": "n.",
+    "meaning": "公共債務",
+    "example": "Rising public debt worried bond investors.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "national debt"
+  },
+  {
+    "date": "2026-10-21",
+    "pushed_at": "2026-10-21 12:40:53.921489",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "supply and demand",
+    "pos": "phr.",
+    "meaning": "供需",
+    "example": "Prices are determined by supply and demand.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "national debt"
+  },
+  {
+    "date": "2026-10-21",
+    "pushed_at": "2026-10-21 12:40:53.921489",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "purchasing power",
+    "pos": "phr.",
+    "meaning": "購買力",
+    "example": "Wage stagnation reduced consumers' purchasing power.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "national debt"
+  },
+  {
+    "date": "2026-10-21",
+    "pushed_at": "2026-10-21 12:40:53.921489",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "macroeconomic",
+    "pos": "adj.",
+    "meaning": "總體經濟的",
+    "example": "Macroeconomic indicators pointed to a slowing economy.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "national debt"
   }
 ]
