@@ -16247,5 +16247,70 @@
     "example_rom": "an o nha hang",
     "example_zh": "在餐廳吃。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-22",
+    "pushed_at": "2026-10-22 12:38:22.327585",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "inaccessible",
+    "pos": "adj.",
+    "meaning": "難以取得的",
+    "example": "The old support portal was practically inaccessible.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "inaccessible"
+  },
+  {
+    "date": "2026-10-22",
+    "pushed_at": "2026-10-22 12:38:22.327585",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "accessible",
+    "pos": "adj.",
+    "meaning": "容易取得/使用的",
+    "example": "The help center is accessible from the app's home screen.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "inaccessible"
+  },
+  {
+    "date": "2026-10-22",
+    "pushed_at": "2026-10-22 12:38:22.327585",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "replacement",
+    "pos": "n.",
+    "meaning": "替換品",
+    "example": "A replacement unit was shipped the same day.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "inaccessible"
+  },
+  {
+    "date": "2026-10-22",
+    "pushed_at": "2026-10-22 12:38:22.327585",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "guarantee",
+    "pos": "n./v.",
+    "meaning": "保證",
+    "example": "The company guarantees satisfaction or your money back.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "inaccessible"
+  },
+  {
+    "date": "2026-10-22",
+    "pushed_at": "2026-10-22 12:38:22.327585",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "defective",
+    "pos": "adj.",
+    "meaning": "有瑕疵的",
+    "example": "The defective unit was replaced free of charge.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "inaccessible"
   }
 ]
