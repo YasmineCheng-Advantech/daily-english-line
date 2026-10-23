@@ -16402,5 +16402,70 @@
     "example_rom": "tam zo",
     "example_zh": "八點",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-23",
+    "pushed_at": "2026-10-23 12:44:04.845457",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "margin",
+    "pos": "n.",
+    "meaning": "利潤率",
+    "example": "The retailer operates on a thin profit margin.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "finance"
+  },
+  {
+    "date": "2026-10-23",
+    "pushed_at": "2026-10-23 12:44:04.845457",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "capital expenditure",
+    "pos": "phr.",
+    "meaning": "資本支出",
+    "example": "Capital expenditure on new factories rose sharply this year.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "finance"
+  },
+  {
+    "date": "2026-10-23",
+    "pushed_at": "2026-10-23 12:44:04.845457",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "underwrite",
+    "pos": "v.",
+    "meaning": "承銷；擔保",
+    "example": "The bank agreed to underwrite the corporate bond issue.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "finance"
+  },
+  {
+    "date": "2026-10-23",
+    "pushed_at": "2026-10-23 12:44:04.845457",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "arrears",
+    "pos": "n.",
+    "meaning": "拖欠款項",
+    "example": "The tenant's rent payments were three months in arrears.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "finance"
+  },
+  {
+    "date": "2026-10-23",
+    "pushed_at": "2026-10-23 12:44:04.845457",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "hedge",
+    "pos": "v.",
+    "meaning": "對沖風險",
+    "example": "The firm used futures contracts to hedge against currency risk.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "finance"
   }
 ]
