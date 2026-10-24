@@ -16557,5 +16557,70 @@
     "example_rom": "it duong",
     "example_zh": "少糖",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-24",
+    "pushed_at": "2026-10-24 12:31:16.434414",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "disruptive",
+    "pos": "adj.",
+    "meaning": "顛覆性的",
+    "example": "The disruptive technology reshaped the entire industry.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "dis- (不/相反)"
+  },
+  {
+    "date": "2026-10-24",
+    "pushed_at": "2026-10-24 12:31:16.434414",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "discord",
+    "pos": "n.",
+    "meaning": "不合",
+    "example": "Discord over pricing delayed the signing.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "dis- (不/相反)"
+  },
+  {
+    "date": "2026-10-24",
+    "pushed_at": "2026-10-24 12:31:16.434414",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "distributive bargaining",
+    "pos": "n.",
+    "meaning": "分配式談判",
+    "example": "Distributive bargaining treats the deal as a fixed pie.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "dis- (不/相反)"
+  },
+  {
+    "date": "2026-10-24",
+    "pushed_at": "2026-10-24 12:31:16.434414",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "disclaimer",
+    "pos": "n.",
+    "meaning": "免責聲明",
+    "example": "The disclaimer limits liability for late delivery.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "dis- (不/相反)"
+  },
+  {
+    "date": "2026-10-24",
+    "pushed_at": "2026-10-24 12:31:16.434414",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "disposable income",
+    "pos": "n.",
+    "meaning": "可支配所得",
+    "example": "Rising prices reduced households' disposable income.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "dis- (不/相反)"
   }
 ]
