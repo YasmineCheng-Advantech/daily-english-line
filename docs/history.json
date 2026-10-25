@@ -16712,5 +16712,70 @@
     "example_rom": "kai moi",
     "example_zh": "新的。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-25",
+    "pushed_at": "2026-10-25 12:35:52.095712",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "brief",
+    "pos": "v.",
+    "meaning": "簡報；說明",
+    "example": "I will brief the team before the client call.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brief"
+  },
+  {
+    "date": "2026-10-25",
+    "pushed_at": "2026-10-25 12:35:52.095712",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "update",
+    "pos": "v.",
+    "meaning": "更新資訊",
+    "example": "Please update the client on the shipment status.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brief"
+  },
+  {
+    "date": "2026-10-25",
+    "pushed_at": "2026-10-25 12:35:52.095712",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "inform",
+    "pos": "v.",
+    "meaning": "告知",
+    "example": "We will inform you once a decision has been made.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brief"
+  },
+  {
+    "date": "2026-10-25",
+    "pushed_at": "2026-10-25 12:35:52.095712",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "summarize",
+    "pos": "v.",
+    "meaning": "總結",
+    "example": "She summarized the quarterly results for the board.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brief"
+  },
+  {
+    "date": "2026-10-25",
+    "pushed_at": "2026-10-25 12:35:52.095712",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "condescending",
+    "pos": "adj.",
+    "meaning": "高高在上的",
+    "example": "His condescending tone alienated the junior staff.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "brief"
   }
 ]
