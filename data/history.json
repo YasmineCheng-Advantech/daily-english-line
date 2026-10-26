@@ -16867,5 +16867,70 @@
     "example_rom": "tam biet, hen gap lai!",
     "example_zh": "再見，下次見！",
     "grammar_point": "hẹn gặp lại = 期待再相見（下次見的固定說法）"
+  },
+  {
+    "date": "2026-10-26",
+    "pushed_at": "2026-10-26 12:41:11.273808",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "matriarchy",
+    "pos": "n.",
+    "meaning": "母權體制",
+    "example": "Anthropologists studied a rare matriarchy where women held political power.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "matriarchy"
+  },
+  {
+    "date": "2026-10-26",
+    "pushed_at": "2026-10-26 12:41:11.273808",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "patriarchy",
+    "pos": "n.",
+    "meaning": "父權體制",
+    "example": "Feminist scholars argue that patriarchy shapes even everyday language.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "matriarchy"
+  },
+  {
+    "date": "2026-10-26",
+    "pushed_at": "2026-10-26 12:41:11.273808",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overpopulation",
+    "pos": "n.",
+    "meaning": "人口過剩",
+    "example": "Overpopulation strains natural resources and public services.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "matriarchy"
+  },
+  {
+    "date": "2026-10-26",
+    "pushed_at": "2026-10-26 12:41:11.273808",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "diaspora",
+    "pos": "n.",
+    "meaning": "僑民；離散族群",
+    "example": "The Irish diaspora has maintained strong cultural ties abroad.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "matriarchy"
+  },
+  {
+    "date": "2026-10-26",
+    "pushed_at": "2026-10-26 12:41:11.273808",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "cohort",
+    "pos": "n.",
+    "meaning": "世代群體",
+    "example": "Researchers tracked a cohort of students over ten years.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "matriarchy"
   }
 ]
