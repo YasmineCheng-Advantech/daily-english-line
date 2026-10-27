@@ -17022,5 +17022,70 @@
     "example_rom": "kon chao me",
     "example_zh": "媽我回來了。",
     "grammar_point": "對父母時自稱con"
+  },
+  {
+    "date": "2026-10-27",
+    "pushed_at": "2026-10-27 12:58:31.859881",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "transistor",
+    "pos": "n.",
+    "meaning": "電晶體",
+    "example": "The new transistor design reduces power consumption.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "semiconductor"
+  },
+  {
+    "date": "2026-10-27",
+    "pushed_at": "2026-10-27 12:58:31.859881",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "MOSFET",
+    "pos": "n.",
+    "meaning": "金氧半電晶體",
+    "example": "MOSFET scaling remains a key challenge for advanced nodes.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "semiconductor"
+  },
+  {
+    "date": "2026-10-27",
+    "pushed_at": "2026-10-27 12:58:31.859881",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "FinFET",
+    "pos": "n.",
+    "meaning": "鰭式電晶體",
+    "example": "FinFET architecture improved leakage control.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "semiconductor"
+  },
+  {
+    "date": "2026-10-27",
+    "pushed_at": "2026-10-27 12:58:31.859881",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "CMOS",
+    "pos": "n.",
+    "meaning": "互補式金氧半",
+    "example": "CMOS technology is widely used in logic and memory devices.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "semiconductor"
+  },
+  {
+    "date": "2026-10-27",
+    "pushed_at": "2026-10-27 12:58:31.859881",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "NAND",
+    "pos": "n.",
+    "meaning": "快閃記憶體",
+    "example": "NAND pricing can be volatile during inventory corrections.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "semiconductor"
   }
 ]
