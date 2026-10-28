@@ -17177,5 +17177,70 @@
     "example_rom": "ngon nyung dat",
     "example_zh": "好吃但貴。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-28",
+    "pushed_at": "2026-10-28 13:35:25.452846",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overstock",
+    "pos": "n.",
+    "meaning": "庫存過剩",
+    "example": "Discounts were offered to clear the overstock.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-10-28",
+    "pushed_at": "2026-10-28 13:35:25.452846",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overstate",
+    "pos": "v.",
+    "meaning": "誇大陳述",
+    "example": "He overstated demand to justify a higher price.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-10-28",
+    "pushed_at": "2026-10-28 13:35:25.452846",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overreach",
+    "pos": "v.",
+    "meaning": "要求過度",
+    "example": "The vendor overreached with an unreasonable demand.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-10-28",
+    "pushed_at": "2026-10-28 13:35:25.452846",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overbid",
+    "pos": "v.",
+    "meaning": "出價過高",
+    "example": "The eager buyer overbid for exclusive rights.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-10-28",
+    "pushed_at": "2026-10-28 13:35:25.452846",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overdraft",
+    "pos": "n.",
+    "meaning": "透支",
+    "example": "She incurred fees after an overdraft on her account.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
   }
 ]
