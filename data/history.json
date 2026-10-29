@@ -17332,5 +17332,70 @@
     "example_rom": "it duong",
     "example_zh": "少糖",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-29",
+    "pushed_at": "2026-10-29 13:42:42.346767",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "pushback",
+    "pos": "n.",
+    "meaning": "反對意見",
+    "example": "There was strong pushback against the new terms.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "pushback"
+  },
+  {
+    "date": "2026-10-29",
+    "pushed_at": "2026-10-29 13:42:42.346767",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "resistance",
+    "pos": "n.",
+    "meaning": "壓力區",
+    "example": "The price failed again near major resistance.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "pushback"
+  },
+  {
+    "date": "2026-10-29",
+    "pushed_at": "2026-10-29 13:42:42.346767",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "sway",
+    "pos": "v.",
+    "meaning": "說服/影響",
+    "example": "Her arguments swayed the committee toward accepting the offer.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "pushback"
+  },
+  {
+    "date": "2026-10-29",
+    "pushed_at": "2026-10-29 13:42:42.346767",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "negotiator",
+    "pos": "n.",
+    "meaning": "談判者",
+    "example": "The company hired a skilled negotiator to handle the merger talks.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "pushback"
+  },
+  {
+    "date": "2026-10-29",
+    "pushed_at": "2026-10-29 13:42:42.346767",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "counterpart",
+    "pos": "n.",
+    "meaning": "對方/對等人員",
+    "example": "She met her counterpart from the rival firm to discuss terms.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "pushback"
   }
 ]
