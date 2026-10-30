@@ -17487,5 +17487,70 @@
     "example_rom": "tam biet, hen gap lai!",
     "example_zh": "再見，下次見！",
     "grammar_point": "hẹn gặp lại = 期待再相見（下次見的固定說法）"
+  },
+  {
+    "date": "2026-10-30",
+    "pushed_at": "2026-10-30 13:41:59.676777",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "illiteracy",
+    "pos": "n.",
+    "meaning": "文盲",
+    "example": "Illiteracy limits access to employment and civic participation.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "illiteracy"
+  },
+  {
+    "date": "2026-10-30",
+    "pushed_at": "2026-10-30 13:41:59.676777",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "literacy",
+    "pos": "n.",
+    "meaning": "識字能力",
+    "example": "Improving literacy rates is a key goal of global education initiatives.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "illiteracy"
+  },
+  {
+    "date": "2026-10-30",
+    "pushed_at": "2026-10-30 13:41:59.676777",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "stratification",
+    "pos": "n.",
+    "meaning": "階層化",
+    "example": "Social stratification limits mobility between economic classes.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "illiteracy"
+  },
+  {
+    "date": "2026-10-30",
+    "pushed_at": "2026-10-30 13:41:59.676777",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "multiculturalism",
+    "pos": "n.",
+    "meaning": "多元文化主義",
+    "example": "Canada is often cited as a model of multiculturalism.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "illiteracy"
+  },
+  {
+    "date": "2026-10-30",
+    "pushed_at": "2026-10-30 13:41:59.676777",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "biodiversity",
+    "pos": "n.",
+    "meaning": "生物多樣性",
+    "example": "Deforestation threatens biodiversity in tropical rainforests.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "illiteracy"
   }
 ]
