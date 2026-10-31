@@ -17642,5 +17642,70 @@
     "example_rom": "chung chien",
     "example_zh": "煎蛋",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-10-31",
+    "pushed_at": "2026-10-31 13:34:37.666299",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "free trade agreement",
+    "pos": "phr.",
+    "meaning": "自由貿易協定",
+    "example": "The free trade agreement removed tariffs between the two nations.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-10-31",
+    "pushed_at": "2026-10-31 13:34:37.666299",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "import duty",
+    "pos": "phr.",
+    "meaning": "進口關稅",
+    "example": "Import duties on electronics were reduced this year.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-10-31",
+    "pushed_at": "2026-10-31 13:34:37.666299",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "importer",
+    "pos": "n.",
+    "meaning": "進口商",
+    "example": "The importer struggled with rising shipping costs.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-10-31",
+    "pushed_at": "2026-10-31 13:34:37.666299",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "exporter",
+    "pos": "n.",
+    "meaning": "出口商",
+    "example": "The country is a major exporter of electronics.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-10-31",
+    "pushed_at": "2026-10-31 13:34:37.666299",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "customs duty",
+    "pos": "n.",
+    "meaning": "關稅",
+    "example": "Customs duty added significantly to the final price.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
   }
 ]
