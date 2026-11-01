@@ -17797,5 +17797,70 @@
     "example_rom": "di som",
     "example_zh": "早點去",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-01",
+    "pushed_at": "2026-11-01 13:57:01.907961",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "voidable",
+    "pos": "adj.",
+    "meaning": "可撤銷的",
+    "example": "A contract signed under duress is voidable.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-11-01",
+    "pushed_at": "2026-11-01 13:57:01.907961",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "terminable",
+    "pos": "adj.",
+    "meaning": "可終止的",
+    "example": "The lease is terminable upon breach.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-11-01",
+    "pushed_at": "2026-11-01 13:57:01.907961",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "severable",
+    "pos": "adj.",
+    "meaning": "可分割的",
+    "example": "Each clause is severable from the others.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-11-01",
+    "pushed_at": "2026-11-01 13:57:01.907961",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "assignable",
+    "pos": "adj.",
+    "meaning": "可轉讓的",
+    "example": "The contract states the rights are not assignable.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
+  },
+  {
+    "date": "2026-11-01",
+    "pushed_at": "2026-11-01 13:57:01.907961",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "deductible",
+    "pos": "n.",
+    "meaning": "自付額",
+    "example": "The insurance policy has a high deductible.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-able/-ible (可…的)"
   }
 ]
