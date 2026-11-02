@@ -17952,5 +17952,70 @@
     "example_rom": "choi mua",
     "example_zh": "下雨了。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-02",
+    "pushed_at": "2026-11-02 13:56:29.196658",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "remarketing",
+    "pos": "n.",
+    "meaning": "再行銷",
+    "example": "Remarketing campaigns focus on users who already visited the site.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "remarketing"
+  },
+  {
+    "date": "2026-11-02",
+    "pushed_at": "2026-11-02 13:56:29.196658",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "retargeting",
+    "pos": "n.",
+    "meaning": "再行銷",
+    "example": "Retargeting ads reminded shoppers about items left in their cart.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "remarketing"
+  },
+  {
+    "date": "2026-11-02",
+    "pushed_at": "2026-11-02 13:56:29.196658",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "slogan",
+    "pos": "n.",
+    "meaning": "口號",
+    "example": "Their slogan became so popular that people quote it in daily life.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "remarketing"
+  },
+  {
+    "date": "2026-11-02",
+    "pushed_at": "2026-11-02 13:56:29.196658",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "demographic",
+    "pos": "n.",
+    "meaning": "人口統計群體",
+    "example": "The app is especially popular among the 18-24 demographic.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "remarketing"
+  },
+  {
+    "date": "2026-11-02",
+    "pushed_at": "2026-11-02 13:56:29.196658",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "consumer",
+    "pos": "n.",
+    "meaning": "消費者",
+    "example": "Consumers are increasingly drawn to eco-friendly packaging.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "remarketing"
   }
 ]
