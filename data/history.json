@@ -18107,5 +18107,70 @@
     "example_rom": "chung chien",
     "example_zh": "煎蛋",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-03",
+    "pushed_at": "2026-11-03 14:42:33.622657",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "uptime",
+    "pos": "n.",
+    "meaning": "正常運作時間",
+    "example": "The plant maintained ninety-nine percent uptime last quarter.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "uptime"
+  },
+  {
+    "date": "2026-11-03",
+    "pushed_at": "2026-11-03 14:42:33.622657",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "downtime",
+    "pos": "n.",
+    "meaning": "停機時間",
+    "example": "Scheduled maintenance minimizes unexpected downtime.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "uptime"
+  },
+  {
+    "date": "2026-11-03",
+    "pushed_at": "2026-11-03 14:42:33.622657",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "just-in-time",
+    "pos": "phr.",
+    "meaning": "及時生產",
+    "example": "The factory adopted a just-in-time inventory system.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "uptime"
+  },
+  {
+    "date": "2026-11-03",
+    "pushed_at": "2026-11-03 14:42:33.622657",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "workflow",
+    "pos": "n.",
+    "meaning": "工作流程",
+    "example": "Automating the workflow reduced processing errors.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "uptime"
+  },
+  {
+    "date": "2026-11-03",
+    "pushed_at": "2026-11-03 14:42:33.622657",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "turnaround time",
+    "pos": "phr.",
+    "meaning": "週轉時間",
+    "example": "Customers expect a faster order turnaround time.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "uptime"
   }
 ]
