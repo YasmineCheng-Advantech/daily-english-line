@@ -18262,5 +18262,70 @@
     "example_rom": "an o nha hang",
     "example_zh": "在餐廳吃。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-04",
+    "pushed_at": "2026-11-04 14:10:37.104065",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "escrow",
+    "pos": "n.",
+    "meaning": "第三方保管帳戶",
+    "example": "Funds were held in escrow until the conditions were met.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-11-04",
+    "pushed_at": "2026-11-04 14:10:37.104065",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "null and void",
+    "pos": "phr.",
+    "meaning": "無效的",
+    "example": "Any amendment made without written consent is null and void.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-11-04",
+    "pushed_at": "2026-11-04 14:10:37.104065",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "undersigned",
+    "pos": "n.",
+    "meaning": "簽署人",
+    "example": "The undersigned agree to the terms outlined above.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-11-04",
+    "pushed_at": "2026-11-04 14:10:37.104065",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "enforce",
+    "pos": "v.",
+    "meaning": "強制執行",
+    "example": "The court can enforce the terms of the contract.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-11-04",
+    "pushed_at": "2026-11-04 14:10:37.104065",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "void",
+    "pos": "adj.",
+    "meaning": "無效的",
+    "example": "The contract was declared void due to fraud.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
   }
 ]
