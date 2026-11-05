@@ -18417,5 +18417,70 @@
     "example_rom": "chung chien",
     "example_zh": "煎蛋",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-05",
+    "pushed_at": "2026-11-05 14:39:33.825264",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "gross margin",
+    "pos": "n.",
+    "meaning": "毛利率",
+    "example": "Gross margin widened because component costs came down.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "gross- (總)"
+  },
+  {
+    "date": "2026-11-05",
+    "pushed_at": "2026-11-05 14:39:33.825264",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "portfolio",
+    "pos": "n.",
+    "meaning": "投資組合",
+    "example": "Her investment portfolio includes stocks, bonds, and real estate.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "gross- (總)"
+  },
+  {
+    "date": "2026-11-05",
+    "pushed_at": "2026-11-05 14:39:33.825264",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "yield",
+    "pos": "n.",
+    "meaning": "收益率",
+    "example": "Bond yields rose amid expectations of higher interest rates.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "gross- (總)"
+  },
+  {
+    "date": "2026-11-05",
+    "pushed_at": "2026-11-05 14:39:33.825264",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "insolvent",
+    "pos": "adj.",
+    "meaning": "無力償債的",
+    "example": "The retailer was declared insolvent after years of losses.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "gross- (總)"
+  },
+  {
+    "date": "2026-11-05",
+    "pushed_at": "2026-11-05 14:39:33.825264",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "principal",
+    "pos": "n.",
+    "meaning": "本金",
+    "example": "Monthly payments cover both interest and principal.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "gross- (總)"
   }
 ]
