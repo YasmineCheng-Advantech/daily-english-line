@@ -18572,5 +18572,70 @@
     "example_rom": "an o nha hang",
     "example_zh": "在餐廳吃。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-06",
+    "pushed_at": "2026-11-06 14:35:42.172752",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "negotiate",
+    "pos": "v.",
+    "meaning": "談判",
+    "example": "The buyer tried to negotiate a lower rate for bulk orders.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "negotiate"
+  },
+  {
+    "date": "2026-11-06",
+    "pushed_at": "2026-11-06 14:35:42.172752",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "bargain",
+    "pos": "v.",
+    "meaning": "討價還價",
+    "example": "They bargained hard over shipping costs.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "negotiate"
+  },
+  {
+    "date": "2026-11-06",
+    "pushed_at": "2026-11-06 14:35:42.172752",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "closing",
+    "pos": "n.",
+    "meaning": "成交",
+    "example": "Closing the deal took three rounds of negotiation.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "negotiate"
+  },
+  {
+    "date": "2026-11-06",
+    "pushed_at": "2026-11-06 14:35:42.172752",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "close",
+    "pos": "v.",
+    "meaning": "完成交易",
+    "example": "She managed to close the deal before the end of the month.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "negotiate"
+  },
+  {
+    "date": "2026-11-06",
+    "pushed_at": "2026-11-06 14:35:42.172752",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "deal",
+    "pos": "n.",
+    "meaning": "交易",
+    "example": "Both sides finally agreed on a deal after weeks of talks.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "negotiate"
   }
 ]
