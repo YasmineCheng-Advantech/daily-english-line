@@ -18727,5 +18727,70 @@
     "example_rom": "zao nay the nao",
     "example_zh": "最近怎樣？",
     "grammar_point": "dạo này=最近"
+  },
+  {
+    "date": "2026-11-07",
+    "pushed_at": "2026-11-07 13:53:47.365163",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "defuse",
+    "pos": "v.",
+    "meaning": "化解（緊張局面）",
+    "example": "A calm tone helped defuse the argument quickly.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "defuse"
+  },
+  {
+    "date": "2026-11-07",
+    "pushed_at": "2026-11-07 13:53:47.365163",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "provoke",
+    "pos": "v.",
+    "meaning": "激起;挑起",
+    "example": "The remark provoked a heated debate.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "defuse"
+  },
+  {
+    "date": "2026-11-07",
+    "pushed_at": "2026-11-07 13:53:47.365163",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "body language",
+    "pos": "phr.",
+    "meaning": "肢體語言",
+    "example": "Confident body language matters during negotiations.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "defuse"
+  },
+  {
+    "date": "2026-11-07",
+    "pushed_at": "2026-11-07 13:53:47.365163",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "convey",
+    "pos": "v.",
+    "meaning": "傳達",
+    "example": "The email failed to convey the urgency of the situation.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "defuse"
+  },
+  {
+    "date": "2026-11-07",
+    "pushed_at": "2026-11-07 13:53:47.365163",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "tone",
+    "pos": "n.",
+    "meaning": "語氣",
+    "example": "Keep your tone professional even in a difficult conversation.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "defuse"
   }
 ]
