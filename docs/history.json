@@ -18882,5 +18882,70 @@
     "example_rom": "di som",
     "example_zh": "早點去",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-08",
+    "pushed_at": "2026-11-08 13:55:51.464069",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "seed round",
+    "pos": "n.",
+    "meaning": "種子輪募資",
+    "example": "The startup closed a $2 million seed round to build its first product.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "tech_industry"
+  },
+  {
+    "date": "2026-11-08",
+    "pushed_at": "2026-11-08 13:55:51.464069",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "pre-seed funding",
+    "pos": "n.",
+    "meaning": "種子輪前資金",
+    "example": "Pre-seed funding helped the founders build a prototype before pitching investors.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "tech_industry"
+  },
+  {
+    "date": "2026-11-08",
+    "pushed_at": "2026-11-08 13:55:51.464069",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "Series A",
+    "pos": "n.",
+    "meaning": "A輪融資",
+    "example": "After proving product-market fit, the company raised a $10 million Series A.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "tech_industry"
+  },
+  {
+    "date": "2026-11-08",
+    "pushed_at": "2026-11-08 13:55:51.464069",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "Series B",
+    "pos": "n.",
+    "meaning": "B輪融資",
+    "example": "The Series B round was led by a major growth equity firm.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "tech_industry"
+  },
+  {
+    "date": "2026-11-08",
+    "pushed_at": "2026-11-08 13:55:51.464069",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "Series C",
+    "pos": "n.",
+    "meaning": "C輪融資",
+    "example": "Series C funding is often used to scale operations internationally.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "tech_industry"
   }
 ]
