@@ -19037,5 +19037,70 @@
     "example_rom": "ko wai-fai khong",
     "example_zh": "有wifi嗎？",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-09",
+    "pushed_at": "2026-11-09 14:18:12.957969",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "counter",
+    "pos": "v.",
+    "meaning": "反駁/還價",
+    "example": "She countered with a slightly higher price.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "counter- (相反/反制)"
+  },
+  {
+    "date": "2026-11-09",
+    "pushed_at": "2026-11-09 14:18:12.957969",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "counterparty",
+    "pos": "n.",
+    "meaning": "合約相對人",
+    "example": "The counterparty failed to deliver on schedule.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "counter- (相反/反制)"
+  },
+  {
+    "date": "2026-11-09",
+    "pushed_at": "2026-11-09 14:18:12.957969",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "counterparty risk",
+    "pos": "n.",
+    "meaning": "交易對手風險",
+    "example": "Counterparty risk rose during the crisis.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "counter- (相反/反制)"
+  },
+  {
+    "date": "2026-11-09",
+    "pushed_at": "2026-11-09 14:18:12.957969",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "counterproposal",
+    "pos": "n.",
+    "meaning": "反提案",
+    "example": "The client responded with a counterproposal instead of accepting.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "counter- (相反/反制)"
+  },
+  {
+    "date": "2026-11-09",
+    "pushed_at": "2026-11-09 14:18:12.957969",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "counterproductive",
+    "pos": "adj.",
+    "meaning": "適得其反的",
+    "example": "Micromanaging staff can be counterproductive.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "counter- (相反/反制)"
   }
 ]
