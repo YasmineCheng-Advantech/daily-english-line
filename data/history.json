@@ -19192,5 +19192,70 @@
     "example_rom": "vung, em hieu zoi",
     "example_zh": "是的，我懂了。",
     "grammar_point": "vâng 放句首表禮貌肯定；rồi = 了（表完成）"
+  },
+  {
+    "date": "2026-11-10",
+    "pushed_at": "2026-11-10 15:11:28.113417",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "validity",
+    "pos": "n.",
+    "meaning": "有效性",
+    "example": "The validity of the agreement was never questioned.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "validity"
+  },
+  {
+    "date": "2026-11-10",
+    "pushed_at": "2026-11-10 15:11:28.113417",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "legitimacy",
+    "pos": "n.",
+    "meaning": "合法性",
+    "example": "The legitimacy of the contract was upheld on appeal.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "validity"
+  },
+  {
+    "date": "2026-11-10",
+    "pushed_at": "2026-11-10 15:11:28.113417",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "invalidate",
+    "pos": "v.",
+    "meaning": "使無效",
+    "example": "New evidence invalidated the earlier contract.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "validity"
+  },
+  {
+    "date": "2026-11-10",
+    "pushed_at": "2026-11-10 15:11:28.113417",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "nullify",
+    "pos": "v.",
+    "meaning": "使無效",
+    "example": "The court nullified the agreement.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "validity"
+  },
+  {
+    "date": "2026-11-10",
+    "pushed_at": "2026-11-10 15:11:28.113417",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "termination",
+    "pos": "n.",
+    "meaning": "終止",
+    "example": "Termination requires 60 days' notice.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "validity"
   }
 ]
