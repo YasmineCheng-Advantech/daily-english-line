@@ -19347,5 +19347,70 @@
     "example_rom": "zao nay the nao",
     "example_zh": "最近怎樣？",
     "grammar_point": "dạo này=最近"
+  },
+  {
+    "date": "2026-11-11",
+    "pushed_at": "2026-11-11 14:07:41.723108",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "soft sell",
+    "pos": "phr.",
+    "meaning": "溫和推銷",
+    "example": "The rep prefers a soft sell that builds trust over time.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "soft sell"
+  },
+  {
+    "date": "2026-11-11",
+    "pushed_at": "2026-11-11 14:07:41.723108",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "hard sell",
+    "pos": "phr.",
+    "meaning": "強力推銷",
+    "example": "Customers often react badly to an aggressive hard sell.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "soft sell"
+  },
+  {
+    "date": "2026-11-11",
+    "pushed_at": "2026-11-11 14:07:41.723108",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "negotiation",
+    "pos": "n.",
+    "meaning": "談判",
+    "example": "The negotiation lasted longer than either side expected.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "soft sell"
+  },
+  {
+    "date": "2026-11-11",
+    "pushed_at": "2026-11-11 14:07:41.723108",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "quote",
+    "pos": "n.",
+    "meaning": "報價",
+    "example": "The supplier sent a quote for the entire shipment.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "soft sell"
+  },
+  {
+    "date": "2026-11-11",
+    "pushed_at": "2026-11-11 14:07:41.723108",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "quotation",
+    "pos": "n.",
+    "meaning": "報價單",
+    "example": "Please send us a formal quotation before we proceed.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "soft sell"
   }
 ]
