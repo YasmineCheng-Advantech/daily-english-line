@@ -19502,5 +19502,70 @@
     "example_rom": "toi kan bak si",
     "example_zh": "我需要醫生。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-12",
+    "pushed_at": "2026-11-12 15:05:23.281420",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "discount",
+    "pos": "n.",
+    "meaning": "折扣",
+    "example": "Loyal customers receive a discount on their next purchase.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "sales"
+  },
+  {
+    "date": "2026-11-12",
+    "pushed_at": "2026-11-12 15:05:23.281420",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "markup",
+    "pos": "n.",
+    "meaning": "加價",
+    "example": "The retailer applies a standard markup on every item.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "sales"
+  },
+  {
+    "date": "2026-11-12",
+    "pushed_at": "2026-11-12 15:05:23.281420",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "commission",
+    "pos": "n.",
+    "meaning": "佣金",
+    "example": "The agent earns a commission on every property she sells.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "sales"
+  },
+  {
+    "date": "2026-11-12",
+    "pushed_at": "2026-11-12 15:05:23.281420",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "incentivize",
+    "pos": "v.",
+    "meaning": "激勵",
+    "example": "The company incentivized the sales team with quarterly bonuses.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "sales"
+  },
+  {
+    "date": "2026-11-12",
+    "pushed_at": "2026-11-12 15:05:23.281420",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "pipeline",
+    "pos": "n.",
+    "meaning": "銷售管線",
+    "example": "The rep keeps her sales pipeline full of qualified prospects.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "sales"
   }
 ]
