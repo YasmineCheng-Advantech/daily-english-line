@@ -19657,5 +19657,70 @@
     "example_rom": "zao nay the nao",
     "example_zh": "最近怎樣？",
     "grammar_point": "dạo này=最近"
+  },
+  {
+    "date": "2026-11-13",
+    "pushed_at": "2026-11-13 14:36:36.782518",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "reach an agreement",
+    "pos": "phr.",
+    "meaning": "達成協議",
+    "example": "It took five sessions to reach an agreement.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-11-13",
+    "pushed_at": "2026-11-13 14:36:36.782518",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "forge an agreement",
+    "pos": "phr.",
+    "meaning": "締結協議",
+    "example": "The two CEOs forged an agreement after dinner talks.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-11-13",
+    "pushed_at": "2026-11-13 14:36:36.782518",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "verbal agreement",
+    "pos": "n.",
+    "meaning": "口頭協議",
+    "example": "A verbal agreement preceded the written contract.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-11-13",
+    "pushed_at": "2026-11-13 14:36:36.782518",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "gentleman's agreement",
+    "pos": "n.",
+    "meaning": "君子協定",
+    "example": "They operated under a gentleman's agreement for years.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-11-13",
+    "pushed_at": "2026-11-13 14:36:36.782518",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "commitment",
+    "pos": "n.",
+    "meaning": "承諾",
+    "example": "Both sides made a firm commitment to the timeline.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
   }
 ]
