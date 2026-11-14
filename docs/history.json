@@ -19812,5 +19812,70 @@
     "example_rom": "zao nay the nao",
     "example_zh": "最近怎樣？",
     "grammar_point": "dạo này=最近"
+  },
+  {
+    "date": "2026-11-14",
+    "pushed_at": "2026-11-14 14:14:11.216695",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "joint venture",
+    "pos": "phr.",
+    "meaning": "合資企業",
+    "example": "The joint venture combined resources from both firms.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "joint venture"
+  },
+  {
+    "date": "2026-11-14",
+    "pushed_at": "2026-11-14 14:14:11.216695",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "partnership",
+    "pos": "n.",
+    "meaning": "夥伴關係",
+    "example": "The two firms formed a strategic partnership.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "joint venture"
+  },
+  {
+    "date": "2026-11-14",
+    "pushed_at": "2026-11-14 14:14:11.216695",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "pivot",
+    "pos": "v.",
+    "meaning": "轉型；調整方向",
+    "example": "The startup pivoted to a subscription-based model.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "joint venture"
+  },
+  {
+    "date": "2026-11-14",
+    "pushed_at": "2026-11-14 14:14:11.216695",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "holding company",
+    "pos": "phr.",
+    "meaning": "控股公司",
+    "example": "The holding company owns stakes in several subsidiaries.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "joint venture"
+  },
+  {
+    "date": "2026-11-14",
+    "pushed_at": "2026-11-14 14:14:11.216695",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "market share",
+    "pos": "phr.",
+    "meaning": "市場佔有率",
+    "example": "Aggressive pricing helped the company gain market share.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "joint venture"
   }
 ]
