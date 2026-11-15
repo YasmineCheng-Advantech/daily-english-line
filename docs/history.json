@@ -19967,5 +19967,70 @@
     "example_rom": "doi tyen",
     "example_zh": "換錢",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-15",
+    "pushed_at": "2026-11-15 14:21:22.732267",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "assimilation",
+    "pos": "n.",
+    "meaning": "同化",
+    "example": "Cultural assimilation often requires immigrants to adopt the host country's customs.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "assimilation"
+  },
+  {
+    "date": "2026-11-15",
+    "pushed_at": "2026-11-15 14:21:22.732267",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "segregation",
+    "pos": "n.",
+    "meaning": "隔離；種族隔離",
+    "example": "Segregation in public schools was ruled unconstitutional decades ago.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "assimilation"
+  },
+  {
+    "date": "2026-11-15",
+    "pushed_at": "2026-11-15 14:21:22.732267",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "emissions",
+    "pos": "n.",
+    "meaning": "排放（物）",
+    "example": "Countries pledged to cut carbon emissions by 2030.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "assimilation"
+  },
+  {
+    "date": "2026-11-15",
+    "pushed_at": "2026-11-15 14:21:22.732267",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "desertification",
+    "pos": "n.",
+    "meaning": "沙漠化",
+    "example": "Overgrazing contributes to desertification in arid regions.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "assimilation"
+  },
+  {
+    "date": "2026-11-15",
+    "pushed_at": "2026-11-15 14:21:22.732267",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "erosion",
+    "pos": "n.",
+    "meaning": "侵蝕",
+    "example": "Soil erosion reduces agricultural productivity over time.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "assimilation"
   }
 ]
