@@ -20122,5 +20122,70 @@
     "example_rom": "za san bay",
     "example_zh": "去機場",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-16",
+    "pushed_at": "2026-11-16 14:20:28.760973",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "exit interview",
+    "pos": "phr.",
+    "meaning": "離職面談",
+    "example": "The exit interview revealed concerns about management.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "hr"
+  },
+  {
+    "date": "2026-11-16",
+    "pushed_at": "2026-11-16 14:20:28.760973",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "talent pool",
+    "pos": "phr.",
+    "meaning": "人才庫",
+    "example": "The internship program expands the company's talent pool.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "hr"
+  },
+  {
+    "date": "2026-11-16",
+    "pushed_at": "2026-11-16 14:20:28.760973",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "performance review",
+    "pos": "phr.",
+    "meaning": "績效評估",
+    "example": "Her performance review highlighted strong leadership skills.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "hr"
+  },
+  {
+    "date": "2026-11-16",
+    "pushed_at": "2026-11-16 14:20:28.760973",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "fringe benefits",
+    "pos": "phr.",
+    "meaning": "額外福利",
+    "example": "Fringe benefits include gym memberships and meal allowances.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "hr"
+  },
+  {
+    "date": "2026-11-16",
+    "pushed_at": "2026-11-16 14:20:28.760973",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "nepotism",
+    "pos": "n.",
+    "meaning": "裙帶關係",
+    "example": "The company was criticized for nepotism in hiring.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "hr"
   }
 ]
