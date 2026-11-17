@@ -20277,5 +20277,70 @@
     "example_rom": "toi kan bak si",
     "example_zh": "我需要醫生。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-17",
+    "pushed_at": "2026-11-17 15:49:59.800427",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "debrief",
+    "pos": "v.",
+    "meaning": "匯報；檢討",
+    "example": "The team debriefed after the presentation to discuss what worked.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "de- (去除/相反)"
+  },
+  {
+    "date": "2026-11-17",
+    "pushed_at": "2026-11-17 15:49:59.800427",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "deliver",
+    "pos": "v.",
+    "meaning": "進行（簡報）",
+    "example": "She delivered the pitch without a single stumble.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "de- (去除/相反)"
+  },
+  {
+    "date": "2026-11-17",
+    "pushed_at": "2026-11-17 15:49:59.800427",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "demonstrate",
+    "pos": "v.",
+    "meaning": "示範；展示",
+    "example": "He demonstrated how the tool solves a common problem.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "de- (去除/相反)"
+  },
+  {
+    "date": "2026-11-17",
+    "pushed_at": "2026-11-17 15:49:59.800427",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "decentralization",
+    "pos": "n.",
+    "meaning": "分散化",
+    "example": "Decentralization gave regional offices more autonomy.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "de- (去除/相反)"
+  },
+  {
+    "date": "2026-11-17",
+    "pushed_at": "2026-11-17 15:49:59.800427",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "deviation",
+    "pos": "n.",
+    "meaning": "偏差",
+    "example": "Any deviation from the plan must be reported.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "de- (去除/相反)"
   }
 ]
