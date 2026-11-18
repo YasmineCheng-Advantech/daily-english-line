@@ -20432,5 +20432,70 @@
     "example_rom": "an o nha hang",
     "example_zh": "在餐廳吃。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-18",
+    "pushed_at": "2026-11-18 15:20:51.955840",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "mentoring",
+    "pos": "n.",
+    "meaning": "指導;輔導",
+    "example": "The mentoring program pairs new hires with veterans.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "mentoring"
+  },
+  {
+    "date": "2026-11-18",
+    "pushed_at": "2026-11-18 15:20:51.955840",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "coaching",
+    "pos": "n.",
+    "meaning": "教練指導",
+    "example": "Leadership coaching helped her build confidence.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "mentoring"
+  },
+  {
+    "date": "2026-11-18",
+    "pushed_at": "2026-11-18 15:20:51.955840",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "trailblazer",
+    "pos": "n.",
+    "meaning": "先驅者",
+    "example": "The founder is regarded as a trailblazer in the industry.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "mentoring"
+  },
+  {
+    "date": "2026-11-18",
+    "pushed_at": "2026-11-18 15:20:51.955840",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "authoritative",
+    "pos": "adj.",
+    "meaning": "有權威的",
+    "example": "Her authoritative tone reassured investors during the crisis.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "mentoring"
+  },
+  {
+    "date": "2026-11-18",
+    "pushed_at": "2026-11-18 15:20:51.955840",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "inspiration",
+    "pos": "n.",
+    "meaning": "靈感;激勵",
+    "example": "Her success story was an inspiration to new hires.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "mentoring"
   }
 ]
