@@ -20587,5 +20587,70 @@
     "example_rom": "kon chao me",
     "example_zh": "媽我回來了。",
     "grammar_point": "對父母時自稱con"
+  },
+  {
+    "date": "2026-11-19",
+    "pushed_at": "2026-11-19 15:18:21.880006",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "stockpile",
+    "pos": "v.",
+    "meaning": "囤積庫存",
+    "example": "Retailers stockpiled goods ahead of the holiday season.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "stockpile"
+  },
+  {
+    "date": "2026-11-19",
+    "pushed_at": "2026-11-19 15:18:21.880006",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "deplete",
+    "pos": "v.",
+    "meaning": "耗盡",
+    "example": "Overfishing has depleted many marine species.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "stockpile"
+  },
+  {
+    "date": "2026-11-19",
+    "pushed_at": "2026-11-19 15:18:21.880006",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "warehouse",
+    "pos": "n.",
+    "meaning": "倉庫",
+    "example": "The company built a new warehouse near the port.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "stockpile"
+  },
+  {
+    "date": "2026-11-19",
+    "pushed_at": "2026-11-19 15:18:21.880006",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "sourcing",
+    "pos": "n.",
+    "meaning": "尋找供應商",
+    "example": "Ethical sourcing is now a key company priority.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "stockpile"
+  },
+  {
+    "date": "2026-11-19",
+    "pushed_at": "2026-11-19 15:18:21.880006",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "dispatch",
+    "pos": "v.",
+    "meaning": "派送；調度",
+    "example": "Orders are dispatched within 24 hours of purchase.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "stockpile"
   }
 ]
