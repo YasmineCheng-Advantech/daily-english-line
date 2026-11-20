@@ -20742,5 +20742,70 @@
     "example_rom": "an o nha hang",
     "example_zh": "在餐廳吃。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-20",
+    "pushed_at": "2026-11-20 15:07:44.822256",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "letter of credit",
+    "pos": "n.",
+    "meaning": "信用狀",
+    "example": "The bank issued a letter of credit to guarantee payment.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-11-20",
+    "pushed_at": "2026-11-20 15:07:44.822256",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "cross-border trade",
+    "pos": "n.",
+    "meaning": "跨境貿易",
+    "example": "Cross-border trade grew after the new agreement.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-11-20",
+    "pushed_at": "2026-11-20 15:07:44.822256",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "cross-border transaction",
+    "pos": "n.",
+    "meaning": "跨境交易",
+    "example": "Cross-border transactions require extra compliance checks.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-11-20",
+    "pushed_at": "2026-11-20 15:07:44.822256",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "trade barrier",
+    "pos": "n.",
+    "meaning": "貿易障礙",
+    "example": "New trade barriers slowed exports to the region.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
+  },
+  {
+    "date": "2026-11-20",
+    "pushed_at": "2026-11-20 15:07:44.822256",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "trade route",
+    "pos": "n.",
+    "meaning": "貿易路線",
+    "example": "The ancient trade route connected East and West.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "trade"
   }
 ]
