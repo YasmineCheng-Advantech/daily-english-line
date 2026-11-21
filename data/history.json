@@ -20897,5 +20897,70 @@
     "example_rom": "kon chao me",
     "example_zh": "媽我回來了。",
     "grammar_point": "對父母時自稱con"
+  },
+  {
+    "date": "2026-11-21",
+    "pushed_at": "2026-11-21 14:59:32.228731",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "countermeasure",
+    "pos": "n.",
+    "meaning": "對策;反制措施",
+    "example": "The firm introduced countermeasures against fraud.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "counter- (相反/反制)"
+  },
+  {
+    "date": "2026-11-21",
+    "pushed_at": "2026-11-21 14:59:32.228731",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "counterfeit",
+    "pos": "adj.",
+    "meaning": "仿冒的",
+    "example": "Customs seized a shipment of counterfeit watches.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "counter- (相反/反制)"
+  },
+  {
+    "date": "2026-11-21",
+    "pushed_at": "2026-11-21 14:59:32.228731",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "countervailing duty",
+    "pos": "n.",
+    "meaning": "反補貼稅",
+    "example": "The country imposed a countervailing duty on subsidized imports.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "counter- (相反/反制)"
+  },
+  {
+    "date": "2026-11-21",
+    "pushed_at": "2026-11-21 14:59:32.228731",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "countertrade",
+    "pos": "n.",
+    "meaning": "相對貿易;易貨貿易",
+    "example": "Countertrade let the nation exchange oil for machinery.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "counter- (相反/反制)"
+  },
+  {
+    "date": "2026-11-21",
+    "pushed_at": "2026-11-21 14:59:32.228731",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "plaintiff",
+    "pos": "n.",
+    "meaning": "原告",
+    "example": "The plaintiff sought damages for breach of contract.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "counter- (相反/反制)"
   }
 ]
