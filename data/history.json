@@ -21052,5 +21052,70 @@
     "example_rom": "o gok",
     "example_zh": "在角落",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-22",
+    "pushed_at": "2026-11-22 14:40:38.069074",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "fluent",
+    "pos": "adj.",
+    "meaning": "流利的",
+    "example": "Being fluent in the client's language builds instant rapport.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "fluent"
+  },
+  {
+    "date": "2026-11-22",
+    "pushed_at": "2026-11-22 14:40:38.069074",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "proficient",
+    "pos": "adj.",
+    "meaning": "熟練的",
+    "example": "She is proficient in three languages.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "fluent"
+  },
+  {
+    "date": "2026-11-22",
+    "pushed_at": "2026-11-22 14:40:38.069074",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "wording",
+    "pos": "n.",
+    "meaning": "措辭",
+    "example": "The wording of the announcement caused some confusion.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "fluent"
+  },
+  {
+    "date": "2026-11-22",
+    "pushed_at": "2026-11-22 14:40:38.069074",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "phrasing",
+    "pos": "n.",
+    "meaning": "措辭方式",
+    "example": "Careful phrasing can prevent a message from sounding harsh.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "fluent"
+  },
+  {
+    "date": "2026-11-22",
+    "pushed_at": "2026-11-22 14:40:38.069074",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "rephrase",
+    "pos": "v.",
+    "meaning": "換句話說",
+    "example": "Could you rephrase that so it's easier to understand?",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "fluent"
   }
 ]
