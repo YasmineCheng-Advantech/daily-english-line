@@ -21207,5 +21207,70 @@
     "example_rom": "o gok",
     "example_zh": "在角落",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-23",
+    "pushed_at": "2026-11-23 15:29:05.535177",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "stand one's ground",
+    "pos": "phr.",
+    "meaning": "堅守立場",
+    "example": "The supplier stood its ground despite pressure to cut prices.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "stand one's ground"
+  },
+  {
+    "date": "2026-11-23",
+    "pushed_at": "2026-11-23 15:29:05.535177",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "back down",
+    "pos": "phr.",
+    "meaning": "讓步/退縮",
+    "example": "The supplier backed down on the price increase.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "stand one's ground"
+  },
+  {
+    "date": "2026-11-23",
+    "pushed_at": "2026-11-23 15:29:05.535177",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "give-and-take",
+    "pos": "n.",
+    "meaning": "互相讓步",
+    "example": "Successful negotiations require a spirit of give-and-take.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "stand one's ground"
+  },
+  {
+    "date": "2026-11-23",
+    "pushed_at": "2026-11-23 15:29:05.535177",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "deal-breaker",
+    "pos": "n.",
+    "meaning": "破局因素",
+    "example": "Exclusivity was a deal-breaker for the smaller partner.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "stand one's ground"
+  },
+  {
+    "date": "2026-11-23",
+    "pushed_at": "2026-11-23 15:29:05.535177",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "walk away",
+    "pos": "phr.",
+    "meaning": "放棄離場",
+    "example": "She was prepared to walk away if terms didn't improve.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "stand one's ground"
   }
 ]
