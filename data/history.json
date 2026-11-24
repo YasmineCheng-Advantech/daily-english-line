@@ -21362,5 +21362,70 @@
     "example_rom": "kai moi",
     "example_zh": "新的。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-24",
+    "pushed_at": "2026-11-24 17:48:58.938098",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "competitive edge",
+    "pos": "phr.",
+    "meaning": "競爭優勢",
+    "example": "Innovation gives the firm a competitive edge.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "strategy"
+  },
+  {
+    "date": "2026-11-24",
+    "pushed_at": "2026-11-24 17:48:58.938098",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "spin-off",
+    "pos": "n.",
+    "meaning": "分拆子公司",
+    "example": "The spin-off allowed each unit to focus on its core business.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "strategy"
+  },
+  {
+    "date": "2026-11-24",
+    "pushed_at": "2026-11-24 17:48:58.938098",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "blue-chip",
+    "pos": "adj.",
+    "meaning": "績優的",
+    "example": "The fund invests primarily in blue-chip stocks.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "strategy"
+  },
+  {
+    "date": "2026-11-24",
+    "pushed_at": "2026-11-24 17:48:58.938098",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "first-mover advantage",
+    "pos": "phr.",
+    "meaning": "先發優勢",
+    "example": "Entering the market early gave the firm a first-mover advantage.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "strategy"
+  },
+  {
+    "date": "2026-11-24",
+    "pushed_at": "2026-11-24 17:48:58.938098",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "economies of scale",
+    "pos": "phr.",
+    "meaning": "規模經濟",
+    "example": "Economies of scale lowered the cost per unit.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "strategy"
   }
 ]
