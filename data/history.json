@@ -21517,5 +21517,70 @@
     "example_rom": "choi mua",
     "example_zh": "下雨了。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-25",
+    "pushed_at": "2026-11-25 16:24:34.769216",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "unify",
+    "pos": "v.",
+    "meaning": "統一",
+    "example": "The merger unified two competing brands.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "mono-/uni- (單一)"
+  },
+  {
+    "date": "2026-11-25",
+    "pushed_at": "2026-11-25 16:24:34.769216",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "unification",
+    "pos": "n.",
+    "meaning": "統一",
+    "example": "Unification of the two branches simplified reporting.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "mono-/uni- (單一)"
+  },
+  {
+    "date": "2026-11-25",
+    "pushed_at": "2026-11-25 16:24:34.769216",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "uniform",
+    "pos": "adj.",
+    "meaning": "一致的;統一的",
+    "example": "The company applies uniform pricing across regions.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "mono-/uni- (單一)"
+  },
+  {
+    "date": "2026-11-25",
+    "pushed_at": "2026-11-25 16:24:34.769216",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "monopolize",
+    "pos": "v.",
+    "meaning": "壟斷",
+    "example": "The firm tried to monopolize the local market.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "mono-/uni- (單一)"
+  },
+  {
+    "date": "2026-11-25",
+    "pushed_at": "2026-11-25 16:24:34.769216",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "monopoly",
+    "pos": "n.",
+    "meaning": "壟斷",
+    "example": "The regulator broke up the company's monopoly.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "mono-/uni- (單一)"
   }
 ]
