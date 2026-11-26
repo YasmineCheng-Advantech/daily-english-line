@@ -21672,5 +21672,70 @@
     "example_rom": "chung chien",
     "example_zh": "煎蛋",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-26",
+    "pushed_at": "2026-11-26 16:09:38.307379",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "self-funded",
+    "pos": "adj.",
+    "meaning": "自籌資金的",
+    "example": "Being self-funded gave the founders more control over company direction.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "self-funded"
+  },
+  {
+    "date": "2026-11-26",
+    "pushed_at": "2026-11-26 16:09:38.307379",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "bootstrapped",
+    "pos": "v.",
+    "meaning": "自力籌資經營",
+    "example": "The founders bootstrapped the company for two years before taking outside investment.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "self-funded"
+  },
+  {
+    "date": "2026-11-26",
+    "pushed_at": "2026-11-26 16:09:38.307379",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "unicorn",
+    "pos": "n.",
+    "meaning": "獨角獸企業",
+    "example": "The ride-sharing app became a unicorn just three years after launch.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "self-funded"
+  },
+  {
+    "date": "2026-11-26",
+    "pushed_at": "2026-11-26 16:09:38.307379",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "decacorn",
+    "pos": "n.",
+    "meaning": "十角獸企業",
+    "example": "Few startups ever reach decacorn status with a valuation above ten billion dollars.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "self-funded"
+  },
+  {
+    "date": "2026-11-26",
+    "pushed_at": "2026-11-26 16:09:38.307379",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "soonicorn",
+    "pos": "n.",
+    "meaning": "準獨角獸企業",
+    "example": "Investors were betting early on the soonicorn before its valuation exploded.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "self-funded"
   }
 ]
