@@ -21827,5 +21827,70 @@
     "example_rom": "lay kai kia",
     "example_zh": "拿那個",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-27",
+    "pushed_at": "2026-11-27 16:20:23.383718",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "underinvest",
+    "pos": "v.",
+    "meaning": "投資不足",
+    "example": "The firm chose to underinvest in staff training.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "underinvest"
+  },
+  {
+    "date": "2026-11-27",
+    "pushed_at": "2026-11-27 16:20:23.383718",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overinvest",
+    "pos": "v.",
+    "meaning": "過度投資",
+    "example": "They decided not to overinvest in unproven technology.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "underinvest"
+  },
+  {
+    "date": "2026-11-27",
+    "pushed_at": "2026-11-27 16:20:23.383718",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "backlog",
+    "pos": "n.",
+    "meaning": "積壓工作",
+    "example": "The team worked overtime to clear the order backlog.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "underinvest"
+  },
+  {
+    "date": "2026-11-27",
+    "pushed_at": "2026-11-27 16:20:23.383718",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "optimize",
+    "pos": "v.",
+    "meaning": "優化",
+    "example": "The software helps optimize delivery routes.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "underinvest"
+  },
+  {
+    "date": "2026-11-27",
+    "pushed_at": "2026-11-27 16:20:23.383718",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "capacity",
+    "pos": "n.",
+    "meaning": "產能",
+    "example": "The plant is operating near full capacity.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "underinvest"
   }
 ]
