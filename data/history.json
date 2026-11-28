@@ -21982,5 +21982,70 @@
     "example_rom": "chung chien",
     "example_zh": "煎蛋",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-28",
+    "pushed_at": "2026-11-28 15:41:09.344964",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "malfunction",
+    "pos": "n./v.",
+    "meaning": "故障",
+    "example": "The device malfunctioned within the first week.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "customer_service"
+  },
+  {
+    "date": "2026-11-28",
+    "pushed_at": "2026-11-28 15:41:09.344964",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "glitch",
+    "pos": "n.",
+    "meaning": "小故障",
+    "example": "A software glitch delayed several orders.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "customer_service"
+  },
+  {
+    "date": "2026-11-28",
+    "pushed_at": "2026-11-28 15:41:09.344964",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "helpdesk",
+    "pos": "n.",
+    "meaning": "服務台",
+    "example": "Call the helpdesk if you experience any issues.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "customer_service"
+  },
+  {
+    "date": "2026-11-28",
+    "pushed_at": "2026-11-28 15:41:09.344964",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "hotline",
+    "pos": "n.",
+    "meaning": "服務專線",
+    "example": "Customers can reach the hotline around the clock.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "customer_service"
+  },
+  {
+    "date": "2026-11-28",
+    "pushed_at": "2026-11-28 15:41:09.344964",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "call center",
+    "pos": "n.",
+    "meaning": "客服中心",
+    "example": "The call center handles thousands of calls a day.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "customer_service"
   }
 ]
