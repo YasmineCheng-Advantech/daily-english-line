@@ -22137,5 +22137,70 @@
     "example_rom": "it duong",
     "example_zh": "少糖",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-29",
+    "pushed_at": "2026-11-29 15:18:13.702817",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "transaction",
+    "pos": "n.",
+    "meaning": "交易",
+    "example": "The payment system processes thousands of transactions daily.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "trans- (轉移/跨越)"
+  },
+  {
+    "date": "2026-11-29",
+    "pushed_at": "2026-11-29 15:18:13.702817",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "transparent",
+    "pos": "adj.",
+    "meaning": "透明的",
+    "example": "The company stayed transparent about the delays.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "trans- (轉移/跨越)"
+  },
+  {
+    "date": "2026-11-29",
+    "pushed_at": "2026-11-29 15:18:13.702817",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "transparency",
+    "pos": "n.",
+    "meaning": "透明度",
+    "example": "Transparency builds trust between a company and its clients.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "trans- (轉移/跨越)"
+  },
+  {
+    "date": "2026-11-29",
+    "pushed_at": "2026-11-29 15:18:13.702817",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "transition",
+    "pos": "n.",
+    "meaning": "轉場",
+    "example": "A smooth transition between slides kept the flow natural.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "trans- (轉移/跨越)"
+  },
+  {
+    "date": "2026-11-29",
+    "pushed_at": "2026-11-29 15:18:13.702817",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "transitional",
+    "pos": "adj.",
+    "meaning": "過渡的",
+    "example": "A transitional plan was set up for the merger.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "trans- (轉移/跨越)"
   }
 ]
