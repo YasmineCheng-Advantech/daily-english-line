@@ -22292,5 +22292,70 @@
     "example_rom": "it duong",
     "example_zh": "少糖",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-11-30",
+    "pushed_at": "2026-11-30 16:09:08.674484",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "understate",
+    "pos": "v.",
+    "meaning": "輕描淡寫",
+    "example": "She understated the cost overruns to keep talks calm.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "understate"
+  },
+  {
+    "date": "2026-11-30",
+    "pushed_at": "2026-11-30 16:09:08.674484",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "downplay",
+    "pos": "v.",
+    "meaning": "淡化",
+    "example": "The negotiator downplayed the delay's impact.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "understate"
+  },
+  {
+    "date": "2026-11-30",
+    "pushed_at": "2026-11-30 16:09:08.674484",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "close the deal",
+    "pos": "phr.",
+    "meaning": "達成協議",
+    "example": "It took three meetings to finally close the deal.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "understate"
+  },
+  {
+    "date": "2026-11-30",
+    "pushed_at": "2026-11-30 16:09:08.674484",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "hammer out",
+    "pos": "phr.",
+    "meaning": "敲定細節",
+    "example": "The lawyers hammered out the remaining details overnight.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "understate"
+  },
+  {
+    "date": "2026-11-30",
+    "pushed_at": "2026-11-30 16:09:08.674484",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "iron out",
+    "pos": "phr.",
+    "meaning": "解決細節問題",
+    "example": "They ironed out their differences before signing.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "understate"
   }
 ]
