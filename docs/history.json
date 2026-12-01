@@ -22447,5 +22447,70 @@
     "example_rom": "di som",
     "example_zh": "早點去",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-01",
+    "pushed_at": "2026-12-01 23:59:30.658749",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "precipitate",
+    "pos": "v.",
+    "meaning": "促成;導致",
+    "example": "The scandal precipitated his resignation.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "precipitate"
+  },
+  {
+    "date": "2026-12-01",
+    "pushed_at": "2026-12-01 23:59:30.658749",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "postpone",
+    "pos": "v.",
+    "meaning": "延後",
+    "example": "The launch was postponed due to supply issues.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "precipitate"
+  },
+  {
+    "date": "2026-12-01",
+    "pushed_at": "2026-12-01 23:59:30.658749",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "dubious",
+    "pos": "adj.",
+    "meaning": "可疑的;不確定的",
+    "example": "The evidence for the theory is dubious at best.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "precipitate"
+  },
+  {
+    "date": "2026-12-01",
+    "pushed_at": "2026-12-01 23:59:30.658749",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "pragmatic",
+    "pos": "adj.",
+    "meaning": "務實的",
+    "example": "She took a pragmatic approach to solving the issue.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "precipitate"
+  },
+  {
+    "date": "2026-12-01",
+    "pushed_at": "2026-12-01 23:59:30.658749",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "rigorous",
+    "pos": "adj.",
+    "meaning": "嚴謹的;嚴格的",
+    "example": "The study followed a rigorous methodology.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "precipitate"
   }
 ]
