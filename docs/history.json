@@ -22602,5 +22602,70 @@
     "example_rom": "it duong",
     "example_zh": "少糖",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-03",
+    "pushed_at": "2026-12-03 05:36:02.037752",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "virtualization",
+    "pos": "n.",
+    "meaning": "虛擬化",
+    "example": "Virtualization let one server run several isolated systems.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "technology_it"
+  },
+  {
+    "date": "2026-12-03",
+    "pushed_at": "2026-12-03 05:36:02.037752",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "virtual machine",
+    "pos": "n.",
+    "meaning": "虛擬機器",
+    "example": "Each developer tested code on a separate virtual machine.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "technology_it"
+  },
+  {
+    "date": "2026-12-03",
+    "pushed_at": "2026-12-03 05:36:02.037752",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "container",
+    "pos": "n.",
+    "meaning": "容器",
+    "example": "The application was packaged into a lightweight container.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "technology_it"
+  },
+  {
+    "date": "2026-12-03",
+    "pushed_at": "2026-12-03 05:36:02.037752",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "microservice",
+    "pos": "n.",
+    "meaning": "微服務",
+    "example": "The team split the monolith into smaller microservices.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "technology_it"
+  },
+  {
+    "date": "2026-12-03",
+    "pushed_at": "2026-12-03 05:36:02.037752",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "API",
+    "pos": "n.",
+    "meaning": "應用程式介面",
+    "example": "The API allows third-party apps to access customer data.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "technology_it"
   }
 ]
