@@ -22757,5 +22757,70 @@
     "example_rom": "sin chow, zut vui duoc gap ban",
     "example_zh": "你好，很高興認識你。",
     "grammar_point": "xin 是禮貌前綴，讓招呼更客氣"
+  },
+  {
+    "date": "2026-12-04",
+    "pushed_at": "2026-12-04 09:00:43.276267",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "brand recall",
+    "pos": "phr.",
+    "meaning": "品牌記憶度",
+    "example": "Repeated exposure improves brand recall among shoppers.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-12-04",
+    "pushed_at": "2026-12-04 09:00:43.276267",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "referral",
+    "pos": "n.",
+    "meaning": "推薦；介紹",
+    "example": "Most of our new clients come from customer referrals.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-12-04",
+    "pushed_at": "2026-12-04 09:00:43.276267",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "retainer",
+    "pos": "n.",
+    "meaning": "保留費；顧問費",
+    "example": "The consultant works for the company on a monthly retainer.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-12-04",
+    "pushed_at": "2026-12-04 09:00:43.276267",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "receipt",
+    "pos": "n.",
+    "meaning": "收據",
+    "example": "Please keep the receipt in case you need a refund.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
+  },
+  {
+    "date": "2026-12-04",
+    "pushed_at": "2026-12-04 09:00:43.276267",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "retain",
+    "pos": "v.",
+    "meaning": "留住（客戶）",
+    "example": "Great service helps the company retain its top clients.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "re- (再次)"
   }
 ]
