@@ -22912,5 +22912,70 @@
     "example_rom": "di som",
     "example_zh": "早點去",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-05",
+    "pushed_at": "2026-12-05 15:38:07.963057",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "appreciative",
+    "pos": "adj.",
+    "meaning": "感激的;賞識的",
+    "example": "She was appreciative of the extra effort the team made.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "appreciative"
+  },
+  {
+    "date": "2026-12-05",
+    "pushed_at": "2026-12-05 15:38:07.963057",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "grateful",
+    "pos": "adj.",
+    "meaning": "感激的",
+    "example": "The customer was grateful for the quick refund.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "appreciative"
+  },
+  {
+    "date": "2026-12-05",
+    "pushed_at": "2026-12-05 15:38:07.963057",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "live chat",
+    "pos": "n.",
+    "meaning": "即時聊天",
+    "example": "Live chat support resolved my issue in minutes.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "appreciative"
+  },
+  {
+    "date": "2026-12-05",
+    "pushed_at": "2026-12-05 15:38:07.963057",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "self-service",
+    "pos": "n.",
+    "meaning": "自助服務",
+    "example": "The kiosk offers self-service check-in for guests.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "appreciative"
+  },
+  {
+    "date": "2026-12-05",
+    "pushed_at": "2026-12-05 15:38:07.963057",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "ticketing system",
+    "pos": "n.",
+    "meaning": "工單系統",
+    "example": "Every complaint is logged in the ticketing system.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "appreciative"
   }
 ]
