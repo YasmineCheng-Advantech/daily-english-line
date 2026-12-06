@@ -23067,5 +23067,70 @@
     "example_rom": "zao nay the nao",
     "example_zh": "最近怎樣？",
     "grammar_point": "dạo này=最近"
+  },
+  {
+    "date": "2026-12-06",
+    "pushed_at": "2026-12-06 15:24:59.533258",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "downcycle",
+    "pos": "n.",
+    "meaning": "景氣下降期",
+    "example": "Chipmakers cut capital spending during the industry's latest downcycle.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "downcycle"
+  },
+  {
+    "date": "2026-12-06",
+    "pushed_at": "2026-12-06 15:24:59.533258",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "upcycle",
+    "pos": "n.",
+    "meaning": "景氣上升期",
+    "example": "Strong AI demand triggered a fresh upcycle for memory chip makers.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "downcycle"
+  },
+  {
+    "date": "2026-12-06",
+    "pushed_at": "2026-12-06 15:24:59.533258",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "logic",
+    "pos": "n.",
+    "meaning": "邏輯晶片",
+    "example": "Logic chips are the core of many AI and computing systems.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "downcycle"
+  },
+  {
+    "date": "2026-12-06",
+    "pushed_at": "2026-12-06 15:24:59.533258",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "mask",
+    "pos": "n.",
+    "meaning": "光罩",
+    "example": "A defect on the mask can affect many wafers.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "downcycle"
+  },
+  {
+    "date": "2026-12-06",
+    "pushed_at": "2026-12-06 15:24:59.533258",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "reticle",
+    "pos": "n.",
+    "meaning": "掩膜版",
+    "example": "The reticle was inspected before exposure.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "downcycle"
   }
 ]
