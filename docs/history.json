@@ -23222,5 +23222,70 @@
     "example_rom": "lay kai kia",
     "example_zh": "拿那個",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-07",
+    "pushed_at": "2026-12-07 15:59:15.435772",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "audience",
+    "pos": "n.",
+    "meaning": "觀眾；受眾",
+    "example": "The campaign was designed to appeal to a younger audience.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-12-07",
+    "pushed_at": "2026-12-07 15:59:15.435772",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "branding",
+    "pos": "n.",
+    "meaning": "品牌塑造",
+    "example": "Consistent branding helps customers recognize a company instantly.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-12-07",
+    "pushed_at": "2026-12-07 15:59:15.435772",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "advertisement",
+    "pos": "n.",
+    "meaning": "廣告",
+    "example": "The advertisement ran during the most popular TV slot of the night.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-12-07",
+    "pushed_at": "2026-12-07 15:59:15.435772",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "advertise",
+    "pos": "v.",
+    "meaning": "做廣告",
+    "example": "The startup decided to advertise its product on social media.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
+  },
+  {
+    "date": "2026-12-07",
+    "pushed_at": "2026-12-07 15:59:15.435772",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "promote",
+    "pos": "v.",
+    "meaning": "促銷；推廣",
+    "example": "The store is promoting its new line of skincare products this month.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "marketing"
   }
 ]
