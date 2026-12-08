@@ -23377,5 +23377,70 @@
     "example_rom": "tam biet, hen gap lai!",
     "example_zh": "再見，下次見！",
     "grammar_point": "hẹn gặp lại = 期待再相見（下次見的固定說法）"
+  },
+  {
+    "date": "2026-12-08",
+    "pushed_at": "2026-12-08 18:52:43.160619",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "amendment",
+    "pos": "n.",
+    "meaning": "修正案",
+    "example": "An amendment was attached to update the pricing schedule.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-12-08",
+    "pushed_at": "2026-12-08 18:52:43.160619",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "assignment",
+    "pos": "n.",
+    "meaning": "轉讓",
+    "example": "Assignment of rights requires written approval.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-12-08",
+    "pushed_at": "2026-12-08 18:52:43.160619",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "garnishment",
+    "pos": "n.",
+    "meaning": "扣押",
+    "example": "Garnishment proceedings began after the default.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-12-08",
+    "pushed_at": "2026-12-08 18:52:43.160619",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "easement",
+    "pos": "n.",
+    "meaning": "地役權",
+    "example": "The easement grants the utility company access to the land.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
+  },
+  {
+    "date": "2026-12-08",
+    "pushed_at": "2026-12-08 18:52:43.160619",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "installment",
+    "pos": "n.",
+    "meaning": "分期付款",
+    "example": "The equipment was paid for in monthly installments.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "-ment (名詞化:狀態結果)"
   }
 ]
