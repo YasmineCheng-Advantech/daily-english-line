@@ -23532,5 +23532,70 @@
     "example_rom": "o gok",
     "example_zh": "在角落",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-09",
+    "pushed_at": "2026-12-09 19:12:09.633914",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "recourse",
+    "pos": "n.",
+    "meaning": "追索權",
+    "example": "The client had no recourse once the deadline passed.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "recourse"
+  },
+  {
+    "date": "2026-12-09",
+    "pushed_at": "2026-12-09 19:12:09.633914",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "remedy",
+    "pos": "n.",
+    "meaning": "補救辦法",
+    "example": "The buyer's sole remedy is a full refund.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "recourse"
+  },
+  {
+    "date": "2026-12-09",
+    "pushed_at": "2026-12-09 19:12:09.633914",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "expiry",
+    "pos": "n.",
+    "meaning": "到期",
+    "example": "The contract's expiry falls at year-end.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "recourse"
+  },
+  {
+    "date": "2026-12-09",
+    "pushed_at": "2026-12-09 19:12:09.633914",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "violation",
+    "pos": "n.",
+    "meaning": "違反",
+    "example": "The dispute arose from a violation of the exclusivity term.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "recourse"
+  },
+  {
+    "date": "2026-12-09",
+    "pushed_at": "2026-12-09 19:12:09.633914",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "violate",
+    "pos": "v.",
+    "meaning": "違反",
+    "example": "The supplier violated the confidentiality provision.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "recourse"
   }
 ]
