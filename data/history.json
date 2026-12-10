@@ -23687,5 +23687,70 @@
     "example_rom": "di som",
     "example_zh": "早點去",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-10",
+    "pushed_at": "2026-12-10 22:22:48.943715",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "supply shock",
+    "pos": "n.",
+    "meaning": "供給衝擊",
+    "example": "The oil embargo caused a severe supply shock.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "supply shock"
+  },
+  {
+    "date": "2026-12-10",
+    "pushed_at": "2026-12-10 22:22:48.943715",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "demand shock",
+    "pos": "n.",
+    "meaning": "需求衝擊",
+    "example": "The pandemic triggered an unprecedented demand shock.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "supply shock"
+  },
+  {
+    "date": "2026-12-10",
+    "pushed_at": "2026-12-10 22:22:48.943715",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "microeconomic",
+    "pos": "adj.",
+    "meaning": "個體經濟的",
+    "example": "Microeconomic factors affect individual firm pricing.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "supply shock"
+  },
+  {
+    "date": "2026-12-10",
+    "pushed_at": "2026-12-10 22:22:48.943715",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "austerity",
+    "pos": "n.",
+    "meaning": "撙節政策",
+    "example": "The government introduced austerity measures to cut debt.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "supply shock"
+  },
+  {
+    "date": "2026-12-10",
+    "pushed_at": "2026-12-10 22:22:48.943715",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "globalization",
+    "pos": "n.",
+    "meaning": "全球化",
+    "example": "Globalization has increased competition across industries.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "supply shock"
   }
 ]
