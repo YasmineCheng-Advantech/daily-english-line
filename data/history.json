@@ -23842,5 +23842,70 @@
     "example_rom": "toi biet",
     "example_zh": "我知道。",
     "grammar_point": "biết也表「會(某技能)」"
+  },
+  {
+    "date": "2026-12-11",
+    "pushed_at": "2026-12-11 22:57:31.866368",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "leverage ratio",
+    "pos": "phr.",
+    "meaning": "槓桿比率",
+    "example": "Regulators require banks to maintain a minimum leverage ratio.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "finance"
+  },
+  {
+    "date": "2026-12-11",
+    "pushed_at": "2026-12-11 22:57:31.866368",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "arbitrage",
+    "pos": "n.",
+    "meaning": "套利",
+    "example": "Traders profited from arbitrage between two exchanges.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "finance"
+  },
+  {
+    "date": "2026-12-11",
+    "pushed_at": "2026-12-11 22:57:31.866368",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "bull market",
+    "pos": "phr.",
+    "meaning": "牛市",
+    "example": "Investors grew confident during the prolonged bull market.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "finance"
+  },
+  {
+    "date": "2026-12-11",
+    "pushed_at": "2026-12-11 22:57:31.866368",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "bear market",
+    "pos": "phr.",
+    "meaning": "熊市",
+    "example": "The bear market wiped out months of investment gains.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "finance"
+  },
+  {
+    "date": "2026-12-11",
+    "pushed_at": "2026-12-11 22:57:31.866368",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "compound interest",
+    "pos": "n.",
+    "meaning": "複利",
+    "example": "Compound interest accelerates the growth of savings.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "finance"
   }
 ]
