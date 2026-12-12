@@ -23997,5 +23997,70 @@
     "example_rom": "chung chien",
     "example_zh": "煎蛋",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-12",
+    "pushed_at": "2026-12-12 22:43:47.309668",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overdraw",
+    "pos": "v.",
+    "meaning": "透支",
+    "example": "He accidentally overdrew his checking account.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-12-12",
+    "pushed_at": "2026-12-12 22:43:47.309668",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overvalued",
+    "pos": "adj.",
+    "meaning": "高估的",
+    "example": "Analysts believe the stock is overvalued.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-12-12",
+    "pushed_at": "2026-12-12 22:43:47.309668",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overheated",
+    "pos": "adj.",
+    "meaning": "過熱的",
+    "example": "Regulators worry the property market is overheated.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-12-12",
+    "pushed_at": "2026-12-12 22:43:47.309668",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overnight rate",
+    "pos": "n.",
+    "meaning": "隔夜拆款利率",
+    "example": "The central bank adjusted the overnight rate.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-12-12",
+    "pushed_at": "2026-12-12 22:43:47.309668",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overstatement",
+    "pos": "n.",
+    "meaning": "高估陳述",
+    "example": "The overstatement of revenue misled investors.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
   }
 ]
