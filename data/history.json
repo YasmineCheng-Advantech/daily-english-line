@@ -24152,5 +24152,70 @@
     "example_rom": "it duong",
     "example_zh": "少糖",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-13",
+    "pushed_at": "2026-12-13 21:19:25.379272",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "latitude",
+    "pos": "n.",
+    "meaning": "自由度/餘地",
+    "example": "Negotiators were given latitude to modify minor terms.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "latitude"
+  },
+  {
+    "date": "2026-12-13",
+    "pushed_at": "2026-12-13 21:19:25.379272",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "leeway",
+    "pos": "n.",
+    "meaning": "迴旋餘地",
+    "example": "The manager was given some leeway to adjust the offer.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "latitude"
+  },
+  {
+    "date": "2026-12-13",
+    "pushed_at": "2026-12-13 21:19:25.379272",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "hold firm",
+    "pos": "phr.",
+    "meaning": "堅持立場",
+    "example": "The union held firm on its wage demands.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "latitude"
+  },
+  {
+    "date": "2026-12-13",
+    "pushed_at": "2026-12-13 21:19:25.379272",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "common ground",
+    "pos": "n.",
+    "meaning": "共同點",
+    "example": "Finding common ground took longer than expected.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "latitude"
+  },
+  {
+    "date": "2026-12-13",
+    "pushed_at": "2026-12-13 21:19:25.379272",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "rigid",
+    "pos": "adj.",
+    "meaning": "僵化的",
+    "example": "Their rigid stance made compromise difficult.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "latitude"
   }
 ]
