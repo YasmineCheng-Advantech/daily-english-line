@@ -24307,5 +24307,70 @@
     "example_rom": "chung chien",
     "example_zh": "煎蛋",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-14",
+    "pushed_at": "2026-12-14 21:57:08.520391",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "freelancer",
+    "pos": "n.",
+    "meaning": "自由撰稿人",
+    "example": "Many outlets now depend on freelancers instead of staff writers.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "freelancer"
+  },
+  {
+    "date": "2026-12-14",
+    "pushed_at": "2026-12-14 21:57:08.520391",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "staff writer",
+    "pos": "n.",
+    "meaning": "專職撰稿記者",
+    "example": "As a staff writer, she covers three beats a week.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "freelancer"
+  },
+  {
+    "date": "2026-12-14",
+    "pushed_at": "2026-12-14 21:57:08.520391",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "uplink",
+    "pos": "n.",
+    "meaning": "上鏈訊號傳輸",
+    "example": "The crew set up a satellite uplink from the disaster site.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "freelancer"
+  },
+  {
+    "date": "2026-12-14",
+    "pushed_at": "2026-12-14 21:57:08.520391",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "downlink",
+    "pos": "n.",
+    "meaning": "下鏈訊號接收",
+    "example": "The station received the downlink seconds before airing it.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "freelancer"
+  },
+  {
+    "date": "2026-12-14",
+    "pushed_at": "2026-12-14 21:57:08.520391",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "dead air",
+    "pos": "n.",
+    "meaning": "空白播出時段",
+    "example": "A technical glitch caused ten seconds of dead air.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "freelancer"
   }
 ]
