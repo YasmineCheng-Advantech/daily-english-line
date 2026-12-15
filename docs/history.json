@@ -24462,5 +24462,70 @@
     "example_rom": "za san bay",
     "example_zh": "去機場",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-16",
+    "pushed_at": "2026-12-16 03:29:34.894734",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "annexation",
+    "pos": "n.",
+    "meaning": "併吞",
+    "example": "The annexation of the territory sparked international outrage.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-12-16",
+    "pushed_at": "2026-12-16 03:29:34.894734",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "insurrection",
+    "pos": "n.",
+    "meaning": "暴動",
+    "example": "The insurrection was quickly suppressed by security forces.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-12-16",
+    "pushed_at": "2026-12-16 03:29:34.894734",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "coup d'état",
+    "pos": "n.",
+    "meaning": "政變",
+    "example": "The military staged a coup d'état to seize power.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-12-16",
+    "pushed_at": "2026-12-16 03:29:34.894734",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "monarchy",
+    "pos": "n.",
+    "meaning": "君主制",
+    "example": "The country transitioned from a monarchy to a republic.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
+  },
+  {
+    "date": "2026-12-16",
+    "pushed_at": "2026-12-16 03:29:34.894734",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "plebiscite",
+    "pos": "n.",
+    "meaning": "公民投票",
+    "example": "A plebiscite will determine the territory's future status.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "politics"
   }
 ]
