@@ -24707,5 +24707,70 @@
     "example_rom": "doi tyen",
     "example_zh": "換錢",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-17",
+    "pushed_at": "2026-12-17 13:45:22.797241",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overtone",
+    "pos": "n.",
+    "meaning": "弦外之音",
+    "example": "There was a hint of frustration in the overtone of his message.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-12-17",
+    "pushed_at": "2026-12-17 13:45:22.797241",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "voiceover",
+    "pos": "n.",
+    "meaning": "旁白配音",
+    "example": "A professional voiceover narrated the product demo video.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-12-17",
+    "pushed_at": "2026-12-17 13:45:22.797241",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overspend",
+    "pos": "v.",
+    "meaning": "超支",
+    "example": "The department tends to overspend on travel.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-12-17",
+    "pushed_at": "2026-12-17 13:45:22.797241",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overrun",
+    "pos": "n.",
+    "meaning": "超支;超時",
+    "example": "The project suffered a significant cost overrun.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
+  },
+  {
+    "date": "2026-12-17",
+    "pushed_at": "2026-12-17 13:45:22.797241",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overtime",
+    "pos": "n.",
+    "meaning": "加班",
+    "example": "Employees are paid extra for overtime work.",
+    "source": "bank",
+    "cluster_mode": "root",
+    "cluster_key": "over- (過度)"
   }
 ]
