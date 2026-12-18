@@ -24862,5 +24862,70 @@
     "example_rom": "vung, em hieu zoi",
     "example_zh": "是的，我懂了。",
     "grammar_point": "vâng 放句首表禮貌肯定；rồi = 了（表完成）"
+  },
+  {
+    "date": "2026-12-18",
+    "pushed_at": "2026-12-18 13:12:44.476610",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "intern",
+    "pos": "n.",
+    "meaning": "實習生",
+    "example": "The intern impressed everyone with her initiative.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "intern"
+  },
+  {
+    "date": "2026-12-18",
+    "pushed_at": "2026-12-18 13:12:44.476610",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "trainee",
+    "pos": "n.",
+    "meaning": "受訓者;實習員",
+    "example": "Trainees rotate through several departments.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "intern"
+  },
+  {
+    "date": "2026-12-18",
+    "pushed_at": "2026-12-18 13:12:44.476610",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "workplace harassment",
+    "pos": "phr.",
+    "meaning": "職場騷擾",
+    "example": "The firm adopted a zero-tolerance policy on workplace harassment.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "intern"
+  },
+  {
+    "date": "2026-12-18",
+    "pushed_at": "2026-12-18 13:12:44.476610",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "staffing",
+    "pos": "n.",
+    "meaning": "人力配置",
+    "example": "Seasonal staffing needs increase during the holidays.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "intern"
+  },
+  {
+    "date": "2026-12-18",
+    "pushed_at": "2026-12-18 13:12:44.476610",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "redundancy",
+    "pos": "n.",
+    "meaning": "職位冗餘",
+    "example": "Automation led to redundancy for several positions.",
+    "source": "bank",
+    "cluster_mode": "synonym",
+    "cluster_key": "intern"
   }
 ]
