@@ -25017,5 +25017,70 @@
     "example_rom": "chung chien",
     "example_zh": "煎蛋",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-19",
+    "pushed_at": "2026-12-19 13:02:36.118585",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "underqualified",
+    "pos": "adj.",
+    "meaning": "資格不足的",
+    "example": "The candidate was underqualified for the senior role.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "underqualified"
+  },
+  {
+    "date": "2026-12-19",
+    "pushed_at": "2026-12-19 13:02:36.118585",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "overqualified",
+    "pos": "adj.",
+    "meaning": "資格過高的",
+    "example": "She was overqualified but took the job anyway.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "underqualified"
+  },
+  {
+    "date": "2026-12-19",
+    "pushed_at": "2026-12-19 13:02:36.118585",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "credential",
+    "pos": "n.",
+    "meaning": "資格證明",
+    "example": "Applicants must present valid professional credentials.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "underqualified"
+  },
+  {
+    "date": "2026-12-19",
+    "pushed_at": "2026-12-19 13:02:36.118585",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "recruit",
+    "pos": "v.",
+    "meaning": "招募",
+    "example": "The company plans to recruit fifty new engineers this year.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "underqualified"
+  },
+  {
+    "date": "2026-12-19",
+    "pushed_at": "2026-12-19 13:02:36.118585",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "candidate",
+    "pos": "n.",
+    "meaning": "應徵者",
+    "example": "Three candidates were shortlisted for the final round.",
+    "source": "bank",
+    "cluster_mode": "antonym",
+    "cluster_key": "underqualified"
   }
 ]
