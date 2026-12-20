@@ -25172,5 +25172,70 @@
     "example_rom": "an o nha hang",
     "example_zh": "在餐廳吃。",
     "grammar_point": ""
+  },
+  {
+    "date": "2026-12-20",
+    "pushed_at": "2026-12-20 12:53:08.427549",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "obligation",
+    "pos": "n.",
+    "meaning": "義務",
+    "example": "Each party has an obligation to notify of changes.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-12-20",
+    "pushed_at": "2026-12-20 12:53:08.427549",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "obligatory",
+    "pos": "adj.",
+    "meaning": "義務性的",
+    "example": "Insurance coverage is obligatory under the lease.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-12-20",
+    "pushed_at": "2026-12-20 12:53:08.427549",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "signatory",
+    "pos": "n.",
+    "meaning": "簽署人",
+    "example": "All signatories must initial each page.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-12-20",
+    "pushed_at": "2026-12-20 12:53:08.427549",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "witness",
+    "pos": "v.",
+    "meaning": "見證",
+    "example": "A notary witnessed the signing of the deed.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
+  },
+  {
+    "date": "2026-12-20",
+    "pushed_at": "2026-12-20 12:53:08.427549",
+    "trigger": "schedule",
+    "lang": "en",
+    "word": "notarize",
+    "pos": "v.",
+    "meaning": "公證",
+    "example": "The document must be notarized before filing.",
+    "source": "bank",
+    "cluster_mode": "theme",
+    "cluster_key": "contracts_legal"
   }
 ]
