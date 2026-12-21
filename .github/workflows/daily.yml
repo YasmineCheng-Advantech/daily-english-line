@@ -45,13 +45,22 @@ jobs:
         # 先寫紀錄、把文字訊息存起來，等語音做好再一起送（語音失敗也會照樣送文字）
         run: python push.py --lang en --defer-send out/messages.json
 
+      # 今日新聞由每天早上排程的 Claude 工作階段寫好，放在 claude/news-feed 分支（見 scripts/save_news.py）
+      - name: Fetch today's news brief
+        if: hashFiles('out/messages.json') != ''
+        continue-on-error: true
+        run: |
+          git fetch --depth=1 origin claude/news-feed
+          git show FETCH_HEAD:news/latest.json > out/news.json
+          cat out/news.json
+
       - name: Build today's audio
         id: build
         if: hashFiles('out/messages.json') != ''
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 scripts/build_podcast.py --out out/podcast
+        run: python3 scripts/build_podcast.py --out out/podcast --news out/news.json
 
       - name: Upload audio to this month's release
         id: upload

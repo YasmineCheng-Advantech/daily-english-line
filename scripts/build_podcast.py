@@ -3,17 +3,22 @@
 每一集的結構：
 1. 開場：今天有幾個新字、幾個複習字
 2. 今天的字：每個字唸單字、中文意思、例句；自己記的字另外唸出聽到的原句和出處
-3. 模擬會議對話：兩個人（Alex、Mia）用今天的字開一段短會議（腳本由 Gemini 寫）
-4. 跟著說（shadowing）：2~3 句實用的開會句型，每句後面留空白讓你跟著唸
-5. 結尾
+3. 今日商業新聞：每天早上排程的 Claude 工作階段上網查一則真實商業新聞，用自己的話寫成
+   150~200 字的英文短報導（存在 claude/news-feed 分支的 news/latest.json），這裡由 Gemini 的
+   語音模型唸出來（失敗時改用 edge-tts）。沒有當天或前一天的新聞就跳過這段。
+4. 模擬會議對話：兩個人（Alex、Mia）用今天的字討論這則新聞（腳本由 Gemini 寫）
+5. 跟著說（shadowing）：2~3 句實用的開會句型，每句後面留空白讓你跟著唸
+6. 結尾
 
-語音：用 edge-tts（免費、不需要金鑰）。也試過 Gemini 的語音模型，但免費額度實測一天
-只夠幾次呼叫、也不穩定，所以沒有採用。Gemini 寫不出對話腳本時，那一集就只有單字和例句。
+語音：旁白和對話用 edge-tts（免費、不需要金鑰）；新聞段先試 Gemini 語音（單人），
+它的免費額度少又不穩定，所以只用在這一段，失敗就改回 edge-tts。
+Gemini 寫不出對話腳本時，那一集就沒有對話。
 
 用法：
     python3 scripts/build_podcast.py --out build/podcast             # 用最近一次英文推播
     python3 scripts/build_podcast.py --out build/podcast --script-only  # 只印出腳本，不產生語音
     python3 scripts/build_podcast.py --out build/podcast --tts silent   # 不呼叫語音服務，用無聲片段測流程
+    python3 scripts/build_podcast.py --out build/podcast --news out/news.json  # 加上今日新聞
 
 產出：
     {out}/{episode_id}.m4a   音檔（AAC；LINE 的語音訊息支援 m4a）
@@ -45,10 +50,19 @@ SAMPLE_RATE = 24000
 # edge-tts 的 Multilingual 聲音可以直接唸夾雜中文的句子
 EDGE_VOICES = {
     "Host": "en-US-AvaMultilingualNeural",
+    "News": "en-US-BrianMultilingualNeural",
     "Alex": "en-US-AndrewMultilingualNeural",
     "Mia": "en-US-EmmaMultilingualNeural",
 }
 EDGE_RATE = "-8%"  # 稍微放慢，比較好聽懂
+
+# 新聞段用 Gemini 語音唸；依序嘗試這些模型
+GEMINI_TTS_MODELS = [
+    m.strip()
+    for m in os.environ.get("GEMINI_TTS_MODELS", "gemini-3.8-flash-tts,gemini-3.1-flash-tts-preview").split(",")
+    if m.strip()
+]
+GEMINI_TTS_VOICE = os.environ.get("GEMINI_TTS_VOICE", "Charon")
 
 
 # ---------------------------------------------------------------------------
@@ -87,6 +101,30 @@ def split_items(group: list[dict], words_index: dict) -> tuple[list[dict], list[
                 item[k] = h[k]
         (review if h.get("kind") == "review" else new).append(item)
     return new, review
+
+
+def load_news(path: str | None, episode_date: str) -> dict | None:
+    """讀今日新聞（claude/news-feed 分支的 news/latest.json）。
+
+    只用當天或前一天的新聞；格式不對或太舊就回傳 None，該集跳過新聞段。
+    """
+    if not path or not Path(path).exists():
+        return None
+    try:
+        news = json.loads(Path(path).read_text(encoding="utf-8"))
+        from datetime import date
+
+        age = (date.fromisoformat(episode_date) - date.fromisoformat(news["date"])).days
+        if not 0 <= age <= 1:
+            print(f"[warn] 新聞日期 {news['date']} 不是今天或昨天，跳過新聞段")
+            return None
+        if not (news.get("headline") and news.get("brief")):
+            return None
+        news["brief"] = " ".join(str(news["brief"]).split())
+        return news
+    except (ValueError, KeyError, TypeError) as e:
+        print(f"[warn] 新聞檔讀不懂，跳過新聞段：{e}")
+        return None
 
 
 # ---------------------------------------------------------------------------
@@ -129,21 +167,30 @@ def call_gemini_text(prompt: str) -> str | None:
     return None
 
 
-def generate_dialogue(new: list[dict], review: list[dict]) -> tuple[list[dict], list[str]]:
+def generate_dialogue(new: list[dict], review: list[dict], news: dict | None = None) -> tuple[list[dict], list[str]]:
     """請 Gemini 用今天的字寫一段會議對話，加上 2~3 句可以跟著唸的開會句型。
 
+    有今日新聞時，對話是兩個同事討論這則新聞對公司的影響。
     失敗時回傳 ([], [])，該集就只有單字和例句。
     """
     targets = [w["word"] for w in new + review]
+    topic = ""
+    if news:
+        topic = (
+            "In the meeting they discuss this news story and what it could mean for their company "
+            "(stick to the facts in the story; do not invent new facts about real companies):\n"
+            f"Headline: {news['headline']}\nStory: {news['brief']}\n"
+        )
     prompt = (
         "You write short listening practice for a Taiwanese professional who will soon join "
         "meetings with overseas colleagues (upper-intermediate English).\n"
         "Write a realistic work meeting between two colleagues, Alex and Mia, that naturally uses "
         f"ALL of these words or phrases (inflections allowed): {json.dumps(targets, ensure_ascii=False)}.\n"
+        + topic +
         "Rules: 8 to 12 lines in total, alternating speakers, each line at most 30 words, "
         "natural spoken meeting English (clarifying, agreeing, pushing back, summarizing next steps). "
-        "Then pick 3 short, reusable meeting phrases from the dialogue (not single words) that the "
-        "listener can repeat aloud.\n"
+        "Then pick 3 reusable meeting sentences from the dialogue that the listener can repeat aloud: "
+        "each must be a complete sentence of 6 to 14 words (not a fragment), useful in any meeting.\n"
         'Return ONLY JSON, no markdown: {"dialogue": [{"speaker": "Alex", "text": "..."}], '
         '"phrases": ["...", "...", "..."]}'
     )
@@ -157,7 +204,7 @@ def generate_dialogue(new: list[dict], review: list[dict]) -> tuple[list[dict], 
             for d in data.get("dialogue", [])
             if d.get("speaker") in ("Alex", "Mia") and str(d.get("text", "")).strip()
         ]
-        phrases = [" ".join(str(p).split()) for p in data.get("phrases", []) if str(p).strip()][:3]
+        phrases = [" ".join(str(p).split()) for p in data.get("phrases", []) if len(str(p).split()) >= 5][:3]
         if len(dialogue) < 4:
             return [], []
         return dialogue, phrases
@@ -166,10 +213,12 @@ def generate_dialogue(new: list[dict], review: list[dict]) -> tuple[list[dict], 
         return [], []
 
 
-def build_segments(new: list[dict], review: list[dict], dialogue: list[dict], phrases: list[str]) -> list[dict]:
+def build_segments(
+    new: list[dict], review: list[dict], dialogue: list[dict], phrases: list[str], news: dict | None = None
+) -> list[dict]:
     """組出整集的段落。
 
-    每個段落是 {"speaker": "Host"/"Alex"/"Mia", "text": ...} 或 {"pause": 秒數}。
+    每個段落是 {"speaker": "Host"/"News"/"Alex"/"Mia", "text": ...} 或 {"pause": 秒數}。
     相鄰的同類段落（主持人旁白、或整段對話）會合併成一次語音合成。
     """
     seg: list[dict] = []
@@ -202,8 +251,20 @@ def build_segments(new: list[dict], review: list[dict], dialogue: list[dict], ph
             host(line)
             seg.append({"pause": 0.6})
 
+    if news:
+        host(
+            "Next, today's business news. Listen for the main point first. "
+            "這段新聞是根據真實報導、用簡單的英文重新寫的。"
+        )
+        seg.append({"pause": 0.8})
+        seg.append({"speaker": "News", "text": f"{news['headline']}. {news['brief']}"})
+        seg.append({"pause": 1.0})
+
     if dialogue:
-        host("Now let's hear these words in a meeting. Alex and Mia are discussing a project.")
+        if news:
+            host("Now, Alex and Mia talk about this news in a meeting. Listen for today's words.")
+        else:
+            host("Now let's hear these words in a meeting. Alex and Mia are discussing a project.")
         seg.append({"pause": 0.6})
         for d in dialogue:
             seg.append({"speaker": d["speaker"], "text": d["text"]})
@@ -237,7 +298,7 @@ def group_segments(seg: list[dict]) -> list[dict]:
             if s.get("keep"):
                 groups.append({"kind": "pause", "seconds": s["pause"]})
             continue
-        kind = "host" if s["speaker"] == "Host" else "dialogue"
+        kind = {"Host": "host", "News": "news"}.get(s["speaker"], "dialogue")
         if groups and groups[-1]["kind"] == kind:
             groups[-1]["lines"].append(s)
         else:
@@ -267,10 +328,16 @@ def edge_tts_render(group: dict, out_wav: Path) -> None:
         parts = []
         for i, line in enumerate(group["lines"]):
             mp3 = Path(tmp) / f"{i}.mp3"
-            try:
-                asyncio.run(render_line(line["text"], EDGE_VOICES[line["speaker"]], mp3))
-            except Exception as e:  # noqa: BLE001
-                raise TTSError(f"edge-tts 失敗：{e}") from e
+            # edge-tts 偶爾會被中途斷線（close code 1006），等一下重試通常就好
+            for attempt in range(4):
+                try:
+                    asyncio.run(render_line(line["text"], EDGE_VOICES[line["speaker"]], mp3))
+                    break
+                except Exception as e:  # noqa: BLE001
+                    if attempt == 3:
+                        raise TTSError(f"edge-tts 失敗：{e}") from e
+                    print(f"[warn] edge-tts 第 {attempt + 1} 次失敗，{5 * (attempt + 1)} 秒後重試：{e}")
+                    time.sleep(5 * (attempt + 1))
             wav = Path(tmp) / f"{i}.wav"
             run_ffmpeg(["-i", str(mp3), *WAV_OUT, str(wav)])
             parts.append(wav)
@@ -280,13 +347,61 @@ def edge_tts_render(group: dict, out_wav: Path) -> None:
         concat_wavs(parts, out_wav)
 
 
+def gemini_tts_render(group: dict, out_wav: Path) -> None:
+    """用 Gemini 語音模型（單人）唸一段文字。只用在新聞段。"""
+    if not GEMINI_API_KEY:
+        raise TTSError("沒有 GEMINI_API_KEY")
+    import base64
+
+    text = " ".join(l["text"] for l in group["lines"])
+    prompt = (
+        "Read this business news story aloud like a calm, clear news anchor, "
+        "at a slightly slower pace than usual for English learners:\n\n" + text
+    )
+    errors = []
+    for model in GEMINI_TTS_MODELS:
+        try:
+            resp = requests.post(
+                f"{GEMINI_BASE}/{model}:generateContent",
+                params={"key": GEMINI_API_KEY},
+                json={
+                    "contents": [{"parts": [{"text": prompt}]}],
+                    "generationConfig": {
+                        "responseModalities": ["AUDIO"],
+                        "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_TTS_VOICE}}},
+                    },
+                },
+                timeout=180,
+            )
+            if resp.status_code != 200:
+                errors.append(f"{model} 回應 {resp.status_code}：{resp.text[:200]}")
+                continue
+            part = resp.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+            pcm = base64.b64decode(part["data"])
+            rate = SAMPLE_RATE
+            mime = part.get("mimeType", "")
+            if "rate=" in mime:
+                rate = int(mime.split("rate=")[1].split(";")[0])
+            run_ffmpeg(["-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", "pipe:0", *WAV_OUT, str(out_wav)], stdin=pcm)
+            dur = audio_duration(out_wav)
+            # 防呆：語音長度和字數差太多（例如模型唸到失控），就不要用
+            words = len(text.split())
+            if not words / 4.0 <= dur <= words / 1.2:
+                errors.append(f"{model} 的語音長度不合理（{words} 字、{dur:.0f} 秒）")
+                continue
+            return
+        except (requests.RequestException, KeyError, IndexError, ValueError, subprocess.CalledProcessError) as e:
+            errors.append(f"{model}：{e}")
+    raise TTSError("Gemini 語音失敗：" + "；".join(errors))
+
+
 def silent_render(group: dict, out_wav: Path) -> None:
     """測試用：不呼叫任何語音服務，依字數產生等長的無聲片段。"""
     words = sum(len(l["text"].split()) for l in group["lines"])
     make_silence(max(1.0, words * 0.35), out_wav)
 
 
-ENGINES = {"edge": edge_tts_render, "silent": silent_render}
+ENGINES = {"edge": edge_tts_render, "gemini": gemini_tts_render, "silent": silent_render}
 
 
 def render_group(group: dict, out_wav: Path, engines: list[str], failed: set[str], used: set[str]) -> None:
@@ -298,6 +413,7 @@ def render_group(group: dict, out_wav: Path, engines: list[str], failed: set[str
         try:
             ENGINES[name](group, out_wav)
             used.add(name)
+            group["engine"] = name
             return
         except TTSError as e:
             errors.append(str(e))
@@ -353,12 +469,14 @@ def audio_duration(path: Path) -> float:
 # ---------------------------------------------------------------------------
 
 
-def describe(new: list[dict], review: list[dict], has_dialogue: bool) -> str:
+def describe(new: list[dict], review: list[dict], has_dialogue: bool, news: dict | None = None) -> str:
     lines = ["今日新字："]
     lines += [f"・{w['word']}（{w['pos']}）{w['meaning']}" for w in new]
     if review:
         lines.append("複習：")
         lines += [f"・{w['word']}：{w['meaning']}" for w in review]
+    if news:
+        lines.append(f"今日新聞：{news['headline']}")
     if has_dialogue:
         lines.append("本集包含用這些字的模擬會議對話，和跟著說的開會句型。")
     return "\n".join(lines)
@@ -374,6 +492,12 @@ def main() -> None:
         default="edge",
         help="語音引擎的嘗試順序，逗號分隔：edge、silent（silent 是不呼叫語音服務的測試用無聲版本）",
     )
+    parser.add_argument("--news", help="今日新聞 JSON（claude/news-feed 分支的 news/latest.json）")
+    parser.add_argument(
+        "--news-tts",
+        default="gemini,edge",
+        help="新聞段語音引擎的嘗試順序（預設先 Gemini 語音，失敗改 edge-tts）",
+    )
     args = parser.parse_args()
 
     history = json.loads(HISTORY_PATH.read_text(encoding="utf-8"))
@@ -386,10 +510,14 @@ def main() -> None:
 
     words = json.loads(WORDS_PATH.read_text(encoding="utf-8"))
     new, review = split_items(group, {norm(w["word"]): w for w in words})
-    dialogue, phrases = generate_dialogue(new, review)
-    segments = build_segments(new, review, dialogue, phrases)
+    news = load_news(args.news, pushed_at[:10])
+    dialogue, phrases = generate_dialogue(new, review, news)
+    segments = build_segments(new, review, dialogue, phrases, news)
 
-    print(f"[info] 第 {episode_id} 集：新字 {len(new)}、複習 {len(review)}、對話 {len(dialogue)} 句")
+    print(
+        f"[info] 第 {episode_id} 集：新字 {len(new)}、複習 {len(review)}、"
+        f"新聞 {'有' if news else '無'}、對話 {len(dialogue)} 句"
+    )
     for s in segments:
         print(f"  ({s['pause']} 秒空白)" if "pause" in s else f"  {s['speaker']}: {s['text']}")
     if args.script_only:
@@ -398,6 +526,9 @@ def main() -> None:
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
     engines = [e.strip() for e in args.tts.split(",") if e.strip()]
+    news_engines = [e.strip() for e in args.news_tts.split(",") if e.strip()]
+    if "silent" in engines:
+        news_engines = engines  # 測試時新聞段也不呼叫語音服務
     failed: set[str] = set()
     used: set[str] = set()
     with tempfile.TemporaryDirectory() as tmp:
@@ -407,9 +538,9 @@ def main() -> None:
             if g["kind"] == "pause":
                 make_silence(g["seconds"], wav)
             else:
-                render_group(g, wav, engines, failed, used)
+                render_group(g, wav, news_engines if g["kind"] == "news" else engines, failed, used)
                 words_in = sum(len(l["text"].split()) for l in g["lines"])
-                print(f"[info] 段落 {i}（{g['kind']}，{words_in} 個字）：{audio_duration(wav):.1f} 秒")
+                print(f"[info] 段落 {i}（{g['kind']}，{words_in} 個字，{g['engine']}）：{audio_duration(wav):.1f} 秒")
             parts.append(wav)
         audio = out_dir / f"{episode_id}.m4a"
         concat_wavs(parts, audio, extra=["-c:a", "aac", "-b:a", "64k", "-ar", "44100", "-ac", "1", "-movflags", "+faststart"])
@@ -419,13 +550,16 @@ def main() -> None:
         "id": episode_id,
         "pushed_at": pushed_at,
         "title": f"{pushed_at[:10]}｜" + "、".join(w["word"] for w in new),
-        "description": describe(new, review, bool(dialogue)),
+        "description": describe(new, review, bool(dialogue), news),
         "file": audio.name,
         "bytes": audio.stat().st_size,
         "duration_ms": int(duration * 1000),
         "tts": sorted(used),
         "words": [w["word"] for w in new],
         "review": [w["word"] for w in review],
+        "news": (
+            {k: news.get(k, "") for k in ("date", "headline", "source_name", "source_url")} if news else None
+        ),
     }
     (out_dir / f"{episode_id}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"[info] 完成：{audio}（{duration:.0f} 秒，語音：{', '.join(meta['tts'])}）")

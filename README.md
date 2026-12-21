@@ -1,6 +1,6 @@
 # 每日單字 LINE 推播（多語言）
 
-全免費、無伺服器的每日單字推播系統。每天自動從單字庫挑 5 個「彼此相關」的單字推播到 LINE，並記錄歷史，可透過網頁回顧與複習。英文推播內建**間隔複習**，並且每天附一段**語音**（單字、模擬會議對話、跟著說），見[間隔複習與每日語音](#間隔複習與每日語音英文)。
+全免費、無伺服器的每日單字推播系統。每天自動從單字庫挑 5 個「彼此相關」的單字推播到 LINE，並記錄歷史，可透過網頁回顧與複習。英文推播內建**間隔複習**，並且每天附一段**語音**（單字、今日商業新聞、模擬會議對話、跟著說），見[間隔複習與每日語音](#間隔複習與每日語音英文)。
 
 目前支援 **英文**（中階～中高階商用英文，每天 08:17）與 **越南文**（北部／河內腔，每晚 21:00）。
 
@@ -26,7 +26,8 @@
 │   ├── merge_words.py           # 把新一批單字合併進單字庫（--lang en|vi，驗證格式 + 去重）
 │   ├── process_note_issue.py    # 解析「個人單字紀錄」GitHub Issue，拆多字寫進 notes.json
 │   ├── enrich_notes.py          # 用 Gemini 把待補充的個人紀錄補齊成完整欄位
-│   ├── build_podcast.py         # 把當次英文推播做成一段語音（單字、會議對話、跟著說）
+│   ├── build_podcast.py         # 把當次英文推播做成一段語音（單字、新聞、會議對話、跟著說）
+│   ├── save_news.py             # 檢查今日新聞短報導，存到 claude/news-feed 分支
 │   └── send_line.py             # 把文字和語音一起送到 LINE
 ├── .github/workflows/
 │   ├── daily.yml                # 英文每日 cron 排程（台灣時間 08:17）
@@ -267,21 +268,25 @@ https://<你的帳號>.github.io/<repo 名稱>/
 
 ### 每日語音（LINE 語音訊息）
 
-每天的英文推播會收到兩則：一則文字（新字完整內容、複習字列表），加上一段約 2~4 分鐘的語音。語音的內容（`scripts/build_podcast.py`）：
+每天的英文推播會收到兩則：一則文字（新字完整內容、複習字列表、今日新聞的原文連結），加上一段約 4~5 分鐘的語音。語音的內容（`scripts/build_podcast.py`）：
 
 1. 今天的新字：唸單字、中文意思、例句；自己記的字另外唸出聽到的原句和出處
 2. 快速複習：複習字的意思和例句
-3. **模擬會議對話**：Alex 和 Mia 用今天的字開一段短會議（腳本由 Gemini 寫），練「開會聽得懂」
-4. **跟著說**：2~3 句實用的開會句型，每句後面留空白讓你跟著唸，練開口說
+3. **今日商業新聞**：一則當天的真實商業新聞，用簡單英文重寫成 150~200 字，由 Gemini 的語音唸（失敗時改用 edge-tts）
+4. **模擬會議對話**：Alex 和 Mia 用今天的字討論這則新聞（腳本由 Gemini 寫），練「開會聽得懂」
+5. **跟著說**：2~3 句實用的開會句型，每句後面留空白讓你跟著唸，練開口說
+
+新聞從哪來：每天早上 07:23（台灣時間）有一個 Claude Code 的排程工作（不用 API 金鑰，用 Claude 帳號本身的額度）開一個工作階段，上網查一則當天的商業新聞，用自己的話寫成英文短報導（不逐字照抄原文，因為 repo 和音檔都是公開的），用 `scripts/save_news.py --push` 檢查格式後存到 `claude/news-feed` 分支的 `news/latest.json`（每天一份 `news/YYYY-MM-DD.json` 留底）。那天排程沒跑或失敗，08:17 的語音就跳過新聞段，其他照常；只會用當天或前一天的新聞。
 
 流程（`.github/workflows/daily.yml`）：
 
 1. `push.py --defer-send out/messages.json`：選字、寫紀錄，文字訊息先存起來不發送
-2. `scripts/build_podcast.py --out out/podcast`：產生語音（`.m4a`）。語音用 [edge-tts](https://github.com/rany2/edge-tts)（免費、不需要金鑰）；會議對話由 Gemini 寫，Gemini 失敗時那一集就只有單字、複習和跟讀，不會整集沒有
-3. 把語音上傳到這個 repo 當月的 Release（`audio-YYYY-MM`）。LINE 的語音訊息是由 LINE 的伺服器去公開網址下載檔案，所以 **repo 必須是公開的**，音檔才抓得到
-4. `scripts/send_line.py`：文字和語音同一次呼叫送出。語音的任何一步失敗，都會照樣送文字，並註明今天沒有語音
+2. 從 `claude/news-feed` 分支讀今日新聞（`out/news.json`），沒有就跳過
+3. `scripts/build_podcast.py --out out/podcast --news out/news.json`：產生語音（`.m4a`）。語音用 [edge-tts](https://github.com/rany2/edge-tts)（免費、不需要金鑰）；會議對話由 Gemini 寫，Gemini 失敗時那一集就只有單字、複習和跟讀，不會整集沒有
+4. 把語音上傳到這個 repo 當月的 Release（`audio-YYYY-MM`）。LINE 的語音訊息是由 LINE 的伺服器去公開網址下載檔案，所以 **repo 必須是公開的**，音檔才抓得到
+5. `scripts/send_line.py`：文字和語音同一次呼叫送出，文字最後附新聞標題和原文連結。語音的任何一步失敗，都會照樣送文字，並註明今天沒有語音
 
-> 也試過 Gemini 的語音模型，但免費額度實測一天只夠幾次呼叫、也不穩定，所以沒有採用。
+> Gemini 的語音模型免費額度很少（實測一天只夠幾次呼叫），所以只用在新聞段（每天一次呼叫，模型可用環境變數 `GEMINI_TTS_MODELS` 調整），其他段落都用 edge-tts。
 
 本機只想看語音腳本、不產生語音：`python3 scripts/build_podcast.py --out build/podcast --script-only`；想測整個流程但不呼叫語音服務：加 `--tts silent`（產生無聲的音檔）。需要本機有 `ffmpeg`。
 
