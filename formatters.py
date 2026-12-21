@@ -20,6 +20,7 @@ MODE_LABELS_EN = {
     "synonym": "相似字",
     "antonym": "反義字",
     "random": "精選",
+    "note": "你自己記的字",
 }
 
 MODE_LABELS_VI = {
@@ -149,11 +150,19 @@ def _quiz_lines(i: int, q: dict) -> list[str]:
 
 
 def _word_lines(i: int, w: dict) -> list[str]:
-    return [
+    lines = [
         f"{i}. {w['word']} ({w['pos']})",
         f"   意思：{w['meaning']}",
         f"   例句：{w['example']}",
     ]
+    # 個人紀錄的字附上當初在哪裡遇到的，回到原本的情境比較好回想
+    # 只有個人紀錄的項目會帶 note_source 這個 key（可能是空字串）
+    if "note_source" in w:
+        where = w.get("note_source") or ""
+        lines.append(f"   📝 你在{where}記下的字" if where else "   📝 你自己記下的字")
+        if w.get("note_link"):
+            lines.append(f"   {w['note_link']}")
+    return lines
 
 
 def format_review_push_en(new_items: list[dict], quiz: list[dict], meta: dict) -> list[str]:

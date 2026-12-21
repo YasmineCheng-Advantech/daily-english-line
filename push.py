@@ -310,9 +310,73 @@ def pick_legacy_reviews(lang_history: list[dict], today: str, exclude: set[str],
     return picked
 
 
+NOTE_SOURCE_LABELS = {
+    "youtube": "YouTube 影片",
+    "podcast": "Podcast",
+    "shorts": "短影音",
+    "other": "",
+}
+
+
+def note_source_label(note: dict) -> str:
+    """個人紀錄的來源顯示文字：有來源名稱用名稱，沒有就用來源類型。"""
+    name = (note.get("source_name") or "").strip()
+    if name:
+        return f"《{name}》"
+    return NOTE_SOURCE_LABELS.get(note.get("source_type") or "", "")
+
+
+def pick_note_words(notes: list[dict], lang_history: list[dict], limit: int) -> list[dict]:
+    """挑出還沒推播過的個人紀錄（已補齊資訊的），最早記的優先，最多 limit 個。
+
+    自己在影片/Podcast 裡遇到的字最值得記，所以優先當「今日新字」推出，
+    之後跟其他新字一樣排進間隔複習。還沒補齊意思/例句的字（enriched == False）先跳過，
+    等 enrich_notes.py 補好再推。
+    """
+    if limit <= 0:
+        return []
+    pushed = {
+        norm(h["word"])
+        for h in lang_history
+        if h.get("word") and (h.get("source") == "note" or h.get("kind") == "new")
+    }
+    candidates = [
+        n
+        for n in notes
+        if n.get("enriched") and n.get("word") and n.get("meaning") and n.get("example")
+        and norm(n["word"]) not in pushed
+    ]
+    candidates.sort(key=lambda n: n.get("date_added") or "")
+    picked, keys = [], set()
+    for n in candidates:
+        if norm(n["word"]) in keys:
+            continue
+        keys.add(norm(n["word"]))
+        picked.append(
+            {
+                "word": n["word"],
+                "pos": n.get("pos") or "",
+                "meaning": n["meaning"],
+                "example": n["example"],
+                "note_source": note_source_label(n),
+                "note_link": (n.get("link") or "").strip(),
+            }
+        )
+        if len(picked) >= limit:
+            break
+    return picked
+
+
 def resolve_review_item(review: dict, words_index: dict, lang_history: list[dict]) -> dict:
     """複習字用單字庫裡的完整資料；單字庫沒有（例如 Gemini 生成的字）就用推播紀錄裡的那筆。"""
     key = norm(review["word"])
+    note_entry = next(
+        (h for h in reversed(lang_history) if h.get("source") == "note" and norm(h.get("word") or "") == key),
+        None,
+    )
+    # 個人紀錄的字用當初推播時的內容（你自己記的版本），並帶上來源
+    if note_entry:
+        return {k: note_entry.get(k, "") for k in ("word", "pos", "meaning", "example", "note_source", "note_link")}
     if key in words_index:
         return words_index[key]
     for h in reversed(lang_history):
@@ -606,19 +670,27 @@ def main() -> None:
         due = pick_reviews(lang_history, date_str, CLUSTER_SIZE - EN_NEW_MIN)
         new_count = min(EN_NEW_MAX, CLUSTER_SIZE - len(due))
 
-        mode = determine_mode(lang_history)
-        cluster, (cluster_mode, cluster_key) = pick_cluster(words, used_keys, mode, new_count)
+        # 自己從影片/Podcast 記的字優先當新字，剩下的新字位置才從單字庫挑
+        note_words = pick_note_words(load_json(NOTES_PATH, []), lang_history, new_count)
+        bank_count = new_count - len(note_words)
+        bank_used = used_keys | {norm(n["word"]) for n in note_words}
 
-        if not cluster or len(cluster) < new_count:
-            gemini_result = generate_cluster_with_gemini(used_keys)
-            if gemini_result:
-                cluster, (cluster_mode, cluster_key) = gemini_result
-                cluster = cluster[:new_count]
-                source = "gemini"
+        cluster, (cluster_mode, cluster_key) = [], ("note", None)
+        if bank_count > 0:
+            mode = determine_mode(lang_history)
+            cluster, (cluster_mode, cluster_key) = pick_cluster(words, bank_used, mode, bank_count)
 
-        exclude = {norm(r["word"]) for r in due} | {norm(w["word"]) for w in cluster or []}
+            if not cluster or len(cluster) < bank_count:
+                gemini_result = generate_cluster_with_gemini(bank_used)
+                if gemini_result:
+                    cluster, (cluster_mode, cluster_key) = gemini_result
+                    cluster = cluster[:bank_count]
+                    source = "gemini"
+        cluster = cluster or []
+
+        exclude = {norm(r["word"]) for r in due} | {norm(w["word"]) for w in cluster + note_words}
         legacy = pick_legacy_reviews(
-            lang_history, date_str, exclude, CLUSTER_SIZE - len(due) - len(cluster or [])
+            lang_history, date_str, exclude, CLUSTER_SIZE - len(due) - len(cluster) - len(note_words)
         )
         words_index = {norm(w["word"]): w for w in words}
         reviews = [
@@ -626,7 +698,7 @@ def main() -> None:
         ]
         quiz = plan_quiz(reviews)
 
-    if not cluster:
+    if not cluster and not (lang == "en" and note_words):
         print("[error] 單字庫已用完且 Gemini 生成失敗，請補充 data/en/words.json 或檢查 API 金鑰。")
         sys.exit(1)
 
@@ -649,6 +721,22 @@ def main() -> None:
         new_entries = [make_history_entry(w, lang, base, {**tail, "kind": "new"}) for w in cluster]
         new_entries += [
             make_history_entry(
+                n,
+                lang,
+                base,
+                {
+                    "source": "note",
+                    "cluster_mode": "note",
+                    "cluster_key": None,
+                    "kind": "new",
+                    "note_source": n["note_source"],
+                    "note_link": n["note_link"],
+                },
+            )
+            for n in note_words
+        ]
+        new_entries += [
+            make_history_entry(
                 q["item"],
                 lang,
                 base,
@@ -664,7 +752,9 @@ def main() -> None:
             for q in quiz
         ]
 
-    words_summary = "、".join(w["text"] if lang == "vi" else w["word"] for w in cluster)
+    words_summary = "、".join(w["text"] if lang == "vi" else w["word"] for w in cluster) or "（無）"
+    if lang == "en" and note_words:
+        words_summary += "；個人紀錄：" + "、".join(n["word"] for n in note_words)
     if lang == "en" and quiz:
         words_summary += "；複習：" + "、".join(q["item"]["word"] for q in quiz)
     action = "選出（dry-run）" if args.dry_run else "推播"
@@ -675,7 +765,7 @@ def main() -> None:
 
     meta = {"cluster_mode": cluster_mode, "cluster_key": cluster_key}
     if lang == "en":
-        messages = format_review_push_en(cluster, quiz, meta)
+        messages = format_review_push_en(cluster + note_words, quiz, meta)
         # 聽力複習提醒來自英文的個人單字紀錄（notes.json），只在英文推播帶上，接在最後一則。
         # 它的輪替是看「含這次在內」的推播天數，所以要用 history + new_entries 算，
         # dry-run 才會印出跟實際推播一字不差的內容。

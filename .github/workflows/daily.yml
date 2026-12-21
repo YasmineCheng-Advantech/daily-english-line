@@ -28,6 +28,14 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      # 先補齊個人紀錄，剛補好的字當天就能被推播排進新字
+      - name: Retry enriching any pending personal notes
+        # 補充失敗不該擋住當天的推播
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/enrich_notes.py
+
       - name: Run daily push
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -36,11 +44,6 @@ jobs:
           LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
           PUSH_TRIGGER: ${{ github.event_name }}
         run: python push.py --lang en
-
-      - name: Retry enriching any pending personal notes
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 scripts/enrich_notes.py
 
       - name: Commit updated data files
         run: |
