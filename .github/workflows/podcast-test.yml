@@ -18,6 +18,17 @@ jobs:
         run: |
           pip install -r requirements.txt
           command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: List available Gemini models
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 -c "
+          import os, requests
+          r = requests.get('https://generativelanguage.googleapis.com/v1beta/models', params={'key': os.environ['GEMINI_API_KEY'], 'pageSize': 1000}, timeout=30)
+          print(r.status_code)
+          for m in r.json().get('models', []):
+              if 'flash' in m['name']: print(m['name'], m.get('supportedGenerationMethods'))
+          "
       - name: Build with Gemini voice (falls back to edge-tts)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

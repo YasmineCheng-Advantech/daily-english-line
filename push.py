@@ -57,7 +57,7 @@ PUSH_TRIGGER = os.environ.get("PUSH_TRIGGER", "").strip()
 IS_MANUAL_PUSH = PUSH_TRIGGER == "workflow_dispatch"
 TRIGGER_LABEL = "manual" if IS_MANUAL_PUSH else ("schedule" if PUSH_TRIGGER == "schedule" else "local")
 
-GEMINI_MODEL = "gemini-2.0-flash"
+GEMINI_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-2.5-flash")
 GEMINI_URL = (
     f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
 )

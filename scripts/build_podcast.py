@@ -38,7 +38,7 @@ HISTORY_PATH = BASE_DIR / "data" / "history.json"
 WORDS_PATH = BASE_DIR / "data" / "en" / "words.json"
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
-GEMINI_TEXT_MODEL = "gemini-2.0-flash"
+GEMINI_TEXT_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-2.5-flash")
 GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts")
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 
