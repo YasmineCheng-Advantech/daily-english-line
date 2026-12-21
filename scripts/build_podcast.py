@@ -38,7 +38,7 @@ HISTORY_PATH = BASE_DIR / "data" / "history.json"
 WORDS_PATH = BASE_DIR / "data" / "en" / "words.json"
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
-GEMINI_TEXT_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-2.5-flash")
+GEMINI_TEXT_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-flash-latest")
 GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts")
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 
@@ -437,6 +437,8 @@ def main() -> None:
                 make_silence(g["seconds"], wav)
             else:
                 render_group(g, wav, engines, failed, used)
+                words_in = sum(len(l["text"].split()) for l in g["lines"])
+                print(f"[info] 段落 {i}（{g['kind']}，{words_in} 個字）：{audio_duration(wav):.1f} 秒")
             parts.append(wav)
         mp3 = out_dir / f"{episode_id}.mp3"
         concat_wavs(parts, mp3, extra=["-c:a", "libmp3lame", "-b:a", "96k", "-ar", "44100", "-ac", "1"])

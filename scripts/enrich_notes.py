@@ -21,7 +21,7 @@ NOTES_PATH = BASE_DIR / "notes.json"
 DOCS_NOTES_PATH = BASE_DIR / "docs" / "notes.json"
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
-GEMINI_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-flash-latest")
 GEMINI_URL = (
     f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
 )
