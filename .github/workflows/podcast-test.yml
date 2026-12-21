@@ -1,0 +1,34 @@
+# 暫時的測試用 workflow：在 claude/daily-podcast 分支 push 時產生一集試聽，上傳成 artifact。
+# 不推播 LINE、不寫入任何資料。合併前會刪掉。
+name: Podcast Test Build
+
+on:
+  push:
+    branches: [claude/daily-podcast]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Build with Gemini voice (falls back to edge-tts)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/build_podcast.py --out out/gemini --tts gemini,edge
+      - name: Build with edge-tts only
+        if: always()
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/build_podcast.py --out out/edge --tts edge
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: podcast-test
+          path: out/
