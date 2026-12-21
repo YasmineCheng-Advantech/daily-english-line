@@ -34,7 +34,8 @@ def parse_issue_form_body(body: str) -> list[str]:
     """依序抓出每個 `### 標題` 底下的內容，回傳依欄位順序排列的字串陣列。
 
     只依 .github/ISSUE_TEMPLATE/vocab-note.yml 裡欄位定義的順序取值（words, source_type,
-    source_name, link, note），不比對標題文字本身，避免之後調整中文標題就讓解析失效。
+    source_name, link, timestamp, sentence, note），不比對標題文字本身，避免之後調整中文標題就讓解析失效。
+    加入 timestamp / sentence 之前的舊表單只有 5 欄（沒有這兩欄），main() 會依欄位數判斷。
     """
     normalized = body.strip() + "\n\n### __END__\n"
     sections = re.findall(r"### .+?\n+([\s\S]*?)(?=\n### )", normalized)
@@ -59,16 +60,38 @@ def split_words(raw: str) -> list[str]:
     return words
 
 
+def sentence_for(word: str, sentence: str, word_count: int) -> str:
+    """原句是整批共用的欄位，只記到句子裡真的有出現的那個字上。
+
+    只記一個字時一律保留（可能是不規則變化，比對不到但確實是那句）；
+    一次記多個字時，比對不到的字就不帶原句，免得複習時拿一句不相干的話出題。
+    """
+    if not sentence or word_count == 1:
+        return sentence
+    lowered = sentence.lower()
+    for token in word.lower().split():
+        if token in {"someone", "somebody", "sb", "sth", "something", "one's", "oneself"}:
+            continue
+        stem = token[:-1] if len(token) > 3 and token[-1] in "ey" else token
+        if stem not in lowered:
+            return ""
+    return sentence
+
+
 def main() -> None:
     issue_number = os.environ.get("ISSUE_NUMBER", "")
     body = os.environ.get("ISSUE_BODY", "")
 
     values = parse_issue_form_body(body)
-    if len(values) < 5:
-        print(f"[error] 解析欄位數量不足（預期 5，實際 {len(values)}），略過。")
+    if len(values) >= 7:
+        words_raw, source_type_label, source_name, link, timestamp, sentence, note = values[:7]
+    elif len(values) >= 5:
+        # 舊表單（還沒有時間點/原句欄位）
+        words_raw, source_type_label, source_name, link, note = values[:5]
+        timestamp = sentence = ""
+    else:
+        print(f"[error] 解析欄位數量不足（預期 7，實際 {len(values)}），略過。")
         sys.exit(1)
-
-    words_raw, source_type_label, source_name, link, note = values[:5]
 
     words = split_words(clean(words_raw))
     if not words:
@@ -79,6 +102,8 @@ def main() -> None:
     source_name = clean(source_name)
     link = clean(link)
     note = clean(note)
+    timestamp = clean(timestamp)
+    sentence = " ".join(clean(sentence).split())  # 原句收成一行
     date_added = datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d")
     issue_num = int(issue_number) if issue_number.isdigit() else None
 
@@ -105,6 +130,8 @@ def main() -> None:
                 "source_type": source_type,
                 "source_name": source_name,
                 "link": link,
+                "timestamp": timestamp,
+                "sentence": sentence_for(word, sentence, len(words)),
                 "note": note,
                 "date_added": date_added,
                 "issue_number": issue_num,

@@ -26,6 +26,7 @@ import random
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 import requests
 
@@ -311,11 +312,41 @@ def pick_legacy_reviews(lang_history: list[dict], today: str, exclude: set[str],
 
 
 NOTE_SOURCE_LABELS = {
-    "youtube": "YouTube 影片",
-    "podcast": "Podcast",
-    "shorts": "短影音",
+    "youtube": "「YouTube 影片」",
+    "podcast": "「Podcast」",
+    "shorts": "「短影音」",
     "other": "",
 }
+
+
+def parse_timestamp(ts: str | None) -> int | None:
+    """把「12:34」「1:02:03」「754」轉成秒數；格式看不懂就回傳 None。"""
+    if not ts:
+        return None
+    parts = ts.strip().replace("：", ":").split(":")
+    if not all(p.strip().isdigit() for p in parts) or len(parts) > 3:
+        return None
+    seconds = 0
+    for p in parts:
+        seconds = seconds * 60 + int(p)
+    return seconds
+
+
+def link_with_time(link: str, ts: str | None) -> str:
+    """YouTube 連結加上 t=秒數，點開直接跳到聽到那個字的地方；其他網站維持原連結。"""
+    seconds = parse_timestamp(ts)
+    if not link or seconds is None:
+        return link
+    parsed = urlparse(link)
+    host = parsed.netloc.lower()
+    is_youtube = host.endswith("youtu.be") or (
+        host.endswith("youtube.com") and (parsed.path == "/watch" or parsed.path.startswith("/live/"))
+    )
+    if not is_youtube:
+        return link
+    query = [(k, v) for k, v in parse_qsl(parsed.query, keep_blank_values=True) if k != "t"]
+    query.append(("t", f"{seconds}s"))
+    return urlunparse(parsed._replace(query=urlencode(query)))
 
 
 def note_source_label(note: dict) -> str:
@@ -359,7 +390,9 @@ def pick_note_words(notes: list[dict], lang_history: list[dict], limit: int) -> 
                 "meaning": n["meaning"],
                 "example": n["example"],
                 "note_source": note_source_label(n),
-                "note_link": (n.get("link") or "").strip(),
+                "note_link": link_with_time((n.get("link") or "").strip(), n.get("timestamp")),
+                "note_time": (n.get("timestamp") or "").strip(),
+                "heard": (n.get("sentence") or "").strip(),
             }
         )
         if len(picked) >= limit:
@@ -376,7 +409,10 @@ def resolve_review_item(review: dict, words_index: dict, lang_history: list[dict
     )
     # 個人紀錄的字用當初推播時的內容（你自己記的版本），並帶上來源
     if note_entry:
-        return {k: note_entry.get(k, "") for k in ("word", "pos", "meaning", "example", "note_source", "note_link")}
+        return {
+            k: note_entry.get(k, "")
+            for k in ("word", "pos", "meaning", "example", "note_source", "note_link", "note_time", "heard")
+        }
     if key in words_index:
         return words_index[key]
     for h in reversed(lang_history):
@@ -731,6 +767,8 @@ def main() -> None:
                     "kind": "new",
                     "note_source": n["note_source"],
                     "note_link": n["note_link"],
+                    "note_time": n["note_time"],
+                    "heard": n["heard"],
                 },
             )
             for n in note_words

@@ -44,6 +44,24 @@ body:
     validations:
       required: false
 
+  - type: input
+    id: timestamp
+    attributes:
+      label: 時間點（可留空，例如 12:34 或 1:02:03）
+      description: 在影片/Podcast 的哪個時間聽到的；YouTube 連結會自動跳到這個時間
+      placeholder: "12:34"
+    validations:
+      required: false
+
+  - type: textarea
+    id: sentence
+    attributes:
+      label: 原句（可留空，聽到的那句英文）
+      description: 複習小考會優先用這句出題，比單字庫的例句更好回想
+      placeholder: We need to circle back on this before the launch.
+    validations:
+      required: false
+
   - type: textarea
     id: note
     attributes:

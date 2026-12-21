@@ -129,7 +129,10 @@ def plan_quiz(reviews: list[dict]) -> list[dict]:
     planned = []
     for i, r in enumerate(reviews):
         item = r["item"]
-        cloze = blank_example(item.get("example", ""), item["word"])
+        # 有自己聽到的原句就優先用原句出題，回到當初的情境比較好回想
+        cloze = blank_example(item.get("heard", ""), item["word"]) or blank_example(
+            item.get("example", ""), item["word"]
+        )
         quiz_type = "cloze" if (i % 2 == 0 and cloze) else "meaning"
         planned.append({**r, "quiz_type": quiz_type, "cloze": cloze if quiz_type == "cloze" else None})
     return planned
@@ -145,7 +148,7 @@ def _quiz_lines(i: int, q: dict) -> list[str]:
         ]
     return [
         f"{i}.【想中文】{item['word']}（{item['pos']}）",
-        f"   {item['example']}",
+        f"   {item.get('heard') or item['example']}",
     ]
 
 
@@ -157,9 +160,12 @@ def _word_lines(i: int, w: dict) -> list[str]:
     ]
     # 個人紀錄的字附上當初在哪裡遇到的，回到原本的情境比較好回想
     # 只有個人紀錄的項目會帶 note_source 這個 key（可能是空字串）
+    if w.get("heard"):
+        lines.append(f"   🎧 你聽到的原句：{w['heard']}")
     if "note_source" in w:
         where = w.get("note_source") or ""
-        lines.append(f"   📝 你在{where}記下的字" if where else "   📝 你自己記下的字")
+        when = f"（{w['note_time']}）" if w.get("note_time") else ""
+        lines.append(f"   📝 你在{where}{when}記下的字" if where else f"   📝 你自己記下的字{when}")
         if w.get("note_link"):
             lines.append(f"   {w['note_link']}")
     return lines
