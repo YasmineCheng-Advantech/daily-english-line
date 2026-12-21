@@ -34,9 +34,11 @@ def save(notes: list) -> None:
         path.write_text(json.dumps(notes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def enrich_one(word: str) -> dict | None:
+def enrich_one(word: str, sentence: str = "") -> dict | None:
+    # 有原句時請 Gemini 依那句話的語境給意思，同一個字在不同情境意思可能差很多
+    context = f'這個字出現在這句話裡："{sentence}"，意思請以這句話的語境為準。' if sentence else ""
     prompt = (
-        f'請為英文單字或片語 "{word}" 補充以下資訊，只回傳一個 JSON 物件，'
+        f'請為英文單字或片語 "{word}" 補充以下資訊。{context}只回傳一個 JSON 物件，'
         "不要加任何說明文字或 markdown 標記，格式為："
         '{"pos": "詞性縮寫，如 n./v./adj./adv./phr.", '
         '"meaning": "繁體中文意思（簡短，20字內）", '
@@ -87,7 +89,7 @@ def main() -> None:
 
     filled = 0
     for note in pending:
-        result = enrich_one(note["word"])
+        result = enrich_one(note["word"], note.get("sentence") or "")
         if result is None:
             continue
         note.update(result)

@@ -335,6 +335,8 @@
         </select>
         <input type="text" id="noteSourceName" placeholder="來源名稱（可留空）" />
         <input type="url" id="noteLink" placeholder="連結（可留空，填了之後可以回去重聽練聽力）" />
+        <input type="text" id="noteTimestamp" placeholder="時間點（可留空，例如 12:34；YouTube 連結會直接跳到這裡）" />
+        <textarea id="noteSentence" placeholder="原句（可留空，聽到的那句英文；複習小考會優先用這句出題）" rows="2"></textarea>
         <textarea id="noteNote" placeholder="備註（可留空，整批共用）" rows="2"></textarea>
         <button class="primary" id="noteSubmitBtn">📝 送出（開啟 GitHub Issue）</button>
       </div>
@@ -548,6 +550,8 @@ const MODE_LABELS = {
   antonym: '反義字',
   topic: '主題',   // 越南文只依 topic 分組
   random: '精選',
+  review: '複習',
+  note: '個人紀錄',
 };
 
 function latestNDatesSet(data, n) {
@@ -624,7 +628,7 @@ function wordRowHtml(raw) {
   return `
     <div class="word-row">
       <div class="row1">
-        <div><span class="word">${escapeHtml(h.word)}</span><span class="pos">${escapeHtml(h.pos || '')}</span></div>
+        <div><span class="word">${escapeHtml(h.word)}</span><span class="pos">${escapeHtml(h.pos || '')}</span>${raw.kind === 'review' ? '<span class="pos">🔁 複習</span>' : ''}</div>
       </div>
       ${optional(h.romanization, 'rom')}
       <div class="meaning">${escapeHtml(h.meaning || '')}</div>
@@ -845,6 +849,31 @@ const SOURCE_TYPE_LABELS = {
   other: '其他',
 };
 
+// 「12:34」「1:02:03」轉成秒數；看不懂的格式回傳 null（跟 push.py 的 parse_timestamp 同一套規則）
+function parseTimestamp(ts) {
+  if (!ts) return null;
+  const parts = ts.trim().replace('：', ':').split(':');
+  if (parts.length > 3 || !parts.every(p => /^\d+$/.test(p.trim()))) return null;
+  return parts.reduce((sec, p) => sec * 60 + parseInt(p, 10), 0);
+}
+
+// YouTube 連結加上 t=秒數，點開直接跳到聽到那個字的地方；其他網站維持原連結
+function linkWithTime(link, ts) {
+  const seconds = parseTimestamp(ts);
+  if (!link || seconds === null) return link;
+  try {
+    const url = new URL(link);
+    const host = url.hostname.toLowerCase();
+    const isYouTube = host.endsWith('youtu.be') ||
+      (host.endsWith('youtube.com') && (url.pathname === '/watch' || url.pathname.startsWith('/live/')));
+    if (!isYouTube) return link;
+    url.searchParams.set('t', `${seconds}s`);
+    return url.toString();
+  } catch (e) {
+    return link;
+  }
+}
+
 function noteCardHtml(n) {
   const pending = !n.enriched;
   return `
@@ -856,7 +885,8 @@ function noteCardHtml(n) {
       ${n.meaning ? `<div class="meaning">${escapeHtml(n.meaning)}</div>` : `<div class="subtitle" style="margin-top:6px;">⏳ 資訊補充中…</div>`}
       ${n.example ? `<div class="example">${escapeHtml(n.example)}</div>` : ''}
       ${n.source_name ? `<div class="subtitle" style="margin-top:4px;">來源：${escapeHtml(n.source_name)}</div>` : ''}
-      ${n.link ? `<div style="margin-top:4px;"><a class="note-link" href="${escapeHtml(n.link)}" target="_blank" rel="noopener">${escapeHtml(n.link)}</a></div>` : ''}
+      ${n.sentence ? `<div class="example">🎧 原句：${escapeHtml(n.sentence)}</div>` : ''}
+      ${n.link ? `<div style="margin-top:4px;"><a class="note-link" href="${escapeHtml(linkWithTime(n.link, n.timestamp))}" target="_blank" rel="noopener">${n.timestamp ? `⏱ ${escapeHtml(n.timestamp)} ` : ''}${escapeHtml(n.link)}</a></div>` : (n.timestamp ? `<div class="subtitle" style="margin-top:4px;">⏱ ${escapeHtml(n.timestamp)}</div>` : '')}
       ${n.note ? `<div class="subtitle" style="margin-top:4px; font-style:italic;">${escapeHtml(n.note)}</div>` : ''}
       <div class="date" style="margin-top:6px;">${escapeHtml(n.date_added || '')}</div>
     </div>
@@ -926,7 +956,7 @@ notesBySourceBtn.addEventListener('click', () => {
   notesByWordView.style.display = 'none';
 });
 
-function buildNoteIssueUrl({ words, sourceType, sourceName, link, note }) {
+function buildNoteIssueUrl({ words, sourceType, sourceName, link, timestamp, sentence, note }) {
   const params = new URLSearchParams();
   params.set('template', 'vocab-note.yml');
   const firstWord = words.split(/[\n,]+/).map(w => w.trim()).filter(Boolean)[0] || '單字紀錄';
@@ -935,6 +965,8 @@ function buildNoteIssueUrl({ words, sourceType, sourceName, link, note }) {
   if (sourceType) params.set('source_type', sourceType);
   if (sourceName) params.set('source_name', sourceName);
   if (link) params.set('link', link);
+  if (timestamp) params.set('timestamp', timestamp);
+  if (sentence) params.set('sentence', sentence);
   if (note) params.set('note', note);
   return `${REPO_URL}/issues/new?${params.toString()}`;
 }
@@ -950,6 +982,8 @@ document.getElementById('noteSubmitBtn').addEventListener('click', () => {
     sourceType: document.getElementById('noteSourceType').value,
     sourceName: document.getElementById('noteSourceName').value.trim(),
     link: document.getElementById('noteLink').value.trim(),
+    timestamp: document.getElementById('noteTimestamp').value.trim(),
+    sentence: document.getElementById('noteSentence').value.trim(),
     note: document.getElementById('noteNote').value.trim(),
   });
   window.open(url, '_blank', 'noopener');
