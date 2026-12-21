@@ -32,11 +32,6 @@ jobs:
           for m in r.json().get('models', []):
               if 'flash' in m['name']: print(m['name'], m.get('supportedGenerationMethods'))
           "
-      - name: Build with Gemini 2.5 preview voice
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_TTS_MODEL: gemini-2.5-flash-preview-tts
-        run: python3 scripts/build_podcast.py --out out/gemini25 --tts gemini
       - name: Build with Gemini 3.8 voice
         if: always()
         env:
@@ -54,6 +49,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release delete podcast-test --yes --cleanup-tag 2>/dev/null || true
+          shopt -s nullglob
           for d in out/*/; do n=$(basename "$d"); for f in "$d"*.mp3; do cp "$f" "sample-$n.mp3"; done; done
           ls -la sample-*.mp3
           gh release create podcast-test --draft --title "Podcast test samples (temporary)" --notes "Temporary test samples; will be deleted." sample-*.mp3

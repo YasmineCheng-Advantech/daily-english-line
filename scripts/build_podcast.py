@@ -7,8 +7,8 @@
 4. 跟著說（shadowing）：2~3 句實用的開會句型，每句後面留空白讓你跟著唸
 5. 結尾
 
-語音：先用 Gemini 的語音模型（可以做兩個人的對話），失敗（例如免費額度用完）
-就改用 edge-tts（免費、不需要金鑰）。Gemini 寫不出對話腳本時，那一集就只有單字和例句。
+語音：先用 edge-tts（免費、不需要金鑰、穩定），失敗時改用 Gemini 的語音模型
+（Gemini 語音的免費額度很少，實測一天只夠幾次呼叫，所以只當備援）。Gemini 寫不出對話腳本時，那一集就只有單字和例句。
 
 用法：
     python3 scripts/build_podcast.py --out build/podcast             # 用最近一次英文推播
@@ -29,6 +29,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 import requests
@@ -39,7 +40,7 @@ WORDS_PATH = BASE_DIR / "data" / "en" / "words.json"
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 GEMINI_TEXT_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-flash-latest")
-GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts")
+GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 
 SAMPLE_RATE = 24000
@@ -97,26 +98,39 @@ def split_items(group: list[dict], words_index: dict) -> tuple[list[dict], list[
 # ---------------------------------------------------------------------------
 
 
+# Gemini 的文字模型偶爾會 503（忙碌）或逾時，所以依序換模型、每個模型重試幾次
+GEMINI_TEXT_FALLBACKS = ["gemini-flash-lite-latest", "gemini-2.5-flash-lite"]
+
+
 def call_gemini_text(prompt: str) -> str | None:
     if not GEMINI_API_KEY:
         return None
-    try:
-        resp = requests.post(
-            f"{GEMINI_BASE}/{GEMINI_TEXT_MODEL}:generateContent",
-            params={"key": GEMINI_API_KEY},
-            json={"contents": [{"parts": [{"text": prompt}]}]},
-            timeout=60,
-        )
-        resp.raise_for_status()
-        text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
-        if text.startswith("```"):
-            text = text.strip("`")
-            if text.lower().startswith("json"):
-                text = text[4:]
-        return text.strip()
-    except Exception as e:  # noqa: BLE001
-        print(f"[warn] Gemini 寫對話腳本失敗：{e}")
-        return None
+    for model in [GEMINI_TEXT_MODEL, *GEMINI_TEXT_FALLBACKS]:
+        for attempt in range(3):
+            try:
+                resp = requests.post(
+                    f"{GEMINI_BASE}/{model}:generateContent",
+                    params={"key": GEMINI_API_KEY},
+                    json={
+                        "contents": [{"parts": [{"text": prompt}]}],
+                        "generationConfig": {"responseMimeType": "application/json"},
+                    },
+                    timeout=90,
+                )
+                if resp.status_code == 404:
+                    print(f"[warn] Gemini 模型 {model} 不存在，換下一個")
+                    break
+                resp.raise_for_status()
+                text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+                if text.startswith("```"):
+                    text = text.strip("`")
+                    if text.lower().startswith("json"):
+                        text = text[4:]
+                return text.strip()
+            except Exception as e:  # noqa: BLE001
+                print(f"[warn] Gemini 寫對話腳本失敗（{model}，第 {attempt + 1} 次）：{e}")
+                time.sleep(5 * (attempt + 1))
+    return None
 
 
 def generate_dialogue(new: list[dict], review: list[dict]) -> tuple[list[dict], list[str]]:
@@ -245,7 +259,7 @@ def gemini_tts(group: dict, out_wav: Path) -> None:
     if not GEMINI_API_KEY:
         raise TTSError("沒有 GEMINI_API_KEY")
     if group["kind"] == "dialogue":
-        text = "Read this work meeting naturally, at a moderate pace:\n" + "\n".join(
+        text = "\n".join(
             f"{l['speaker']}: {l['text']}" for l in group["lines"]
         )
         speech = {
@@ -257,9 +271,7 @@ def gemini_tts(group: dict, out_wav: Path) -> None:
             }
         }
     else:
-        text = "Say this clearly and a little slowly, like a friendly podcast host:\n" + " ".join(
-            l["text"] for l in group["lines"]
-        )
+        text = " ".join(l["text"] for l in group["lines"])
         speech = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICES["Host"]}}}
     try:
         resp = requests.post(
@@ -400,8 +412,8 @@ def main() -> None:
     parser.add_argument("--script-only", action="store_true", help="只印出腳本，不產生語音")
     parser.add_argument(
         "--tts",
-        default="gemini,edge",
-        help="語音引擎的嘗試順序，逗號分隔：gemini、edge、silent（預設 gemini,edge）",
+        default="edge,gemini",
+        help="語音引擎的嘗試順序，逗號分隔：edge、gemini、silent（預設 edge,gemini）",
     )
     args = parser.parse_args()
 
