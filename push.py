@@ -11,7 +11,7 @@
    越南文標籤較少，統一依 topic 分組
 3. 依模式挑出彼此相關、且該語言尚未推播過的字組成一組；
    英文每組 5 個字裡混入到期的複習字（間隔複習，見 pick_reviews），新字 1~2 個，
-   有複習字時分兩則訊息推播：先出題、再給答案（見 formatters.format_review_push_en）
+   英文推播還會做成一段語音（scripts/build_podcast.py），由 scripts/send_line.py 跟文字一起送到 LINE
 4. 單字庫用完時：英文退回呼叫 Gemini 生成（極少數情況）；越南文則重新循環
 5. append 5 筆進 data/history.json（每筆都帶 lang）
 6. 用 LINE_CHANNEL_ID + LINE_CHANNEL_SECRET 換一個短期 access token，
@@ -30,7 +30,7 @@ from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 import requests
 
-from formatters import format_message, format_review_push_en, plan_quiz
+from formatters import format_message, format_push_en
 
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
@@ -57,7 +57,7 @@ PUSH_TRIGGER = os.environ.get("PUSH_TRIGGER", "").strip()
 IS_MANUAL_PUSH = PUSH_TRIGGER == "workflow_dispatch"
 TRIGGER_LABEL = "manual" if IS_MANUAL_PUSH else ("schedule" if PUSH_TRIGGER == "schedule" else "local")
 
-GEMINI_MODEL = "gemini-2.0-flash"
+GEMINI_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-flash-latest")
 GEMINI_URL = (
     f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
 )
@@ -66,7 +66,7 @@ LINE_TOKEN_URL = "https://api.line.me/v2/oauth/accessToken"
 REQUIRED_KEYS = {"word", "pos", "meaning", "example"}
 CLUSTER_SIZE = 5
 CLUSTER_MODES = ["theme", "root", "synonym", "antonym"]
-# 英文的間隔複習設定（見 README「間隔複習與先考再給答案」）
+# 英文的間隔複習設定（見 README「間隔複習與每日語音」）
 # 每組固定 5 個字：先排「到期的複習字」，剩下的位置給新字（至少 1 個、最多 2 個），
 # 還有空位就從「間隔複習上線前推過、還沒複習過的舊字」補。
 EN_NEW_MIN = 1
@@ -613,11 +613,20 @@ def append_listening_reminder(message: str, reminder: dict | None) -> str:
     )
 
 
-def push_line(messages: str | list[str]) -> None:
-    """推播到 LINE。可以傳一則或多則（最多 5 則），同一次 API 呼叫送出。"""
-    if isinstance(messages, str):
+def to_line_message(m: str | dict) -> dict:
+    return {"type": "text", "text": m} if isinstance(m, str) else m
+
+
+def push_line(messages: str | dict | list) -> None:
+    """推播到 LINE。可以傳一則或多則（最多 5 則），同一次 API 呼叫送出。
+
+    每一則可以是文字（str），或已經組好的 LINE 訊息物件（dict，例如語音訊息）。
+    """
+    if isinstance(messages, (str, dict)):
         messages = [messages]
-    printable = "\n\n=== 下一則訊息 ===\n\n".join(messages)
+    printable = "\n\n=== 下一則訊息 ===\n\n".join(
+        m if isinstance(m, str) else json.dumps(m, ensure_ascii=False) for m in messages
+    )
     line_user_id = os.environ.get("LINE_USER_ID")
     if not line_user_id:
         print("[info] 尚未設定 LINE_USER_ID，略過推播（本機測試模式）")
@@ -636,7 +645,7 @@ def push_line(messages: str | list[str]) -> None:
             "Content-Type": "application/json",
             "Authorization": f"Bearer {access_token}",
         },
-        json={"to": line_user_id, "messages": [{"type": "text", "text": m} for m in messages[:5]]},
+        json={"to": line_user_id, "messages": [to_line_message(m) for m in messages[:5]]},
         timeout=15,
     )
     resp.raise_for_status()
@@ -655,6 +664,11 @@ def parse_args() -> argparse.Namespace:
         choices=SUPPORTED_LANGS,
         default="en",
         help="要推播的語言（預設 en）",
+    )
+    parser.add_argument(
+        "--defer-send",
+        metavar="PATH",
+        help="寫入紀錄後先不發送 LINE，把訊息存到這個 JSON 檔（之後由 scripts/send_line.py 加上語音一起送）",
     )
     parser.add_argument(
         "--dry-run",
@@ -732,7 +746,6 @@ def main() -> None:
         reviews = [
             {**r, "item": resolve_review_item(r, words_index, lang_history)} for r in due + legacy
         ]
-        quiz = plan_quiz(reviews)
 
     if not cluster and not (lang == "en" and note_words):
         print("[error] 單字庫已用完且 Gemini 生成失敗，請補充 data/en/words.json 或檢查 API 金鑰。")
@@ -775,7 +788,7 @@ def main() -> None:
         ]
         new_entries += [
             make_history_entry(
-                q["item"],
+                r["item"],
                 lang,
                 base,
                 {
@@ -783,18 +796,19 @@ def main() -> None:
                     "cluster_mode": "review",
                     "cluster_key": None,
                     "kind": "review",
-                    "review_stage": q["stage"],
-                    "quiz_type": q["quiz_type"],
+                    "review_stage": r["stage"],
+                    # 個人紀錄的字複習時，語音裡要能再唸一次原句和出處
+                    **{k: r["item"][k] for k in ("heard", "note_source") if r["item"].get(k)},
                 },
             )
-            for q in quiz
+            for r in reviews
         ]
 
     words_summary = "、".join(w["text"] if lang == "vi" else w["word"] for w in cluster) or "（無）"
     if lang == "en" and note_words:
         words_summary += "；個人紀錄：" + "、".join(n["word"] for n in note_words)
-    if lang == "en" and quiz:
-        words_summary += "；複習：" + "、".join(q["item"]["word"] for q in quiz)
+    if lang == "en" and reviews:
+        words_summary += "；複習：" + "、".join(r["item"]["word"] for r in reviews)
     action = "選出（dry-run）" if args.dry_run else "推播"
     print(
         f"[info] {action} {lang} 單字組（來源: {source}, 觸發: {TRIGGER_LABEL}, "
@@ -803,7 +817,9 @@ def main() -> None:
 
     meta = {"cluster_mode": cluster_mode, "cluster_key": cluster_key}
     if lang == "en":
-        messages = format_review_push_en(cluster + note_words, quiz, meta)
+        messages = [
+            format_push_en(cluster + note_words, [r["item"] for r in reviews], meta, with_audio=bool(args.defer_send))
+        ]
         # 聽力複習提醒來自英文的個人單字紀錄（notes.json），只在英文推播帶上，接在最後一則。
         # 它的輪替是看「含這次在內」的推播天數，所以要用 history + new_entries 算，
         # dry-run 才會印出跟實際推播一字不差的內容。
@@ -824,6 +840,13 @@ def main() -> None:
     history.extend(new_entries)
     save_json(HISTORY_PATH, history)
     save_json(DOCS_HISTORY_PATH, history)  # docs/ 是 GitHub Pages 實際發布的內容，需同步一份
+
+    if args.defer_send:
+        # 先不發送：交給 scripts/send_line.py，等語音做好之後跟語音一起送
+        Path(args.defer_send).parent.mkdir(parents=True, exist_ok=True)
+        save_json(Path(args.defer_send), {"messages": messages})
+        print(f"[info] 訊息已寫到 {args.defer_send}，等語音做好再一起發送")
+        return
 
     push_line(messages)
 

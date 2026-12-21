@@ -26,7 +26,9 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+          pip install -r requirements.txt
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
 
       # 先補齊個人紀錄，剛補好的字當天就能被推播排進新字
       - name: Retry enriching any pending personal notes
@@ -39,13 +41,52 @@ jobs:
       - name: Run daily push
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PUSH_TRIGGER: ${{ github.event_name }}
+        # 先寫紀錄、把文字訊息存起來，等語音做好再一起送（語音失敗也會照樣送文字）
+        run: python push.py --lang en --defer-send out/messages.json
+
+      - name: Build today's audio
+        id: build
+        if: hashFiles('out/messages.json') != ''
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/build_podcast.py --out out/podcast
+
+      - name: Upload audio to this month's release
+        id: upload
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file=$(ls out/podcast/*.m4a | head -n 1)
+          tag="audio-$(TZ=Asia/Taipei date +%Y-%m)"
+          gh release view "$tag" >/dev/null 2>&1 || \
+            gh release create "$tag" --prerelease --title "每日英文語音 $(TZ=Asia/Taipei date +%Y-%m)" \
+              --notes "每天英文推播的語音檔（由 daily.yml 自動上傳，LINE 語音訊息從這裡讀取）。"
+          gh release upload "$tag" "$file" --clobber
+          echo "url=https://github.com/${{ github.repository }}/releases/download/$tag/$(basename "$file")" >> "$GITHUB_OUTPUT"
+          echo "meta=${file%.m4a}.json" >> "$GITHUB_OUTPUT"
+
+      - name: Send to LINE
+        if: hashFiles('out/messages.json') != ''
+        env:
           LINE_CHANNEL_ID: ${{ secrets.LINE_CHANNEL_ID }}
           LINE_CHANNEL_SECRET: ${{ secrets.LINE_CHANNEL_SECRET }}
           LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
-          PUSH_TRIGGER: ${{ github.event_name }}
-        run: python push.py --lang en
+          AUDIO_URL: ${{ steps.upload.outputs.url }}
+          AUDIO_META: ${{ steps.upload.outputs.meta }}
+        run: |
+          if [ -n "$AUDIO_URL" ]; then
+            python3 scripts/send_line.py --messages out/messages.json --audio-url "$AUDIO_URL" --audio-meta "$AUDIO_META"
+          else
+            python3 scripts/send_line.py --messages out/messages.json
+          fi
 
       - name: Commit updated data files
+        # 紀錄已經寫入，就算 LINE 發送失敗也要存回去，免得下次重複推同一組字
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
