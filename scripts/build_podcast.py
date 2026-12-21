@@ -196,7 +196,10 @@ def build_segments(new: list[dict], review: list[dict], dialogue: list[dict], ph
     if review:
         host("Now, a quick review. Try to recall the meaning before I say it.")
         for w in review:
-            host(f"{w['word']}... 意思是：{w['meaning']}。 {w['example']}")
+            line = f"{w['word']}... 意思是：{w['meaning']}。 {w['example']}"
+            if w.get("heard"):
+                line += f" Remember, you heard: {w['heard']}"
+            host(line)
             seg.append({"pause": 0.6})
 
     if dialogue:

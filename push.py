@@ -66,7 +66,7 @@ LINE_TOKEN_URL = "https://api.line.me/v2/oauth/accessToken"
 REQUIRED_KEYS = {"word", "pos", "meaning", "example"}
 CLUSTER_SIZE = 5
 CLUSTER_MODES = ["theme", "root", "synonym", "antonym"]
-# 英文的間隔複習設定（見 README「間隔複習與先考再給答案」）
+# 英文的間隔複習設定（見 README「間隔複習與每日語音」）
 # 每組固定 5 個字：先排「到期的複習字」，剩下的位置給新字（至少 1 個、最多 2 個），
 # 還有空位就從「間隔複習上線前推過、還沒複習過的舊字」補。
 EN_NEW_MIN = 1

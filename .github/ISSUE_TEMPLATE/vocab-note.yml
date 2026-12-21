@@ -57,7 +57,7 @@ body:
     id: sentence
     attributes:
       label: 原句（可留空，聽到的那句英文）
-      description: 複習小考會優先用這句出題，比單字庫的例句更好回想
+      description: 每天的語音會唸出這句話，比單字庫的例句更好回想
       placeholder: We need to circle back on this before the launch.
     validations:
       required: false
