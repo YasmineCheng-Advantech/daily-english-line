@@ -189,8 +189,8 @@ def generate_dialogue(new: list[dict], review: list[dict], news: dict | None = N
         + topic +
         "Rules: 8 to 12 lines in total, alternating speakers, each line at most 30 words, "
         "natural spoken meeting English (clarifying, agreeing, pushing back, summarizing next steps). "
-        "Then pick 3 short, reusable meeting phrases from the dialogue (not single words) that the "
-        "listener can repeat aloud.\n"
+        "Then pick 3 reusable meeting sentences from the dialogue that the listener can repeat aloud: "
+        "each must be a complete sentence of 6 to 14 words (not a fragment), useful in any meeting.\n"
         'Return ONLY JSON, no markdown: {"dialogue": [{"speaker": "Alex", "text": "..."}], '
         '"phrases": ["...", "...", "..."]}'
     )
@@ -204,7 +204,7 @@ def generate_dialogue(new: list[dict], review: list[dict], news: dict | None = N
             for d in data.get("dialogue", [])
             if d.get("speaker") in ("Alex", "Mia") and str(d.get("text", "")).strip()
         ]
-        phrases = [" ".join(str(p).split()) for p in data.get("phrases", []) if str(p).strip()][:3]
+        phrases = [" ".join(str(p).split()) for p in data.get("phrases", []) if len(str(p).split()) >= 5][:3]
         if len(dialogue) < 4:
             return [], []
         return dialogue, phrases
@@ -328,10 +328,16 @@ def edge_tts_render(group: dict, out_wav: Path) -> None:
         parts = []
         for i, line in enumerate(group["lines"]):
             mp3 = Path(tmp) / f"{i}.mp3"
-            try:
-                asyncio.run(render_line(line["text"], EDGE_VOICES[line["speaker"]], mp3))
-            except Exception as e:  # noqa: BLE001
-                raise TTSError(f"edge-tts 失敗：{e}") from e
+            # edge-tts 偶爾會被中途斷線（close code 1006），等一下重試通常就好
+            for attempt in range(4):
+                try:
+                    asyncio.run(render_line(line["text"], EDGE_VOICES[line["speaker"]], mp3))
+                    break
+                except Exception as e:  # noqa: BLE001
+                    if attempt == 3:
+                        raise TTSError(f"edge-tts 失敗：{e}") from e
+                    print(f"[warn] edge-tts 第 {attempt + 1} 次失敗，{5 * (attempt + 1)} 秒後重試：{e}")
+                    time.sleep(5 * (attempt + 1))
             wav = Path(tmp) / f"{i}.wav"
             run_ffmpeg(["-i", str(mp3), *WAV_OUT, str(wav)])
             parts.append(wav)
@@ -407,6 +413,7 @@ def render_group(group: dict, out_wav: Path, engines: list[str], failed: set[str
         try:
             ENGINES[name](group, out_wav)
             used.add(name)
+            group["engine"] = name
             return
         except TTSError as e:
             errors.append(str(e))
@@ -533,7 +540,7 @@ def main() -> None:
             else:
                 render_group(g, wav, news_engines if g["kind"] == "news" else engines, failed, used)
                 words_in = sum(len(l["text"].split()) for l in g["lines"])
-                print(f"[info] 段落 {i}（{g['kind']}，{words_in} 個字）：{audio_duration(wav):.1f} 秒")
+                print(f"[info] 段落 {i}（{g['kind']}，{words_in} 個字，{g['engine']}）：{audio_duration(wav):.1f} 秒")
             parts.append(wav)
         audio = out_dir / f"{episode_id}.m4a"
         concat_wavs(parts, audio, extra=["-c:a", "aac", "-b:a", "64k", "-ar", "44100", "-ac", "1", "-movflags", "+faststart"])
