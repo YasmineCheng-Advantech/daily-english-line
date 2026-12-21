@@ -548,6 +548,7 @@ const MODE_LABELS = {
   antonym: '反義字',
   topic: '主題',   // 越南文只依 topic 分組
   random: '精選',
+  review: '複習',
 };
 
 function latestNDatesSet(data, n) {
@@ -624,7 +625,7 @@ function wordRowHtml(raw) {
   return `
     <div class="word-row">
       <div class="row1">
-        <div><span class="word">${escapeHtml(h.word)}</span><span class="pos">${escapeHtml(h.pos || '')}</span></div>
+        <div><span class="word">${escapeHtml(h.word)}</span><span class="pos">${escapeHtml(h.pos || '')}</span>${raw.kind === 'review' ? '<span class="pos">🔁 複習</span>' : ''}</div>
       </div>
       ${optional(h.romanization, 'rom')}
       <div class="meaning">${escapeHtml(h.meaning || '')}</div>

@@ -12,6 +12,8 @@ push.py 只負責挑字與寫紀錄，「長什麼樣子」全部集中在這裡
 - `meta`  這組的關聯資訊，目前有 {"cluster_mode": str, "cluster_key": str | None}
 """
 
+import re
+
 MODE_LABELS_EN = {
     "theme": "主題",
     "root": "字根字首字尾",
@@ -68,6 +70,122 @@ def format_message_vi(items: list[dict], meta: dict) -> str:
             lines.append(f"   文法：{w['grammar_point']}")
         lines.append("")
     return "\n".join(lines).rstrip()
+
+
+# ---------------------------------------------------------------------------
+# 英文：複習小考 + 答案 + 新字（間隔複習上線後的格式）
+# ---------------------------------------------------------------------------
+
+BLANK = "_____"
+# 片語裡代表「任何人/任何事」的佔位字，例句裡會換成真的受詞（keep someone in the loop → keep me in the loop）
+PLACEHOLDER_TOKENS = {"someone", "somebody", "sb", "sth", "something", "one's", "oneself"}
+
+
+def _token_pattern(token: str) -> str:
+    """單一個字的比對樣式，允許字尾變化（negotiate → negotiated、supply → supplies）。"""
+    if token.lower() in PLACEHOLDER_TOKENS:
+        return r"[\w']+"
+    stem = token[:-1] if len(token) > 3 and token[-1].lower() in "ey" else token
+    return re.escape(stem) + r"\w*"
+
+
+def blank_example(example: str, word: str) -> str | None:
+    """把例句裡的目標字挖空，找不到（例如例句用了不規則變化）就回傳 None。"""
+    if not example or not word:
+        return None
+    exact = re.compile(r"(?<![\w-])" + re.escape(word) + r"(?![\w-])", re.IGNORECASE)
+    if exact.search(example):
+        return exact.sub(BLANK, example, count=1)
+    tokens = word.split()
+    loose = re.compile(
+        r"(?<![\w-])" + r"\s+".join(_token_pattern(t) for t in tokens) + r"(?![\w-])",
+        re.IGNORECASE,
+    )
+    if loose.search(example):
+        return loose.sub(BLANK, example, count=1)
+    return None
+
+
+def letter_hint(word: str) -> str:
+    """首字母提示：negotiate → n________；片語每個字都給首字母。"""
+    parts = []
+    for token in word.split():
+        if token.lower() in PLACEHOLDER_TOKENS:
+            parts.append(token)
+        else:
+            parts.append(token[0] + "_" * (len(token) - 1))
+    return " ".join(parts)
+
+
+def plan_quiz(reviews: list[dict]) -> list[dict]:
+    """決定每個複習字的題型，回傳 [{"item", "stage", "quiz_type", "cloze"}]。
+
+    題型交替出現，避免每天長得一樣、看久了就自動略過：
+    - "cloze"：給中文意思 + 挖空例句 + 首字母，回想英文（較難，提取練習效果最好）
+    - "meaning"：給英文單字 + 例句，回想中文意思（較簡單）
+    例句挖不了空的字一律出 "meaning"。
+    """
+    planned = []
+    for i, r in enumerate(reviews):
+        item = r["item"]
+        cloze = blank_example(item.get("example", ""), item["word"])
+        quiz_type = "cloze" if (i % 2 == 0 and cloze) else "meaning"
+        planned.append({**r, "quiz_type": quiz_type, "cloze": cloze if quiz_type == "cloze" else None})
+    return planned
+
+
+def _quiz_lines(i: int, q: dict) -> list[str]:
+    item = q["item"]
+    if q["quiz_type"] == "cloze":
+        return [
+            f"{i}.【想英文】{item['meaning']}（{item['pos']}）",
+            f"   {q['cloze']}",
+            f"   提示：{letter_hint(item['word'])}",
+        ]
+    return [
+        f"{i}.【想中文】{item['word']}（{item['pos']}）",
+        f"   {item['example']}",
+    ]
+
+
+def _word_lines(i: int, w: dict) -> list[str]:
+    return [
+        f"{i}. {w['word']} ({w['pos']})",
+        f"   意思：{w['meaning']}",
+        f"   例句：{w['example']}",
+    ]
+
+
+def format_review_push_en(new_items: list[dict], quiz: list[dict], meta: dict) -> list[str]:
+    """英文推播（含複習）排成 LINE 訊息清單。
+
+    有複習字時分兩則訊息：第一則只有題目，第二則才是答案和今天的新字，
+    讓人先回想、再看答案（提取練習）。沒有複習字時就只有新字一則。
+    """
+    label = MODE_LABELS_EN.get(meta.get("cluster_mode"), "精選")
+    key = meta.get("cluster_key")
+    new_header = f"📘 今日新字 {len(new_items)} 個（關聯：{label}"
+    new_header += f" - {key}）" if key else "）"
+
+    new_lines = [new_header, ""]
+    for i, w in enumerate(new_items, start=1):
+        new_lines += _word_lines(i, w) + [""]
+    if new_items:
+        new_lines.append(f"✍️ 小挑戰：用「{new_items[0]['word']}」寫一句跟你工作有關的句子。")
+
+    if not quiz:
+        return ["\n".join(new_lines).rstrip()]
+
+    quiz_msg = [f"🧠 複習小考（{len(quiz)} 題）", "先在心裡想出答案，再看下一則訊息對答案 👇", ""]
+    for i, q in enumerate(quiz, start=1):
+        quiz_msg += _quiz_lines(i, q) + [""]
+
+    answer_msg = ["✅ 複習答案", ""]
+    for i, q in enumerate(quiz, start=1):
+        answer_msg += _word_lines(i, q["item"]) + [""]
+    answer_msg += ["—" * 10, ""] + new_lines
+
+    return ["\n".join(quiz_msg).rstrip(), "\n".join(answer_msg).rstrip()]
 
 
 FORMATTERS = {

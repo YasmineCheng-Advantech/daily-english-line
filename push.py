@@ -9,7 +9,9 @@
 1. 讀 data/{lang}/words.json（單字庫）與 data/history.json（推播紀錄，靠 lang 欄位區分語言）
 2. 決定這次的「關聯模式」；英文是主題 / 字根字首 / 相似字 / 反義字四種輪替，
    越南文標籤較少，統一依 topic 分組
-3. 依模式挑出 5 個彼此相關、且該語言尚未推播過的字組成一組
+3. 依模式挑出彼此相關、且該語言尚未推播過的字組成一組；
+   英文每組 5 個字裡混入到期的複習字（間隔複習，見 pick_reviews），新字 1~2 個，
+   有複習字時分兩則訊息推播：先出題、再給答案（見 formatters.format_review_push_en）
 4. 單字庫用完時：英文退回呼叫 Gemini 生成（極少數情況）；越南文則重新循環
 5. append 5 筆進 data/history.json（每筆都帶 lang）
 6. 用 LINE_CHANNEL_ID + LINE_CHANNEL_SECRET 換一個短期 access token，
@@ -27,7 +29,7 @@ from pathlib import Path
 
 import requests
 
-from formatters import format_message
+from formatters import format_message, format_review_push_en, plan_quiz
 
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
@@ -63,6 +65,15 @@ LINE_TOKEN_URL = "https://api.line.me/v2/oauth/accessToken"
 REQUIRED_KEYS = {"word", "pos", "meaning", "example"}
 CLUSTER_SIZE = 5
 CLUSTER_MODES = ["theme", "root", "synonym", "antonym"]
+# 英文的間隔複習設定（見 README「間隔複習與先考再給答案」）
+# 每組固定 5 個字：先排「到期的複習字」，剩下的位置給新字（至少 1 個、最多 2 個），
+# 還有空位就從「間隔複習上線前推過、還沒複習過的舊字」補。
+EN_NEW_MIN = 1
+EN_NEW_MAX = 2
+# 新字推出後，分別在 1、3、7、21 天後複習（每次都是從上一次出現那天起算）。
+# 每個字總共複習 4 次；4 次之後視為已熟悉，不再排進複習。
+# 次數刻意不多：每天約 1~2 個新字 × 4 次複習 ≈ 每天 4 個複習位置，剛好排得下，複習不會越積越多。
+REVIEW_INTERVALS = [1, 3, 7, 21]
 # 越南文的標籤只有 topic，沒有字根/相似字/反義字，所以不做模式輪替
 VI_CLUSTER_MODES = ["topic"]
 
@@ -159,20 +170,22 @@ def determine_mode(history: list[dict]) -> str:
     return CLUSTER_MODES[push_instance_count(history) % len(CLUSTER_MODES)]
 
 
-def fill_cluster(cluster: list[dict], available: list[dict], prefer_theme: str | None) -> list[dict]:
+def fill_cluster(
+    cluster: list[dict], available: list[dict], prefer_theme: str | None, size: int = CLUSTER_SIZE
+) -> list[dict]:
     have = {w["word"] for w in cluster}
     pool = [w for w in available if w["word"] not in have]
     prefer_key = theme_key(prefer_theme)
     if prefer_key:
         pool.sort(key=lambda w: 0 if theme_key(w.get("theme")) == prefer_key else 1)
     for w in pool:
-        if len(cluster) >= CLUSTER_SIZE:
+        if len(cluster) >= size:
             break
         cluster.append(w)
     return cluster
 
 
-def pick_cluster(words: list[dict], used_words: set[str], mode: str):
+def pick_cluster(words: list[dict], used_words: set[str], mode: str, size: int = CLUSTER_SIZE):
     index = {norm(w["word"]): w for w in words}
     available = [w for w in words if norm(w["word"]) not in used_words]
     if not available:
@@ -188,7 +201,7 @@ def pick_cluster(words: list[dict], used_words: set[str], mode: str):
                 continue
             group = [w for w in available if theme_key(w.get("theme")) == key]
             if group:
-                cluster = fill_cluster(group[:CLUSTER_SIZE], available, seed.get("theme"))
+                cluster = fill_cluster(group[:size], available, seed.get("theme"), size)
                 return cluster, ("theme", seed.get("theme"))
 
     elif mode == "root":
@@ -198,7 +211,7 @@ def pick_cluster(words: list[dict], used_words: set[str], mode: str):
                 continue
             group = [w for w in available if root_key(w.get("root")) == key]
             if group:
-                cluster = fill_cluster(group[:CLUSTER_SIZE], available, seed.get("theme"))
+                cluster = fill_cluster(group[:size], available, seed.get("theme"), size)
                 return cluster, ("root", seed.get("root"))
 
     elif mode == "synonym":
@@ -210,7 +223,7 @@ def pick_cluster(words: list[dict], used_words: set[str], mode: str):
             ]
             group = [seed] + [w for w in related if w["word"] != seed["word"]]
             if len(group) >= 2:
-                cluster = fill_cluster(group[:CLUSTER_SIZE], available, seed.get("theme"))
+                cluster = fill_cluster(group[:size], available, seed.get("theme"), size)
                 return cluster, ("synonym", seed["word"])
 
     elif mode == "antonym":
@@ -222,13 +235,90 @@ def pick_cluster(words: list[dict], used_words: set[str], mode: str):
             ]
             group = [seed] + [w for w in related if w["word"] != seed["word"]]
             if len(group) >= 2:
-                cluster = fill_cluster(group[:CLUSTER_SIZE], available, seed.get("theme"))
+                cluster = fill_cluster(group[:size], available, seed.get("theme"), size)
                 return cluster, ("antonym", seed["word"])
 
     # 找不到符合當天模式的關聯組合（例如標籤資料不足），退回隨機挑選但仍優先同主題
     seed = shuffled[0]
-    cluster = fill_cluster([seed], available, seed.get("theme"))
+    cluster = fill_cluster([seed], available, seed.get("theme"), size)
     return cluster, ("random", None)
+
+
+# ---------------------------------------------------------------------------
+# 英文間隔複習
+# ---------------------------------------------------------------------------
+
+
+def parse_date(date_str: str):
+    return datetime.strptime(date_str, "%Y-%m-%d").date()
+
+
+def pick_reviews(lang_history: list[dict], today: str, limit: int) -> list[dict]:
+    """挑出今天到期的複習字，最多 limit 個，最早到期的排前面。
+
+    只有 kind == "new" 推出的字才會排進間隔複習；每複習一次會在 history 留一筆
+    kind == "review"、review_stage == 第幾次 的紀錄，下次到期日從「最後一次出現那天」
+    加上 REVIEW_INTERVALS[已複習次數] 算出來。今天已經出現過的字不會再排。
+
+    回傳 [{"word": 原字, "stage": 這是第幾次複習（0 起算）, "due": 到期日}]。
+    """
+    today_d = parse_date(today)
+    state: dict[str, dict] = {}
+    for h in lang_history:
+        key = norm(h.get("word") or "")
+        if not key:
+            continue
+        kind = h.get("kind")
+        if kind == "new":
+            state[key] = {"word": h["word"], "stage": 0, "last": h["date"]}
+        elif kind == "review" and isinstance(h.get("review_stage"), int) and key in state:
+            state[key]["stage"] = h["review_stage"] + 1
+            state[key]["last"] = h["date"]
+
+    due = []
+    for info in state.values():
+        if info["last"] == today or info["stage"] >= len(REVIEW_INTERVALS):
+            continue
+        due_d = parse_date(info["last"]) + timedelta(days=REVIEW_INTERVALS[info["stage"]])
+        if due_d <= today_d:
+            due.append({"word": info["word"], "stage": info["stage"], "due": due_d.isoformat()})
+    due.sort(key=lambda d: (d["due"], d["word"]))
+    return due[:limit]
+
+
+def pick_legacy_reviews(lang_history: list[dict], today: str, exclude: set[str], limit: int) -> list[dict]:
+    """間隔複習上線前推過的舊字（沒有 kind 欄位），還沒拿出來複習過的，最近推的優先。
+
+    舊字只當作補位用的「一次性回顧」，不排進後續的間隔複習，否則 800 多個舊字
+    會一次全部到期、把每天的複習位置塞爆。
+    """
+    if limit <= 0:
+        return []
+    reviewed = {norm(h["word"]) for h in lang_history if h.get("kind") == "review" and h.get("word")}
+    seen_today = {norm(h["word"]) for h in lang_history if h["date"] == today and h.get("word")}
+    picked, picked_keys = [], set()
+    for h in reversed(lang_history):
+        key = norm(h.get("word") or "")
+        if not key or "kind" in h or key in reviewed or key in seen_today:
+            continue
+        if key in exclude or key in picked_keys:
+            continue
+        picked.append({"word": h["word"], "stage": "legacy", "due": h["date"]})
+        picked_keys.add(key)
+        if len(picked) >= limit:
+            break
+    return picked
+
+
+def resolve_review_item(review: dict, words_index: dict, lang_history: list[dict]) -> dict:
+    """複習字用單字庫裡的完整資料；單字庫沒有（例如 Gemini 生成的字）就用推播紀錄裡的那筆。"""
+    key = norm(review["word"])
+    if key in words_index:
+        return words_index[key]
+    for h in reversed(lang_history):
+        if norm(h.get("word") or "") == key:
+            return {k: h.get(k, "") for k in ("word", "pos", "meaning", "example")}
+    return {"word": review["word"], "pos": "", "meaning": "", "example": ""}
 
 
 # ---------------------------------------------------------------------------
@@ -423,17 +513,21 @@ def append_listening_reminder(message: str, reminder: dict | None) -> str:
     )
 
 
-def push_line(message: str) -> None:
+def push_line(messages: str | list[str]) -> None:
+    """推播到 LINE。可以傳一則或多則（最多 5 則），同一次 API 呼叫送出。"""
+    if isinstance(messages, str):
+        messages = [messages]
+    printable = "\n\n=== 下一則訊息 ===\n\n".join(messages)
     line_user_id = os.environ.get("LINE_USER_ID")
     if not line_user_id:
         print("[info] 尚未設定 LINE_USER_ID，略過推播（本機測試模式）")
-        print(message)
+        print(printable)
         return
 
     access_token = get_line_access_token()
     if not access_token:
         print("[info] 尚未設定 LINE 金鑰或換取 token 失敗，略過推播（本機測試模式）")
-        print(message)
+        print(printable)
         return
 
     resp = requests.post(
@@ -442,7 +536,7 @@ def push_line(message: str) -> None:
             "Content-Type": "application/json",
             "Authorization": f"Bearer {access_token}",
         },
-        json={"to": line_user_id, "messages": [{"type": "text", "text": message}]},
+        json={"to": line_user_id, "messages": [{"type": "text", "text": m} for m in messages[:5]]},
         timeout=15,
     )
     resp.raise_for_status()
@@ -508,14 +602,29 @@ def main() -> None:
             cluster, (cluster_mode, cluster_key) = pick_cluster_vi(words, set())
             source = "bank-recycled"
     else:
-        mode = determine_mode(lang_history)
-        cluster, (cluster_mode, cluster_key) = pick_cluster(words, used_keys, mode)
+        # 先排到期的複習字，剩下的位置給新字（EN_NEW_MIN ~ EN_NEW_MAX 個），還有空位再補舊字回顧
+        due = pick_reviews(lang_history, date_str, CLUSTER_SIZE - EN_NEW_MIN)
+        new_count = min(EN_NEW_MAX, CLUSTER_SIZE - len(due))
 
-        if not cluster or len(cluster) < CLUSTER_SIZE:
+        mode = determine_mode(lang_history)
+        cluster, (cluster_mode, cluster_key) = pick_cluster(words, used_keys, mode, new_count)
+
+        if not cluster or len(cluster) < new_count:
             gemini_result = generate_cluster_with_gemini(used_keys)
             if gemini_result:
                 cluster, (cluster_mode, cluster_key) = gemini_result
+                cluster = cluster[:new_count]
                 source = "gemini"
+
+        exclude = {norm(r["word"]) for r in due} | {norm(w["word"]) for w in cluster or []}
+        legacy = pick_legacy_reviews(
+            lang_history, date_str, exclude, CLUSTER_SIZE - len(due) - len(cluster or [])
+        )
+        words_index = {norm(w["word"]): w for w in words}
+        reviews = [
+            {**r, "item": resolve_review_item(r, words_index, lang_history)} for r in due + legacy
+        ]
+        quiz = plan_quiz(reviews)
 
     if not cluster:
         print("[error] 單字庫已用完且 Gemini 生成失敗，請補充 data/en/words.json 或檢查 API 金鑰。")
@@ -533,28 +642,54 @@ def main() -> None:
         "cluster_mode": cluster_mode,
         "cluster_key": cluster_key,
     }
-    new_entries = [make_history_entry(w, lang, base, tail) for w in cluster]
+    if lang == "vi":
+        new_entries = [make_history_entry(w, lang, base, tail) for w in cluster]
+    else:
+        # 新字在前、複習在後：網頁以每組第一筆的 cluster_mode 當標題，要顯示新字的關聯
+        new_entries = [make_history_entry(w, lang, base, {**tail, "kind": "new"}) for w in cluster]
+        new_entries += [
+            make_history_entry(
+                q["item"],
+                lang,
+                base,
+                {
+                    "source": "review",
+                    "cluster_mode": "review",
+                    "cluster_key": None,
+                    "kind": "review",
+                    "review_stage": q["stage"],
+                    "quiz_type": q["quiz_type"],
+                },
+            )
+            for q in quiz
+        ]
 
     words_summary = "、".join(w["text"] if lang == "vi" else w["word"] for w in cluster)
+    if lang == "en" and quiz:
+        words_summary += "；複習：" + "、".join(q["item"]["word"] for q in quiz)
     action = "選出（dry-run）" if args.dry_run else "推播"
     print(
         f"[info] {action} {lang} 單字組（來源: {source}, 觸發: {TRIGGER_LABEL}, "
         f"模式: {cluster_mode}/{cluster_key}）: {words_summary}"
     )
 
-    message = format_message(lang, cluster, {"cluster_mode": cluster_mode, "cluster_key": cluster_key})
+    meta = {"cluster_mode": cluster_mode, "cluster_key": cluster_key}
     if lang == "en":
-        # 聽力複習提醒來自英文的個人單字紀錄（notes.json），只在英文推播帶上。
+        messages = format_review_push_en(cluster, quiz, meta)
+        # 聽力複習提醒來自英文的個人單字紀錄（notes.json），只在英文推播帶上，接在最後一則。
         # 它的輪替是看「含這次在內」的推播天數，所以要用 history + new_entries 算，
         # dry-run 才會印出跟實際推播一字不差的內容。
-        message = append_listening_reminder(
-            message, pick_listening_reminder(entries_for_lang(history + new_entries, lang))
+        messages[-1] = append_listening_reminder(
+            messages[-1], pick_listening_reminder(entries_for_lang(history + new_entries, lang))
         )
+    else:
+        messages = [format_message(lang, cluster, meta)]
 
     if args.dry_run:
         print("[dry-run] 以下為排版結果，不會寫入 history，也不會發送 LINE：")
-        print("-" * 50)
-        print(message)
+        for i, m in enumerate(messages, start=1):
+            print("-" * 20 + f" 第 {i} 則 " + "-" * 20)
+            print(m)
         print("-" * 50)
         return
 
@@ -562,7 +697,7 @@ def main() -> None:
     save_json(HISTORY_PATH, history)
     save_json(DOCS_HISTORY_PATH, history)  # docs/ 是 GitHub Pages 實際發布的內容，需同步一份
 
-    push_line(message)
+    push_line(messages)
 
 
 if __name__ == "__main__":
