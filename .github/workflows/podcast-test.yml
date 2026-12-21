@@ -1,6 +1,6 @@
-# 暫時的測試用 workflow：在 claude/daily-podcast 分支 push 時產生一集試聽，上傳成 artifact。
-# 不推播 LINE、不寫入任何資料。合併前會刪掉。
-name: Podcast Test Build
+# 暫時的端對端測試：在 claude/daily-podcast 分支 push 時，照 daily.yml 的流程加推一次到 LINE
+# （含語音），但不把推播紀錄存回 repo。合併前會刪掉。
+name: Podcast E2E Test
 
 on:
   push:
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  build:
+  e2e:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -21,35 +21,50 @@ jobs:
         run: |
           pip install -r requirements.txt
           command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
-      - name: List available Gemini models
+
+      - name: Run daily push
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: |
-          python3 -c "
-          import os, requests
-          r = requests.get('https://generativelanguage.googleapis.com/v1beta/models', params={'key': os.environ['GEMINI_API_KEY'], 'pageSize': 1000}, timeout=30)
-          print(r.status_code)
-          for m in r.json().get('models', []):
-              if 'flash' in m['name']: print(m['name'], m.get('supportedGenerationMethods'))
-          "
-      - name: Build with Gemini 3.8 voice
-        if: always()
+          PUSH_TRIGGER: workflow_dispatch
+        # 先寫紀錄、把文字訊息存起來，等語音做好再一起送（語音失敗也會照樣送文字）
+        run: python push.py --lang en --defer-send out/messages.json
+
+      - name: Build today's audio
+        id: build
+        if: hashFiles('out/messages.json') != ''
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_TTS_MODEL: gemini-3.8-flash-tts
-        run: python3 scripts/build_podcast.py --out out/gemini38 --tts gemini
-      - name: Build with edge-tts only
-        if: always()
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 scripts/build_podcast.py --out out/edge --tts edge
-      - name: Upload samples to a draft release (for listening)
-        if: always()
+        run: python3 scripts/build_podcast.py --out out/podcast
+
+      - name: Upload audio to this month's release
+        id: upload
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release delete podcast-test --yes --cleanup-tag 2>/dev/null || true
-          shopt -s nullglob
-          for d in out/*/; do n=$(basename "$d"); for f in "$d"*.mp3; do cp "$f" "sample-$n.mp3"; done; done
-          ls -la sample-*.mp3
-          gh release create podcast-test --draft --title "Podcast test samples (temporary)" --notes "Temporary test samples; will be deleted." sample-*.mp3
+          file=$(ls out/podcast/*.m4a | head -n 1)
+          tag="audio-$(TZ=Asia/Taipei date +%Y-%m)"
+          gh release view "$tag" >/dev/null 2>&1 || \
+            gh release create "$tag" --prerelease --title "每日英文語音 $(TZ=Asia/Taipei date +%Y-%m)" \
+              --notes "每天英文推播的語音檔（由 daily.yml 自動上傳，LINE 語音訊息從這裡讀取）。"
+          gh release upload "$tag" "$file" --clobber
+          echo "url=https://github.com/${{ github.repository }}/releases/download/$tag/$(basename "$file")" >> "$GITHUB_OUTPUT"
+          echo "meta=${file%.m4a}.json" >> "$GITHUB_OUTPUT"
+
+      - name: Send to LINE
+        if: hashFiles('out/messages.json') != ''
+        env:
+          LINE_CHANNEL_ID: ${{ secrets.LINE_CHANNEL_ID }}
+          LINE_CHANNEL_SECRET: ${{ secrets.LINE_CHANNEL_SECRET }}
+          LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
+          AUDIO_URL: ${{ steps.upload.outputs.url }}
+          AUDIO_META: ${{ steps.upload.outputs.meta }}
+        run: |
+          if [ -n "$AUDIO_URL" ]; then
+            python3 scripts/send_line.py --messages out/messages.json --audio-url "$AUDIO_URL" --audio-meta "$AUDIO_META"
+          else
+            python3 scripts/send_line.py --messages out/messages.json
+          fi
+

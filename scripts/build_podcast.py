@@ -7,8 +7,8 @@
 4. 跟著說（shadowing）：2~3 句實用的開會句型，每句後面留空白讓你跟著唸
 5. 結尾
 
-語音：先用 edge-tts（免費、不需要金鑰、穩定），失敗時改用 Gemini 的語音模型
-（Gemini 語音的免費額度很少，實測一天只夠幾次呼叫，所以只當備援）。Gemini 寫不出對話腳本時，那一集就只有單字和例句。
+語音：用 edge-tts（免費、不需要金鑰）。也試過 Gemini 的語音模型，但免費額度實測一天
+只夠幾次呼叫、也不穩定，所以沒有採用。Gemini 寫不出對話腳本時，那一集就只有單字和例句。
 
 用法：
     python3 scripts/build_podcast.py --out build/podcast             # 用最近一次英文推播
@@ -16,16 +16,14 @@
     python3 scripts/build_podcast.py --out build/podcast --tts silent   # 不呼叫語音服務，用無聲片段測流程
 
 產出：
-    {out}/{episode_id}.mp3   音檔
+    {out}/{episode_id}.m4a   音檔（AAC；LINE 的語音訊息支援 m4a）
     {out}/{episode_id}.json  這一集的資訊（標題、說明、長度、單字），給 publish_podcast.py 更新節目資訊用
 """
 
 import argparse
 import asyncio
-import base64
 import json
 import os
-import re
 import subprocess
 import sys
 import tempfile
@@ -40,12 +38,10 @@ WORDS_PATH = BASE_DIR / "data" / "en" / "words.json"
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 GEMINI_TEXT_MODEL = os.environ.get("GEMINI_TEXT_MODEL", "gemini-flash-latest")
-GEMINI_TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts")
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 
 SAMPLE_RATE = 24000
 # 主持人用一個聲音；會議對話的兩個人各用一個聲音
-GEMINI_VOICES = {"Host": "Zephyr", "Alex": "Charon", "Mia": "Kore"}
 # edge-tts 的 Multilingual 聲音可以直接唸夾雜中文的句子
 EDGE_VOICES = {
     "Host": "en-US-AvaMultilingualNeural",
@@ -255,46 +251,6 @@ class TTSError(Exception):
     pass
 
 
-def gemini_tts(group: dict, out_wav: Path) -> None:
-    if not GEMINI_API_KEY:
-        raise TTSError("沒有 GEMINI_API_KEY")
-    if group["kind"] == "dialogue":
-        text = "\n".join(
-            f"{l['speaker']}: {l['text']}" for l in group["lines"]
-        )
-        speech = {
-            "multiSpeakerVoiceConfig": {
-                "speakerVoiceConfigs": [
-                    {"speaker": s, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICES[s]}}}
-                    for s in ("Alex", "Mia")
-                ]
-            }
-        }
-    else:
-        text = " ".join(l["text"] for l in group["lines"])
-        speech = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": GEMINI_VOICES["Host"]}}}
-    try:
-        resp = requests.post(
-            f"{GEMINI_BASE}/{GEMINI_TTS_MODEL}:generateContent",
-            params={"key": GEMINI_API_KEY},
-            json={
-                "contents": [{"parts": [{"text": text}]}],
-                "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech},
-            },
-            timeout=180,
-        )
-        resp.raise_for_status()
-        part = resp.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
-    except Exception as e:  # noqa: BLE001
-        raise TTSError(f"Gemini 語音失敗：{e}") from e
-    pcm = base64.b64decode(part["data"])
-    rate = SAMPLE_RATE
-    m = re.search(r"rate=(\d+)", part.get("mimeType", ""))
-    if m:
-        rate = int(m.group(1))
-    run_ffmpeg(["-f", "s16le", "-ar", str(rate), "-ac", "1", "-i", "pipe:0", *WAV_OUT, str(out_wav)], stdin=pcm)
-
-
 def edge_tts_render(group: dict, out_wav: Path) -> None:
     try:
         import edge_tts
@@ -327,7 +283,7 @@ def silent_render(group: dict, out_wav: Path) -> None:
     make_silence(max(1.0, words * 0.35), out_wav)
 
 
-ENGINES = {"gemini": gemini_tts, "edge": edge_tts_render, "silent": silent_render}
+ENGINES = {"edge": edge_tts_render, "silent": silent_render}
 
 
 def render_group(group: dict, out_wav: Path, engines: list[str], failed: set[str], used: set[str]) -> None:
@@ -412,8 +368,8 @@ def main() -> None:
     parser.add_argument("--script-only", action="store_true", help="只印出腳本，不產生語音")
     parser.add_argument(
         "--tts",
-        default="edge,gemini",
-        help="語音引擎的嘗試順序，逗號分隔：edge、gemini、silent（預設 edge,gemini）",
+        default="edge",
+        help="語音引擎的嘗試順序，逗號分隔：edge、silent（silent 是不呼叫語音服務的測試用無聲版本）",
     )
     args = parser.parse_args()
 
@@ -452,24 +408,24 @@ def main() -> None:
                 words_in = sum(len(l["text"].split()) for l in g["lines"])
                 print(f"[info] 段落 {i}（{g['kind']}，{words_in} 個字）：{audio_duration(wav):.1f} 秒")
             parts.append(wav)
-        mp3 = out_dir / f"{episode_id}.mp3"
-        concat_wavs(parts, mp3, extra=["-c:a", "libmp3lame", "-b:a", "96k", "-ar", "44100", "-ac", "1"])
+        audio = out_dir / f"{episode_id}.m4a"
+        concat_wavs(parts, audio, extra=["-c:a", "aac", "-b:a", "64k", "-ar", "44100", "-ac", "1", "-movflags", "+faststart"])
 
-    duration = audio_duration(mp3)
+    duration = audio_duration(audio)
     meta = {
         "id": episode_id,
         "pushed_at": pushed_at,
         "title": f"{pushed_at[:10]}｜" + "、".join(w["word"] for w in new),
         "description": describe(new, review, bool(dialogue)),
-        "file": mp3.name,
-        "bytes": mp3.stat().st_size,
-        "duration": round(duration),
+        "file": audio.name,
+        "bytes": audio.stat().st_size,
+        "duration_ms": int(duration * 1000),
         "tts": sorted(used),
         "words": [w["word"] for w in new],
         "review": [w["word"] for w in review],
     }
     (out_dir / f"{episode_id}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"[info] 完成：{mp3}（{duration:.0f} 秒，語音：{', '.join(meta['tts'])}）")
+    print(f"[info] 完成：{audio}（{duration:.0f} 秒，語音：{', '.join(meta['tts'])}）")
 
 
 if __name__ == "__main__":
