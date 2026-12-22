@@ -6,7 +6,8 @@
         --audio-meta out/podcast/2026-12-21-0817.json
 
 沒有給 --audio-url（例如語音產生失敗）時，只送文字，並在文字最後註明今天沒有語音。
-這一集有今日新聞時，文字最後會附上新聞標題和原文連結，想看原文可以點進去。
+這一集有今日新聞時，語音後面再送一則新聞文字：中文重點、關鍵字、英文全文和逐段中文翻譯、原文連結，
+聽不懂的地方可以對照著看。
 """
 
 import argparse
@@ -20,14 +21,26 @@ from push import push_line  # noqa: E402
 NO_AUDIO_NOTE = "\n\n（今天的語音產生失敗，只有文字版。）"
 
 
-def news_note(news: dict | None) -> str:
+LINE_TEXT_LIMIT = 5000  # LINE 文字訊息的字數上限
+
+
+def news_message(news: dict | None) -> str | None:
+    """今日新聞的文字版（一則獨立訊息）。舊格式的新聞沒有翻譯，就只列標題和連結。"""
     if not news or not news.get("headline"):
-        return ""
-    note = f"\n\n📰 今日新聞（語音裡用簡單英文重寫）：\n{news['headline']}"
+        return None
+    lines = [f"📰 今日新聞（語音裡用簡單英文重寫）\n{news['headline']}"]
+    if news.get("summary_zh"):
+        lines.append(f"重點：{news['summary_zh']}")
+    if news.get("key_terms"):
+        lines.append("關鍵字：\n" + "\n".join(f"・{t['term']}：{t['meaning_zh']}" for t in news["key_terms"]))
+    if news.get("paragraphs"):
+        lines.append("全文與翻譯：\n" + "\n\n".join(f"{p['en']}\n→ {p['zh']}" for p in news["paragraphs"]))
     if news.get("source_url"):
-        source = news.get("source_name") or "原文"
-        note += f"\n{source}：{news['source_url']}"
-    return note
+        lines.append(f"原文（{news.get('source_name') or '來源'}）：{news['source_url']}")
+    text = "\n\n".join(lines)
+    if len(text) > LINE_TEXT_LIMIT:
+        text = text[: LINE_TEXT_LIMIT - 20] + "…（太長，後面省略）"
+    return text
 
 
 def main() -> None:
@@ -45,8 +58,10 @@ def main() -> None:
     audio_ms = meta.get("duration_ms")
 
     if args.audio_url and audio_ms:
-        messages[-1] = messages[-1] + news_note(meta.get("news"))
         messages.append({"type": "audio", "originalContentUrl": args.audio_url, "duration": int(audio_ms)})
+        news_text = news_message(meta.get("news"))
+        if news_text:
+            messages.append(news_text)
     else:
         print("[warn] 沒有語音，只送文字")
         messages[-1] = messages[-1] + NO_AUDIO_NOTE

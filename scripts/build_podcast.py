@@ -3,9 +3,13 @@
 每一集的結構：
 1. 開場：今天有幾個新字、幾個複習字
 2. 今天的字：每個字唸單字、中文意思、例句；自己記的字另外唸出聽到的原句和出處
-3. 今日商業新聞：每天早上排程的 Claude 工作階段上網查一則真實商業新聞，用自己的話寫成
-   150~200 字的英文短報導（存在 claude/news-feed 分支的 news/latest.json），這裡由 Gemini 的
-   語音模型唸出來（失敗時改用 edge-tts）。沒有當天或前一天的新聞就跳過這段。
+3. 今日新聞：每天早上排程的 Claude 工作階段上網查一則真實的科技／半導體新聞，用自己的話寫成
+   150~200 字的英文短報導（存在 claude/news-feed 分支的 news/latest.json）。沒有當天或前一天的
+   新聞就跳過這段。新聞段的順序：
+   a. 先用中文講這則新聞的重點，再介紹 4~5 個新聞裡的關鍵字（英文＋中文）
+   b. 第一次：一段英文接一句中文意思（edge-tts）
+   c. 第二次：整篇英文從頭念到尾，不配中文（Gemini 語音，失敗時改用 edge-tts）
+   舊格式的新聞（沒有中文重點和分段翻譯）只念一次英文。
 4. 模擬會議對話：兩個人（Alex、Mia）用今天的字討論這則新聞（腳本由 Gemini 寫）
 5. 跟著說（shadowing）：2~3 句實用的開會句型，每句後面留空白讓你跟著唸
 6. 結尾
@@ -51,6 +55,7 @@ SAMPLE_RATE = 24000
 EDGE_VOICES = {
     "Host": "en-US-AvaMultilingualNeural",
     "News": "en-US-BrianMultilingualNeural",
+    "Reader": "en-US-BrianMultilingualNeural",  # 新聞第一次分段念（和主持人的中文穿插）
     "Alex": "en-US-AndrewMultilingualNeural",
     "Mia": "en-US-EmmaMultilingualNeural",
 }
@@ -121,6 +126,14 @@ def load_news(path: str | None, episode_date: str) -> dict | None:
         if not (news.get("headline") and news.get("brief")):
             return None
         news["brief"] = " ".join(str(news["brief"]).split())
+        # 中文重點、關鍵字、分段翻譯是後來加的欄位，舊的新聞檔沒有
+        news["summary_zh"] = str(news.get("summary_zh", "")).strip()
+        news["key_terms"] = [
+            t for t in news.get("key_terms") or [] if str(t.get("term", "")).strip() and str(t.get("meaning_zh", "")).strip()
+        ]
+        news["paragraphs"] = [
+            p for p in news.get("paragraphs") or [] if str(p.get("en", "")).strip() and str(p.get("zh", "")).strip()
+        ]
         return news
     except (ValueError, KeyError, TypeError) as e:
         print(f"[warn] 新聞檔讀不懂，跳過新聞段：{e}")
@@ -252,13 +265,7 @@ def build_segments(
             seg.append({"pause": 0.6})
 
     if news:
-        host(
-            "Next, today's business news. Listen for the main point first. "
-            "這段新聞是根據真實報導、用簡單的英文重新寫的。"
-        )
-        seg.append({"pause": 0.8})
-        seg.append({"speaker": "News", "text": f"{news['headline']}. {news['brief']}"})
-        seg.append({"pause": 1.0})
+        seg.extend(news_segments(news))
 
     if dialogue:
         if news:
@@ -284,6 +291,46 @@ def build_segments(
     return seg
 
 
+def news_segments(news: dict) -> list[dict]:
+    """新聞段：中文重點 → 關鍵字 → 分段英文配中文 → 整篇英文再聽一次。
+
+    舊格式（沒有分段翻譯）就只念一次英文。
+    """
+    seg: list[dict] = []
+
+    def host(text: str) -> None:
+        seg.append({"speaker": "Host", "text": text})
+
+    full = f"{news['headline']}. {news['brief']}"
+    if not news.get("paragraphs"):
+        host(
+            "Next, today's business news. Listen for the main point first. "
+            "這段新聞是根據真實報導、用簡單的英文重新寫的。"
+        )
+        seg.append({"pause": 0.8})
+        seg.append({"speaker": "News", "text": full})
+        seg.append({"pause": 1.0})
+        return seg
+
+    intro = "Next, today's tech news. 這段新聞是根據真實報導、用簡單的英文重新寫的。"
+    if news.get("summary_zh"):
+        intro += f"先用中文說重點：{news['summary_zh']}"
+    host(intro)
+    if news.get("key_terms"):
+        host("Here are some key words you'll hear in this story. 先認識幾個新聞裡的關鍵字。")
+        for t in news["key_terms"]:
+            host(f"{t['term']}. 意思是：{t['meaning_zh']}。")
+    host("First, let's go through the story part by part. 每一段英文後面，我會說中文意思。")
+    for p in news["paragraphs"]:
+        seg.append({"speaker": "Reader", "text": p["en"]})
+        host(p["zh"])
+    host("Now, listen to the whole story again, in English only. 這次不配中文，試著聽懂整篇。")
+    seg.append({"pause": 0.8})
+    seg.append({"speaker": "News", "text": full})
+    seg.append({"pause": 1.0})
+    return seg
+
+
 def group_segments(seg: list[dict]) -> list[dict]:
     """把相鄰的旁白合併、相鄰的對話合併，減少語音合成的呼叫次數。
 
@@ -298,7 +345,7 @@ def group_segments(seg: list[dict]) -> list[dict]:
             if s.get("keep"):
                 groups.append({"kind": "pause", "seconds": s["pause"]})
             continue
-        kind = {"Host": "host", "News": "news"}.get(s["speaker"], "dialogue")
+        kind = {"Host": "host", "Reader": "host", "News": "news"}.get(s["speaker"], "dialogue")
         if groups and groups[-1]["kind"] == kind:
             groups[-1]["lines"].append(s)
         else:
@@ -558,7 +605,12 @@ def main() -> None:
         "words": [w["word"] for w in new],
         "review": [w["word"] for w in review],
         "news": (
-            {k: news.get(k, "") for k in ("date", "headline", "source_name", "source_url")} if news else None
+            {
+                k: news.get(k, "")
+                for k in ("date", "headline", "source_name", "source_url", "summary_zh", "key_terms", "paragraphs")
+            }
+            if news
+            else None
         ),
     }
     (out_dir / f"{episode_id}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
