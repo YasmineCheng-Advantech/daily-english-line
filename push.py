@@ -828,6 +828,8 @@ def main() -> None:
         )
     else:
         messages = [format_message(lang, cluster, meta)]
+        if args.defer_send:
+            messages[0] = "🎧 今天的越南文語音在下一則，跟著唸幾次就好。\n\n" + messages[0]
 
     if args.dry_run:
         print("[dry-run] 以下為排版結果，不會寫入 history，也不會發送 LINE：")
