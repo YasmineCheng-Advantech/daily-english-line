@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-23",
+  "headline": "US lawmakers pass a bill to tighten chip export rules, and chip stocks fall",
+  "source_name": "CNBC",
+  "source_url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+  "summary_zh": "美國國會通過法案，讓先進晶片和晶片製造設備更難賣到中國；週二全球晶片股下跌，ASML 警告這可能讓晶片缺貨更嚴重。",
+  "brief": "The United States Congress has passed a bill that makes it harder to sell advanced chips and chipmaking equipment to China. The Senate approved it first. Then, on Monday, the House of Representatives voted for it, three hundred thirty-one to zero. The bill now goes to the president, who can sign it or reject it. The bill is about export controls. In plain words, export controls are government rules that limit what companies can sell to other countries. One part of the bill aims to stop sales of advanced chipmaking equipment to Chinese companies. Investors reacted quickly. On Tuesday, chip stocks fell around the world. Nvidia and AMD both dropped by several percent. ASML, the Dutch company that makes the most advanced chipmaking machines, also fell. ASML warned that the new rules could make chip shortages worse and help China build its own machines. But it said the vote does not change its business right away. The European Commission and the Dutch government also criticized the bill. For people in the tech industry, this is a reminder that government rules can change supply chains and customer plans very quickly.",
+  "key_terms": [
+    {
+      "term": "export controls",
+      "meaning_zh": "出口管制（政府限制能賣到國外的東西）"
+    },
+    {
+      "term": "chipmaking equipment",
+      "meaning_zh": "晶片製造設備"
+    },
+    {
+      "term": "reject",
+      "meaning_zh": "否決、拒絕"
+    },
+    {
+      "term": "chip shortages",
+      "meaning_zh": "晶片短缺"
+    },
+    {
+      "term": "criticized",
+      "meaning_zh": "批評"
+    },
+    {
+      "term": "supply chains",
+      "meaning_zh": "供應鏈"
+    }
+  ],
+  "paragraphs": [
+    {
+      "en": "The United States Congress has passed a bill that makes it harder to sell advanced chips and chipmaking equipment to China. The Senate approved it first. Then, on Monday, the House of Representatives voted for it, three hundred thirty-one to zero. The bill now goes to the president, who can sign it or reject it.",
+      "zh": "美國國會通過一項法案，讓先進晶片和晶片製造設備更難賣到中國。參議院先通過，接著眾議院在週一以 331 票對 0 票通過。法案現在送到總統手上，總統可以簽署，也可以否決。"
+    },
+    {
+      "en": "The bill is about export controls. In plain words, export controls are government rules that limit what companies can sell to other countries. One part of the bill aims to stop sales of advanced chipmaking equipment to Chinese companies.",
+      "zh": "這項法案和出口管制有關。簡單說，出口管制就是政府規定公司哪些東西不能賣到其他國家。法案其中一部分，目的是阻止把先進的晶片製造設備賣給中國公司。"
+    },
+    {
+      "en": "Investors reacted quickly. On Tuesday, chip stocks fell around the world. Nvidia and AMD both dropped by several percent. ASML, the Dutch company that makes the most advanced chipmaking machines, also fell. ASML warned that the new rules could make chip shortages worse and help China build its own machines. But it said the vote does not change its business right away.",
+      "zh": "投資人很快就有反應。週二全球晶片股下跌，Nvidia 和 AMD 都跌了好幾個百分點。製造最先進晶片設備的荷蘭公司 ASML 股價也下跌。ASML 警告，新規定可能讓晶片短缺更嚴重，也會幫助中國自己做出這些機器；不過它也說，這次投票不會馬上改變它的業務。"
+    },
+    {
+      "en": "The European Commission and the Dutch government also criticized the bill. For people in the tech industry, this is a reminder that government rules can change supply chains and customer plans very quickly.",
+      "zh": "歐盟執委會和荷蘭政府也批評這項法案。對科技業的人來說，這提醒我們，政府的規定可能很快就改變供應鏈和客戶的計畫。"
+    }
+  ]
+}

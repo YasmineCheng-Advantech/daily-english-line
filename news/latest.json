@@ -1,48 +1,52 @@
 {
-  "date": "2026-12-22",
-  "headline": "Samsung and SK Hynix are set for record chip spending of about 90 billion dollars this year",
-  "source_name": "ANI, citing The Korea Herald",
-  "source_url": "https://www.aninews.in/news/business/samsung-sk-hynix-plan-usd-90-billion-chip-investment-surge-60-jump-in-spending-amid-memory-crunch20261221125152/",
-  "summary_zh": "韓國兩大記憶體廠三星和 SK 海力士，今年蓋晶片廠的投資預計創新高，約 900 億美元，主要是因為 AI 需要大量記憶體、供應還是很緊。",
-  "brief": "South Korea's two memory chip giants, Samsung Electronics and SK Hynix, are expected to spend a record amount on chip factories this year. According to reports published on Monday, their combined investment will be more than 120 trillion won, or about 90 billion dollars. That is roughly sixty percent more than last year. The main driver is artificial intelligence. AI systems need huge amounts of fast memory, and supply is still tight. One key product is high bandwidth memory. In plain words, it is a stack of memory chips placed very close to an AI processor, so data can move much faster. Shortages are now spreading beyond this product to regular server memory and to storage drives for data centers. Samsung is adding new factories in Texas, while SK Hynix is opening new plants in South Korea and building advanced packaging facilities. As a result, the two companies are competing harder for manufacturing equipment. An industry official said some people worry that AI spending could slow down, but supply remains tight for now. For people in the tech industry, this is a sign that memory may stay expensive and hard to get, which affects product costs and planning.",
+  "date": "2026-12-23",
+  "headline": "US lawmakers pass a bill to tighten chip export rules, and chip stocks fall",
+  "source_name": "CNBC",
+  "source_url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+  "summary_zh": "美國國會通過法案，讓先進晶片和晶片製造設備更難賣到中國；週二全球晶片股下跌，ASML 警告這可能讓晶片缺貨更嚴重。",
+  "brief": "The United States Congress has passed a bill that makes it harder to sell advanced chips and chipmaking equipment to China. The Senate approved it first. Then, on Monday, the House of Representatives voted for it, three hundred thirty-one to zero. The bill now goes to the president, who can sign it or reject it. The bill is about export controls. In plain words, export controls are government rules that limit what companies can sell to other countries. One part of the bill aims to stop sales of advanced chipmaking equipment to Chinese companies. Investors reacted quickly. On Tuesday, chip stocks fell around the world. Nvidia and AMD both dropped by several percent. ASML, the Dutch company that makes the most advanced chipmaking machines, also fell. ASML warned that the new rules could make chip shortages worse and help China build its own machines. But it said the vote does not change its business right away. The European Commission and the Dutch government also criticized the bill. For people in the tech industry, this is a reminder that government rules can change supply chains and customer plans very quickly.",
   "key_terms": [
     {
-      "term": "investment",
-      "meaning_zh": "投資"
+      "term": "export controls",
+      "meaning_zh": "出口管制（政府限制能賣到國外的東西）"
     },
     {
-      "term": "supply is still tight",
-      "meaning_zh": "供應還是很吃緊（東西不夠賣）"
+      "term": "chipmaking equipment",
+      "meaning_zh": "晶片製造設備"
     },
     {
-      "term": "high bandwidth memory",
-      "meaning_zh": "高頻寬記憶體（HBM），AI 晶片旁邊用的高速記憶體"
+      "term": "reject",
+      "meaning_zh": "否決、拒絕"
     },
     {
-      "term": "shortages",
-      "meaning_zh": "短缺、缺貨"
+      "term": "chip shortages",
+      "meaning_zh": "晶片短缺"
     },
     {
-      "term": "advanced packaging",
-      "meaning_zh": "先進封裝"
+      "term": "criticized",
+      "meaning_zh": "批評"
+    },
+    {
+      "term": "supply chains",
+      "meaning_zh": "供應鏈"
     }
   ],
   "paragraphs": [
     {
-      "en": "South Korea's two memory chip giants, Samsung Electronics and SK Hynix, are expected to spend a record amount on chip factories this year. According to reports published on Monday, their combined investment will be more than 120 trillion won, or about 90 billion dollars. That is roughly sixty percent more than last year.",
-      "zh": "韓國兩大記憶體晶片巨頭三星電子和 SK 海力士，今年蓋晶片廠的支出預計創新高。週一的報導指出，兩家合計投資超過 120 兆韓元，約 900 億美元，比去年多了大約六成。"
+      "en": "The United States Congress has passed a bill that makes it harder to sell advanced chips and chipmaking equipment to China. The Senate approved it first. Then, on Monday, the House of Representatives voted for it, three hundred thirty-one to zero. The bill now goes to the president, who can sign it or reject it.",
+      "zh": "美國國會通過一項法案，讓先進晶片和晶片製造設備更難賣到中國。參議院先通過，接著眾議院在週一以 331 票對 0 票通過。法案現在送到總統手上，總統可以簽署，也可以否決。"
     },
     {
-      "en": "The main driver is artificial intelligence. AI systems need huge amounts of fast memory, and supply is still tight. One key product is high bandwidth memory. In plain words, it is a stack of memory chips placed very close to an AI processor, so data can move much faster.",
-      "zh": "主要的推力是人工智慧。AI 系統需要大量的高速記憶體，供應還是很吃緊。其中一個關鍵產品是高頻寬記憶體，簡單說就是把好幾層記憶體晶片疊起來、放在 AI 處理器旁邊，讓資料傳得更快。"
+      "en": "The bill is about export controls. In plain words, export controls are government rules that limit what companies can sell to other countries. One part of the bill aims to stop sales of advanced chipmaking equipment to Chinese companies.",
+      "zh": "這項法案和出口管制有關。簡單說，出口管制就是政府規定公司哪些東西不能賣到其他國家。法案其中一部分，目的是阻止把先進的晶片製造設備賣給中國公司。"
     },
     {
-      "en": "Shortages are now spreading beyond this product to regular server memory and to storage drives for data centers. Samsung is adding new factories in Texas, while SK Hynix is opening new plants in South Korea and building advanced packaging facilities. As a result, the two companies are competing harder for manufacturing equipment.",
-      "zh": "缺貨現在已經從高頻寬記憶體擴大到一般的伺服器記憶體和資料中心用的儲存硬碟。三星在德州增建工廠，SK 海力士則在韓國開新廠、也在蓋先進封裝廠，所以兩家搶製造設備搶得更兇。"
+      "en": "Investors reacted quickly. On Tuesday, chip stocks fell around the world. Nvidia and AMD both dropped by several percent. ASML, the Dutch company that makes the most advanced chipmaking machines, also fell. ASML warned that the new rules could make chip shortages worse and help China build its own machines. But it said the vote does not change its business right away.",
+      "zh": "投資人很快就有反應。週二全球晶片股下跌，Nvidia 和 AMD 都跌了好幾個百分點。製造最先進晶片設備的荷蘭公司 ASML 股價也下跌。ASML 警告，新規定可能讓晶片短缺更嚴重，也會幫助中國自己做出這些機器；不過它也說，這次投票不會馬上改變它的業務。"
     },
     {
-      "en": "An industry official said some people worry that AI spending could slow down, but supply remains tight for now. For people in the tech industry, this is a sign that memory may stay expensive and hard to get, which affects product costs and planning.",
-      "zh": "一位業界人士說，有人擔心 AI 投資會放緩，但目前供應仍然很緊。對科技業的人來說，這代表記憶體可能繼續又貴又難買，會影響產品成本和規劃。"
+      "en": "The European Commission and the Dutch government also criticized the bill. For people in the tech industry, this is a reminder that government rules can change supply chains and customer plans very quickly.",
+      "zh": "歐盟執委會和荷蘭政府也批評這項法案。對科技業的人來說，這提醒我們，政府的規定可能很快就改變供應鏈和客戶的計畫。"
     }
   ]
 }
