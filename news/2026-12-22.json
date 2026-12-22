@@ -1,7 +1,48 @@
 {
   "date": "2026-12-22",
   "headline": "Samsung and SK Hynix are set for record chip spending of about 90 billion dollars this year",
-  "brief": "South Korea's two memory chip giants, Samsung Electronics and SK Hynix, are expected to spend a record amount on chip factories this year. According to reports published on Monday, their combined investment will be more than 120 trillion won, or about 90 billion dollars. That is roughly sixty percent more than last year. The main driver is artificial intelligence. AI systems need huge amounts of fast memory, and supply is still tight. One key product is high bandwidth memory. In plain words, it is a stack of memory chips placed very close to an AI processor, so data can move much faster. Shortages are now spreading beyond this product to regular server memory and to storage drives for data centers. Samsung is adding new factories in Texas, while SK Hynix is opening new plants in South Korea and building advanced packaging facilities. As a result, the two companies are competing harder for manufacturing equipment. An industry official said some people worry that AI spending could slow down, but supply remains tight for now. For people in the tech industry, this is a sign that memory may stay expensive and hard to get, which affects product costs and planning.",
   "source_name": "ANI, citing The Korea Herald",
-  "source_url": "https://www.aninews.in/news/business/samsung-sk-hynix-plan-usd-90-billion-chip-investment-surge-60-jump-in-spending-amid-memory-crunch20261221125152/"
+  "source_url": "https://www.aninews.in/news/business/samsung-sk-hynix-plan-usd-90-billion-chip-investment-surge-60-jump-in-spending-amid-memory-crunch20261221125152/",
+  "summary_zh": "韓國兩大記憶體廠三星和 SK 海力士，今年蓋晶片廠的投資預計創新高，約 900 億美元，主要是因為 AI 需要大量記憶體、供應還是很緊。",
+  "brief": "South Korea's two memory chip giants, Samsung Electronics and SK Hynix, are expected to spend a record amount on chip factories this year. According to reports published on Monday, their combined investment will be more than 120 trillion won, or about 90 billion dollars. That is roughly sixty percent more than last year. The main driver is artificial intelligence. AI systems need huge amounts of fast memory, and supply is still tight. One key product is high bandwidth memory. In plain words, it is a stack of memory chips placed very close to an AI processor, so data can move much faster. Shortages are now spreading beyond this product to regular server memory and to storage drives for data centers. Samsung is adding new factories in Texas, while SK Hynix is opening new plants in South Korea and building advanced packaging facilities. As a result, the two companies are competing harder for manufacturing equipment. An industry official said some people worry that AI spending could slow down, but supply remains tight for now. For people in the tech industry, this is a sign that memory may stay expensive and hard to get, which affects product costs and planning.",
+  "key_terms": [
+    {
+      "term": "investment",
+      "meaning_zh": "投資"
+    },
+    {
+      "term": "supply is still tight",
+      "meaning_zh": "供應還是很吃緊（東西不夠賣）"
+    },
+    {
+      "term": "high bandwidth memory",
+      "meaning_zh": "高頻寬記憶體（HBM），AI 晶片旁邊用的高速記憶體"
+    },
+    {
+      "term": "shortages",
+      "meaning_zh": "短缺、缺貨"
+    },
+    {
+      "term": "advanced packaging",
+      "meaning_zh": "先進封裝"
+    }
+  ],
+  "paragraphs": [
+    {
+      "en": "South Korea's two memory chip giants, Samsung Electronics and SK Hynix, are expected to spend a record amount on chip factories this year. According to reports published on Monday, their combined investment will be more than 120 trillion won, or about 90 billion dollars. That is roughly sixty percent more than last year.",
+      "zh": "韓國兩大記憶體晶片巨頭三星電子和 SK 海力士，今年蓋晶片廠的支出預計創新高。週一的報導指出，兩家合計投資超過 120 兆韓元，約 900 億美元，比去年多了大約六成。"
+    },
+    {
+      "en": "The main driver is artificial intelligence. AI systems need huge amounts of fast memory, and supply is still tight. One key product is high bandwidth memory. In plain words, it is a stack of memory chips placed very close to an AI processor, so data can move much faster.",
+      "zh": "主要的推力是人工智慧。AI 系統需要大量的高速記憶體，供應還是很吃緊。其中一個關鍵產品是高頻寬記憶體，簡單說就是把好幾層記憶體晶片疊起來、放在 AI 處理器旁邊，讓資料傳得更快。"
+    },
+    {
+      "en": "Shortages are now spreading beyond this product to regular server memory and to storage drives for data centers. Samsung is adding new factories in Texas, while SK Hynix is opening new plants in South Korea and building advanced packaging facilities. As a result, the two companies are competing harder for manufacturing equipment.",
+      "zh": "缺貨現在已經從高頻寬記憶體擴大到一般的伺服器記憶體和資料中心用的儲存硬碟。三星在德州增建工廠，SK 海力士則在韓國開新廠、也在蓋先進封裝廠，所以兩家搶製造設備搶得更兇。"
+    },
+    {
+      "en": "An industry official said some people worry that AI spending could slow down, but supply remains tight for now. For people in the tech industry, this is a sign that memory may stay expensive and hard to get, which affects product costs and planning.",
+      "zh": "一位業界人士說，有人擔心 AI 投資會放緩，但目前供應仍然很緊。對科技業的人來說，這代表記憶體可能繼續又貴又難買，會影響產品成本和規劃。"
+    }
+  ]
 }
