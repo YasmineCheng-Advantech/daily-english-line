@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-23",
-  "headline": "US lawmakers pass a bill to tighten chip export rules, and chip stocks fall",
+  "date": "2026-12-24",
+  "headline": "S and P Global cuts Nvidia's credit rating over export probes and weak oversight",
   "source_name": "CNBC",
-  "source_url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-  "summary_zh": "美國國會通過法案，讓先進晶片和晶片製造設備更難賣到中國；週二全球晶片股下跌，ASML 警告這可能讓晶片缺貨更嚴重。",
-  "brief": "The United States Congress has passed a bill that makes it harder to sell advanced chips and chipmaking equipment to China. The Senate approved it first. Then, on Monday, the House of Representatives voted for it, three hundred thirty-one to zero. The bill now goes to the president, who can sign it or reject it. The bill is about export controls. In plain words, export controls are government rules that limit what companies can sell to other countries. One part of the bill aims to stop sales of advanced chipmaking equipment to Chinese companies. Investors reacted quickly. On Tuesday, chip stocks fell around the world. Nvidia and AMD both dropped by several percent. ASML, the Dutch company that makes the most advanced chipmaking machines, also fell. ASML warned that the new rules could make chip shortages worse and help China build its own machines. But it said the vote does not change its business right away. The European Commission and the Dutch government also criticized the bill. For people in the tech industry, this is a reminder that government rules can change supply chains and customer plans very quickly.",
+  "source_url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+  "summary_zh": "信用評等公司標普（S&P Global）把 Nvidia 的長期信用評等從 AA 調降一級到 AA-，展望為負向；原因不是財務變差，而是可能違反出口管制、相關調查，以及高層監督不足。",
+  "brief": "S and P Global, one of the biggest credit rating companies, has lowered its rating for Nvidia. The rating moved down one step, from double A to double A minus. S and P also gave Nvidia a negative outlook. That means another cut is possible. So what is a credit rating? It is like a school grade for a company that borrows money. It tells lenders and investors how safe it is to lend to that company. A lower grade can make borrowing a little more expensive. S and P said the problem is not weak finances. Instead, it pointed to possible breaks of export rules, ongoing investigations, and weak oversight by top managers. It said it could cut the rating again if investigators find serious violations. Nvidia shares closed more than four percent lower on Tuesday, on a day when chip stocks were already falling because of the new export bill. For people in the tech industry, this shows that following export rules and having good internal controls can matter to investors as much as strong sales.",
   "key_terms": [
     {
-      "term": "export controls",
-      "meaning_zh": "出口管制（政府限制能賣到國外的東西）"
+      "term": "credit rating",
+      "meaning_zh": "信用評等"
     },
     {
-      "term": "chipmaking equipment",
-      "meaning_zh": "晶片製造設備"
+      "term": "outlook",
+      "meaning_zh": "（評等的）展望、未來可能的方向"
     },
     {
-      "term": "reject",
-      "meaning_zh": "否決、拒絕"
+      "term": "lenders",
+      "meaning_zh": "放款人、借錢給別人的機構"
     },
     {
-      "term": "chip shortages",
-      "meaning_zh": "晶片短缺"
+      "term": "investigations",
+      "meaning_zh": "調查"
     },
     {
-      "term": "criticized",
-      "meaning_zh": "批評"
+      "term": "oversight",
+      "meaning_zh": "監督、監管"
     },
     {
-      "term": "supply chains",
-      "meaning_zh": "供應鏈"
+      "term": "violations",
+      "meaning_zh": "違規、違反規定"
     }
   ],
   "paragraphs": [
     {
-      "en": "The United States Congress has passed a bill that makes it harder to sell advanced chips and chipmaking equipment to China. The Senate approved it first. Then, on Monday, the House of Representatives voted for it, three hundred thirty-one to zero. The bill now goes to the president, who can sign it or reject it.",
-      "zh": "美國國會通過一項法案，讓先進晶片和晶片製造設備更難賣到中國。參議院先通過，接著眾議院在週一以 331 票對 0 票通過。法案現在送到總統手上，總統可以簽署，也可以否決。"
+      "en": "S and P Global, one of the biggest credit rating companies, has lowered its rating for Nvidia. The rating moved down one step, from double A to double A minus. S and P also gave Nvidia a negative outlook. That means another cut is possible.",
+      "zh": "全球最大的信用評等公司之一標普，調降了 Nvidia 的評等。評等往下調一級，從 AA 降到 AA-。標普也給了 Nvidia 負向展望，意思是之後還有可能再調降。"
     },
     {
-      "en": "The bill is about export controls. In plain words, export controls are government rules that limit what companies can sell to other countries. One part of the bill aims to stop sales of advanced chipmaking equipment to Chinese companies.",
-      "zh": "這項法案和出口管制有關。簡單說，出口管制就是政府規定公司哪些東西不能賣到其他國家。法案其中一部分，目的是阻止把先進的晶片製造設備賣給中國公司。"
+      "en": "So what is a credit rating? It is like a school grade for a company that borrows money. It tells lenders and investors how safe it is to lend to that company. A lower grade can make borrowing a little more expensive.",
+      "zh": "什麼是信用評等？它就像是給借錢的公司打的成績。它告訴放款人和投資人，把錢借給這家公司有多安全。成績變低，借錢的成本就可能變高一點。"
     },
     {
-      "en": "Investors reacted quickly. On Tuesday, chip stocks fell around the world. Nvidia and AMD both dropped by several percent. ASML, the Dutch company that makes the most advanced chipmaking machines, also fell. ASML warned that the new rules could make chip shortages worse and help China build its own machines. But it said the vote does not change its business right away.",
-      "zh": "投資人很快就有反應。週二全球晶片股下跌，Nvidia 和 AMD 都跌了好幾個百分點。製造最先進晶片設備的荷蘭公司 ASML 股價也下跌。ASML 警告，新規定可能讓晶片短缺更嚴重，也會幫助中國自己做出這些機器；不過它也說，這次投票不會馬上改變它的業務。"
+      "en": "S and P said the problem is not weak finances. Instead, it pointed to possible breaks of export rules, ongoing investigations, and weak oversight by top managers. It said it could cut the rating again if investigators find serious violations.",
+      "zh": "標普表示，問題不在財務變差，而是可能違反出口規定、正在進行的調查，以及高層管理的監督不足。標普說，如果調查發現嚴重違規，可能會再次調降評等。"
     },
     {
-      "en": "The European Commission and the Dutch government also criticized the bill. For people in the tech industry, this is a reminder that government rules can change supply chains and customer plans very quickly.",
-      "zh": "歐盟執委會和荷蘭政府也批評這項法案。對科技業的人來說，這提醒我們，政府的規定可能很快就改變供應鏈和客戶的計畫。"
+      "en": "Nvidia shares closed more than four percent lower on Tuesday, on a day when chip stocks were already falling because of the new export bill. For people in the tech industry, this shows that following export rules and having good internal controls can matter to investors as much as strong sales.",
+      "zh": "Nvidia 股價週二收盤跌超過 4%，那天晶片股本來就因為新的出口法案在下跌。對科技業的人來說，這說明遵守出口規定、做好內部控管，在投資人眼中可能和亮眼的營收一樣重要。"
     }
   ]
 }

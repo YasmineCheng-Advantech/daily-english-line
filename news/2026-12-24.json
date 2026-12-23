@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-24",
+  "headline": "S and P Global cuts Nvidia's credit rating over export probes and weak oversight",
+  "source_name": "CNBC",
+  "source_url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+  "summary_zh": "信用評等公司標普（S&P Global）把 Nvidia 的長期信用評等從 AA 調降一級到 AA-，展望為負向；原因不是財務變差，而是可能違反出口管制、相關調查，以及高層監督不足。",
+  "brief": "S and P Global, one of the biggest credit rating companies, has lowered its rating for Nvidia. The rating moved down one step, from double A to double A minus. S and P also gave Nvidia a negative outlook. That means another cut is possible. So what is a credit rating? It is like a school grade for a company that borrows money. It tells lenders and investors how safe it is to lend to that company. A lower grade can make borrowing a little more expensive. S and P said the problem is not weak finances. Instead, it pointed to possible breaks of export rules, ongoing investigations, and weak oversight by top managers. It said it could cut the rating again if investigators find serious violations. Nvidia shares closed more than four percent lower on Tuesday, on a day when chip stocks were already falling because of the new export bill. For people in the tech industry, this shows that following export rules and having good internal controls can matter to investors as much as strong sales.",
+  "key_terms": [
+    {
+      "term": "credit rating",
+      "meaning_zh": "信用評等"
+    },
+    {
+      "term": "outlook",
+      "meaning_zh": "（評等的）展望、未來可能的方向"
+    },
+    {
+      "term": "lenders",
+      "meaning_zh": "放款人、借錢給別人的機構"
+    },
+    {
+      "term": "investigations",
+      "meaning_zh": "調查"
+    },
+    {
+      "term": "oversight",
+      "meaning_zh": "監督、監管"
+    },
+    {
+      "term": "violations",
+      "meaning_zh": "違規、違反規定"
+    }
+  ],
+  "paragraphs": [
+    {
+      "en": "S and P Global, one of the biggest credit rating companies, has lowered its rating for Nvidia. The rating moved down one step, from double A to double A minus. S and P also gave Nvidia a negative outlook. That means another cut is possible.",
+      "zh": "全球最大的信用評等公司之一標普，調降了 Nvidia 的評等。評等往下調一級，從 AA 降到 AA-。標普也給了 Nvidia 負向展望，意思是之後還有可能再調降。"
+    },
+    {
+      "en": "So what is a credit rating? It is like a school grade for a company that borrows money. It tells lenders and investors how safe it is to lend to that company. A lower grade can make borrowing a little more expensive.",
+      "zh": "什麼是信用評等？它就像是給借錢的公司打的成績。它告訴放款人和投資人，把錢借給這家公司有多安全。成績變低，借錢的成本就可能變高一點。"
+    },
+    {
+      "en": "S and P said the problem is not weak finances. Instead, it pointed to possible breaks of export rules, ongoing investigations, and weak oversight by top managers. It said it could cut the rating again if investigators find serious violations.",
+      "zh": "標普表示，問題不在財務變差，而是可能違反出口規定、正在進行的調查，以及高層管理的監督不足。標普說，如果調查發現嚴重違規，可能會再次調降評等。"
+    },
+    {
+      "en": "Nvidia shares closed more than four percent lower on Tuesday, on a day when chip stocks were already falling because of the new export bill. For people in the tech industry, this shows that following export rules and having good internal controls can matter to investors as much as strong sales.",
+      "zh": "Nvidia 股價週二收盤跌超過 4%，那天晶片股本來就因為新的出口法案在下跌。對科技業的人來說，這說明遵守出口規定、做好內部控管，在投資人眼中可能和亮眼的營收一樣重要。"
+    }
+  ]
+}
