@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-25",
+  "headline": "Samsung forms a 1.4 nanometer task force and plans a test chip line next year",
+  "source_name": "DIGITIMES",
+  "source_url": "https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html",
+  "summary_zh": "三星晶圓代工成立 1.4 奈米製程專案小組，計畫 2027 年建試產線、2029 年量產，目標是縮小和台積電的差距。",
+  "brief": "Samsung Electronics is pushing harder in its contract chipmaking business, which is also called a foundry. According to Korean and Taiwanese reports, Samsung has formed a special task force for its 1.4 nanometer chip technology. This is one of the most advanced chip processes now being developed. The plan is to build a pilot line next year, in 2027. A pilot line is a small test production line. Engineers use it to try out a new process and fix problems before a factory makes chips in large numbers. Samsung's goal for mass production is still 2029. Samsung wants to narrow the gap with TSMC, the market leader. Demand for chips used in artificial intelligence keeps growing, and big customers want the newest technology. Reports suggest TSMC is moving faster on its own 1.4 nanometer plans, so Samsung needs to show progress. For people in the tech industry, this race matters because more competition can give chip designers more choices for where to make their most advanced chips.",
+  "key_terms": [
+    {
+      "term": "foundry",
+      "meaning_zh": "晶圓代工（幫別人生產晶片的業務）"
+    },
+    {
+      "term": "task force",
+      "meaning_zh": "專案小組、特別工作小組"
+    },
+    {
+      "term": "pilot line",
+      "meaning_zh": "試產線"
+    },
+    {
+      "term": "mass production",
+      "meaning_zh": "量產"
+    },
+    {
+      "term": "narrow the gap",
+      "meaning_zh": "縮小差距"
+    }
+  ],
+  "paragraphs": [
+    {
+      "en": "Samsung Electronics is pushing harder in its contract chipmaking business, which is also called a foundry. According to Korean and Taiwanese reports, Samsung has formed a special task force for its 1.4 nanometer chip technology. This is one of the most advanced chip processes now being developed.",
+      "zh": "三星電子正在加強它的代工製造晶片業務，也就是晶圓代工。根據韓國和台灣的報導，三星成立了一個 1.4 奈米晶片技術的專案小組。這是目前正在開發的最先進製程之一。"
+    },
+    {
+      "en": "The plan is to build a pilot line next year, in 2027. A pilot line is a small test production line. Engineers use it to try out a new process and fix problems before a factory makes chips in large numbers. Samsung's goal for mass production is still 2029.",
+      "zh": "計畫是明年、也就是 2027 年建一條試產線。試產線就是小規模的測試生產線，工程師會先用它試新製程、解決問題，之後工廠才開始大量生產晶片。三星的量產目標仍然是 2029 年。"
+    },
+    {
+      "en": "Samsung wants to narrow the gap with TSMC, the market leader. Demand for chips used in artificial intelligence keeps growing, and big customers want the newest technology. Reports suggest TSMC is moving faster on its own 1.4 nanometer plans, so Samsung needs to show progress.",
+      "zh": "三星想縮小和市場龍頭台積電之間的差距。人工智慧晶片的需求持續成長，大客戶都想要最新的技術。報導指出，台積電自己的 1.4 奈米計畫進度更快，所以三星需要拿出進展。"
+    },
+    {
+      "en": "For people in the tech industry, this race matters because more competition can give chip designers more choices for where to make their most advanced chips.",
+      "zh": "對科技業的人來說，這場競賽很重要，因為競爭越多，晶片設計公司在選擇哪裡生產最先進晶片時，就有越多選擇。"
+    }
+  ]
+}
