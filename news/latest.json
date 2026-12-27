@@ -1,48 +1,52 @@
 {
-  "date": "2026-12-27",
-  "headline": "Samsung and SK Hynix stretch memory supply deals with big customers to seven years",
-  "source_name": "Seoul Economic Daily",
-  "source_url": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
-  "summary_zh": "韓國媒體報導，三星和 SK 海力士應大型科技客戶要求，把記憶體長期供貨合約的最長期限從五年延長到七年，反映 AI 帶動的記憶體缺貨。",
-  "brief": "South Korea's two big memory chip makers, Samsung and SK Hynix, are signing longer deals with their biggest customers. According to a Korean business newspaper, the longest deals can now run for seven years, up from five. The big tech companies that buy the chips asked for this. These deals are called long-term supply agreements. In simple words, the buyer promises to buy a certain amount of chips over many years, and the chip maker saves part of its factory output for that buyer. The price and amount are still checked and updated every year. Why do buyers want this? Memory chips are in short supply because AI servers need so many of them. Samsung reportedly has deals like this with about ten major customers, and SK Hynix has fourteen. Some customers are even asking for ten-year contracts. For people in the tech industry, this means memory may stay hard to get for a while, so it is smart to plan purchases early.",
+  "date": "2026-12-28",
+  "headline": "SK Hynix finishes its newest AI memory and starts early mass production",
+  "source_name": "SK hynix Newsroom",
+  "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+  "summary_zh": "SK 海力士宣布完成新一代高頻寬記憶體 HBM4E 的開發，並提前開始量產 8 層、32GB 的版本，比上一代省電 20% 以上。",
+  "brief": "SK Hynix, the South Korean memory maker, says it has finished developing the newest generation of its high bandwidth memory. It has also started early mass production of one version. This version has eight layers of memory chips and holds thirty-two gigabytes. High bandwidth memory is a special kind of memory for AI. Many thin memory chips are stacked on top of each other, like floors in a building. The stack sits right next to the AI processor, so data can move very fast between them. SK Hynix said the new chips are more than twenty percent more power efficient than the last generation. In June, it sent a taller, twelve-layer version to customers as samples. But it moved the eight-layer version forward because of what customers now want. The company has not said who will buy it or how many it will make. For people in the tech industry, this shows that the race to supply memory for AI servers is moving faster than planned.",
   "key_terms": [
     {
-      "term": "long-term supply agreements",
-      "meaning_zh": "長期供貨協議（長約）"
+      "term": "generation",
+      "meaning_zh": "（產品的）世代"
     },
     {
-      "term": "factory output",
-      "meaning_zh": "工廠產能、產出"
+      "term": "high bandwidth memory",
+      "meaning_zh": "高頻寬記憶體（HBM）"
     },
     {
-      "term": "in short supply",
-      "meaning_zh": "供不應求、缺貨"
+      "term": "stacked",
+      "meaning_zh": "堆疊"
     },
     {
-      "term": "contracts",
-      "meaning_zh": "合約"
+      "term": "processor",
+      "meaning_zh": "處理器"
     },
     {
-      "term": "purchases",
-      "meaning_zh": "採購"
+      "term": "power efficient",
+      "meaning_zh": "省電、能源效率高"
+    },
+    {
+      "term": "samples",
+      "meaning_zh": "樣品"
     }
   ],
   "paragraphs": [
     {
-      "en": "South Korea's two big memory chip makers, Samsung and SK Hynix, are signing longer deals with their biggest customers. According to a Korean business newspaper, the longest deals can now run for seven years, up from five. The big tech companies that buy the chips asked for this.",
-      "zh": "韓國兩大記憶體晶片廠三星和 SK 海力士，正在和最大的客戶簽更長的合約。根據一家韓國財經報紙的報導，最長的合約現在可以簽到七年，原本是五年。這是買晶片的大型科技公司主動要求的。"
+      "en": "SK Hynix, the South Korean memory maker, says it has finished developing the newest generation of its high bandwidth memory. It has also started early mass production of one version. This version has eight layers of memory chips and holds thirty-two gigabytes.",
+      "zh": "韓國記憶體廠 SK 海力士表示，已經完成新一代高頻寬記憶體的開發，也提前開始量產其中一個版本。這個版本有八層記憶體晶片，容量是 32GB。"
     },
     {
-      "en": "These deals are called long-term supply agreements. In simple words, the buyer promises to buy a certain amount of chips over many years, and the chip maker saves part of its factory output for that buyer. The price and amount are still checked and updated every year.",
-      "zh": "這種合約叫做長期供貨協議。簡單說，買方承諾在很多年內買一定數量的晶片，晶片廠則把一部分工廠產能保留給這個買方。價格和數量還是每年檢討、更新一次。"
+      "en": "High bandwidth memory is a special kind of memory for AI. Many thin memory chips are stacked on top of each other, like floors in a building. The stack sits right next to the AI processor, so data can move very fast between them.",
+      "zh": "高頻寬記憶體是專門給 AI 用的特殊記憶體。很多片很薄的記憶體晶片一層一層堆疊起來，就像大樓的樓層。這個堆疊就放在 AI 處理器旁邊，所以資料可以在兩者之間很快地傳送。"
     },
     {
-      "en": "Why do buyers want this? Memory chips are in short supply because AI servers need so many of them. Samsung reportedly has deals like this with about ten major customers, and SK Hynix has fourteen. Some customers are even asking for ten-year contracts.",
-      "zh": "為什麼買方想要這樣？因為 AI 伺服器需要大量記憶體，記憶體晶片供不應求。報導說，三星已經和大約十家大客戶簽了這種合約，SK 海力士則有十四家。有些客戶甚至要求簽十年的合約。"
+      "en": "SK Hynix said the new chips are more than twenty percent more power efficient than the last generation. In June, it sent a taller, twelve-layer version to customers as samples. But it moved the eight-layer version forward because of what customers now want. The company has not said who will buy it or how many it will make.",
+      "zh": "SK 海力士說，新晶片比上一代省電超過 20%。它在六月已經把更高的 12 層版本當作樣品送給客戶，但因應客戶現在的需求，提前推出 8 層版本。公司沒有透露客戶是誰，也沒有說會生產多少。"
     },
     {
-      "en": "For people in the tech industry, this means memory may stay hard to get for a while, so it is smart to plan purchases early.",
-      "zh": "對科技業的人來說，這代表記憶體可能還會缺貨一段時間，所以最好提早規劃採購。"
+      "en": "For people in the tech industry, this shows that the race to supply memory for AI servers is moving faster than planned.",
+      "zh": "對科技業的人來說，這說明供應 AI 伺服器記憶體的競賽，進展得比原本計畫還快。"
     }
   ]
 }

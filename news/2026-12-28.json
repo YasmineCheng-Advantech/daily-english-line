@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-28",
+  "headline": "SK Hynix finishes its newest AI memory and starts early mass production",
+  "source_name": "SK hynix Newsroom",
+  "source_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+  "summary_zh": "SK 海力士宣布完成新一代高頻寬記憶體 HBM4E 的開發，並提前開始量產 8 層、32GB 的版本，比上一代省電 20% 以上。",
+  "brief": "SK Hynix, the South Korean memory maker, says it has finished developing the newest generation of its high bandwidth memory. It has also started early mass production of one version. This version has eight layers of memory chips and holds thirty-two gigabytes. High bandwidth memory is a special kind of memory for AI. Many thin memory chips are stacked on top of each other, like floors in a building. The stack sits right next to the AI processor, so data can move very fast between them. SK Hynix said the new chips are more than twenty percent more power efficient than the last generation. In June, it sent a taller, twelve-layer version to customers as samples. But it moved the eight-layer version forward because of what customers now want. The company has not said who will buy it or how many it will make. For people in the tech industry, this shows that the race to supply memory for AI servers is moving faster than planned.",
+  "key_terms": [
+    {
+      "term": "generation",
+      "meaning_zh": "（產品的）世代"
+    },
+    {
+      "term": "high bandwidth memory",
+      "meaning_zh": "高頻寬記憶體（HBM）"
+    },
+    {
+      "term": "stacked",
+      "meaning_zh": "堆疊"
+    },
+    {
+      "term": "processor",
+      "meaning_zh": "處理器"
+    },
+    {
+      "term": "power efficient",
+      "meaning_zh": "省電、能源效率高"
+    },
+    {
+      "term": "samples",
+      "meaning_zh": "樣品"
+    }
+  ],
+  "paragraphs": [
+    {
+      "en": "SK Hynix, the South Korean memory maker, says it has finished developing the newest generation of its high bandwidth memory. It has also started early mass production of one version. This version has eight layers of memory chips and holds thirty-two gigabytes.",
+      "zh": "韓國記憶體廠 SK 海力士表示，已經完成新一代高頻寬記憶體的開發，也提前開始量產其中一個版本。這個版本有八層記憶體晶片，容量是 32GB。"
+    },
+    {
+      "en": "High bandwidth memory is a special kind of memory for AI. Many thin memory chips are stacked on top of each other, like floors in a building. The stack sits right next to the AI processor, so data can move very fast between them.",
+      "zh": "高頻寬記憶體是專門給 AI 用的特殊記憶體。很多片很薄的記憶體晶片一層一層堆疊起來，就像大樓的樓層。這個堆疊就放在 AI 處理器旁邊，所以資料可以在兩者之間很快地傳送。"
+    },
+    {
+      "en": "SK Hynix said the new chips are more than twenty percent more power efficient than the last generation. In June, it sent a taller, twelve-layer version to customers as samples. But it moved the eight-layer version forward because of what customers now want. The company has not said who will buy it or how many it will make.",
+      "zh": "SK 海力士說，新晶片比上一代省電超過 20%。它在六月已經把更高的 12 層版本當作樣品送給客戶，但因應客戶現在的需求，提前推出 8 層版本。公司沒有透露客戶是誰，也沒有說會生產多少。"
+    },
+    {
+      "en": "For people in the tech industry, this shows that the race to supply memory for AI servers is moving faster than planned.",
+      "zh": "對科技業的人來說，這說明供應 AI 伺服器記憶體的競賽，進展得比原本計畫還快。"
+    }
+  ]
+}
