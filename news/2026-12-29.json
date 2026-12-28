@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-29",
+  "headline": "Nvidia's AI chips could use up to nine percent of the world's most advanced chipmaking capacity",
+  "source_name": "Tom's Hardware",
+  "source_url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+  "summary_zh": "研究機構 Epoch AI 估計，到 2027 年第二季，Nvidia 的 AI 晶片可能用掉全球約 8～9% 的極紫外光（EUV）產能，其中一半以上是用在搭配的高頻寬記憶體；ASML 執行長也表示 2027、2028 年的機台供應無法完全滿足需求。",
+  "brief": "A research group called Epoch AI has estimated how much of the world's most advanced chipmaking capacity goes to Nvidia. By the second quarter of next year, Nvidia's AI chips could use about eight to nine percent of all extreme ultraviolet capacity. Extreme ultraviolet machines use a very short kind of light to print the tiniest patterns on chips. They are huge and very expensive, and only one company, the Dutch firm ASML, makes them. Every leading chip factory needs them. The study found something surprising. More than half of Nvidia's share is not for its own processors. It is for the high bandwidth memory that sits next to them. The group said this is a model, not a number from Nvidia or its suppliers. ASML's chief executive has also said that the machines it plans to supply in 2027 and 2028 will not fully meet customer demand. For people in the tech industry, this means AI demand could keep advanced chip and memory capacity tight for the next two years.",
+  "key_terms": [
+    {
+      "term": "estimated",
+      "meaning_zh": "估計"
+    },
+    {
+      "term": "capacity",
+      "meaning_zh": "產能"
+    },
+    {
+      "term": "extreme ultraviolet",
+      "meaning_zh": "極紫外光（EUV）"
+    },
+    {
+      "term": "patterns",
+      "meaning_zh": "圖案、線路圖形"
+    },
+    {
+      "term": "suppliers",
+      "meaning_zh": "供應商"
+    },
+    {
+      "term": "demand",
+      "meaning_zh": "需求"
+    }
+  ],
+  "paragraphs": [
+    {
+      "en": "A research group called Epoch AI has estimated how much of the world's most advanced chipmaking capacity goes to Nvidia. By the second quarter of next year, Nvidia's AI chips could use about eight to nine percent of all extreme ultraviolet capacity.",
+      "zh": "一家叫 Epoch AI 的研究機構，估算了全球最先進的晶片製造產能有多少是給 Nvidia 用的。到明年第二季，Nvidia 的 AI 晶片可能用掉全部極紫外光產能的大約 8% 到 9%。"
+    },
+    {
+      "en": "Extreme ultraviolet machines use a very short kind of light to print the tiniest patterns on chips. They are huge and very expensive, and only one company, the Dutch firm ASML, makes them. Every leading chip factory needs them.",
+      "zh": "極紫外光機台用波長非常短的光，在晶片上印出最微小的線路圖形。這種機台體積龐大、價格非常昂貴，全世界只有荷蘭公司 ASML 能製造。每一座最先進的晶圓廠都需要它。"
+    },
+    {
+      "en": "The study found something surprising. More than half of Nvidia's share is not for its own processors. It is for the high bandwidth memory that sits next to them. The group said this is a model, not a number from Nvidia or its suppliers.",
+      "zh": "這份研究有個令人意外的發現：Nvidia 所占的產能中，一半以上不是用在它自己的處理器，而是用在旁邊搭配的高頻寬記憶體。研究機構也說明，這是模型推算的結果，不是 Nvidia 或供應商公布的數字。"
+    },
+    {
+      "en": "ASML's chief executive has also said that the machines it plans to supply in 2027 and 2028 will not fully meet customer demand. For people in the tech industry, this means AI demand could keep advanced chip and memory capacity tight for the next two years.",
+      "zh": "ASML 執行長也表示，公司計畫在 2027 和 2028 年供應的機台，無法完全滿足客戶的需求。對科技業的人來說，這代表 AI 需求可能讓先進晶片和記憶體的產能在未來兩年都很吃緊。"
+    }
+  ]
+}
