@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-29",
-  "headline": "Nvidia's AI chips could use up to nine percent of the world's most advanced chipmaking capacity",
-  "source_name": "Tom's Hardware",
-  "source_url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
-  "summary_zh": "研究機構 Epoch AI 估計，到 2027 年第二季，Nvidia 的 AI 晶片可能用掉全球約 8～9% 的極紫外光（EUV）產能，其中一半以上是用在搭配的高頻寬記憶體；ASML 執行長也表示 2027、2028 年的機台供應無法完全滿足需求。",
-  "brief": "A research group called Epoch AI has estimated how much of the world's most advanced chipmaking capacity goes to Nvidia. By the second quarter of next year, Nvidia's AI chips could use about eight to nine percent of all extreme ultraviolet capacity. Extreme ultraviolet machines use a very short kind of light to print the tiniest patterns on chips. They are huge and very expensive, and only one company, the Dutch firm ASML, makes them. Every leading chip factory needs them. The study found something surprising. More than half of Nvidia's share is not for its own processors. It is for the high bandwidth memory that sits next to them. The group said this is a model, not a number from Nvidia or its suppliers. ASML's chief executive has also said that the machines it plans to supply in 2027 and 2028 will not fully meet customer demand. For people in the tech industry, this means AI demand could keep advanced chip and memory capacity tight for the next two years.",
+  "date": "2026-12-30",
+  "headline": "Micron and SK Hynix shares fall after the Pentagon drops China's top memory maker from a military list",
+  "source_name": "Benzinga",
+  "source_url": "https://www.benzinga.com/markets/tech/26/12/64469744/micron-sk-hynix-shares-slide-as-pentagon-removes-chinese-biggest-dram-chipmaker-cxmt-from-military-blacklist",
+  "summary_zh": "美國國防部把中國最大的 DRAM 記憶體廠長鑫存儲從「中國軍方關聯企業」名單移除，美光和 SK 海力士股價應聲下跌；不過出口管制仍在，長鑫還是很難買到先進設備。",
+  "brief": "The United States Defense Department has removed China's biggest memory chip maker, ChangXin Memory, from a list of companies it links to China's military. The change was filed on Monday. After the news, shares of the American memory maker Micron and Korea's SK Hynix fell. ChangXin makes DRAM. DRAM is the main working memory in computers, phones and servers. It holds data while a device is running, and AI servers need huge amounts of it. Investors worry that more customers may now feel comfortable buying from ChangXin. That could mean more competition for Micron and SK Hynix. Micron's stock closed almost two percent lower on Monday, and it kept falling on Tuesday. But the move does not end other limits. Export controls still make it hard for ChangXin to buy advanced chipmaking equipment, and the department said it could add the company back to the list later. For people in the tech industry, this shows that memory supply and prices can depend on government decisions, not only on demand.",
   "key_terms": [
     {
-      "term": "estimated",
-      "meaning_zh": "估計"
+      "term": "shares",
+      "meaning_zh": "股票、股價"
     },
     {
-      "term": "capacity",
-      "meaning_zh": "產能"
+      "term": "working memory",
+      "meaning_zh": "工作記憶體（裝置運作時暫存資料的記憶體）"
     },
     {
-      "term": "extreme ultraviolet",
-      "meaning_zh": "極紫外光（EUV）"
+      "term": "investors",
+      "meaning_zh": "投資人"
     },
     {
-      "term": "patterns",
-      "meaning_zh": "圖案、線路圖形"
+      "term": "competition",
+      "meaning_zh": "競爭"
     },
     {
-      "term": "suppliers",
-      "meaning_zh": "供應商"
+      "term": "export controls",
+      "meaning_zh": "出口管制"
     },
     {
-      "term": "demand",
-      "meaning_zh": "需求"
+      "term": "chipmaking equipment",
+      "meaning_zh": "晶片製造設備"
     }
   ],
   "paragraphs": [
     {
-      "en": "A research group called Epoch AI has estimated how much of the world's most advanced chipmaking capacity goes to Nvidia. By the second quarter of next year, Nvidia's AI chips could use about eight to nine percent of all extreme ultraviolet capacity.",
-      "zh": "一家叫 Epoch AI 的研究機構，估算了全球最先進的晶片製造產能有多少是給 Nvidia 用的。到明年第二季，Nvidia 的 AI 晶片可能用掉全部極紫外光產能的大約 8% 到 9%。"
+      "en": "The United States Defense Department has removed China's biggest memory chip maker, ChangXin Memory, from a list of companies it links to China's military. The change was filed on Monday. After the news, shares of the American memory maker Micron and Korea's SK Hynix fell.",
+      "zh": "美國國防部把中國最大的記憶體晶片廠長鑫存儲，從它認定和中國軍方有關的企業名單中移除。這項變更在週一提出。消息出來後，美國記憶體廠美光和韓國 SK 海力士的股價都下跌。"
     },
     {
-      "en": "Extreme ultraviolet machines use a very short kind of light to print the tiniest patterns on chips. They are huge and very expensive, and only one company, the Dutch firm ASML, makes them. Every leading chip factory needs them.",
-      "zh": "極紫外光機台用波長非常短的光，在晶片上印出最微小的線路圖形。這種機台體積龐大、價格非常昂貴，全世界只有荷蘭公司 ASML 能製造。每一座最先進的晶圓廠都需要它。"
+      "en": "ChangXin makes DRAM. DRAM is the main working memory in computers, phones and servers. It holds data while a device is running, and AI servers need huge amounts of it.",
+      "zh": "長鑫生產的是 DRAM。DRAM 是電腦、手機和伺服器主要的工作記憶體，在裝置運作時暫存資料，而 AI 伺服器需要非常大量的 DRAM。"
     },
     {
-      "en": "The study found something surprising. More than half of Nvidia's share is not for its own processors. It is for the high bandwidth memory that sits next to them. The group said this is a model, not a number from Nvidia or its suppliers.",
-      "zh": "這份研究有個令人意外的發現：Nvidia 所占的產能中，一半以上不是用在它自己的處理器，而是用在旁邊搭配的高頻寬記憶體。研究機構也說明，這是模型推算的結果，不是 Nvidia 或供應商公布的數字。"
+      "en": "Investors worry that more customers may now feel comfortable buying from ChangXin. That could mean more competition for Micron and SK Hynix. Micron's stock closed almost two percent lower on Monday, and it kept falling on Tuesday.",
+      "zh": "投資人擔心，現在可能會有更多客戶願意向長鑫採購，美光和 SK 海力士面臨的競爭可能會變多。美光股價週一收盤跌了將近 2%，週二繼續下跌。"
     },
     {
-      "en": "ASML's chief executive has also said that the machines it plans to supply in 2027 and 2028 will not fully meet customer demand. For people in the tech industry, this means AI demand could keep advanced chip and memory capacity tight for the next two years.",
-      "zh": "ASML 執行長也表示，公司計畫在 2027 和 2028 年供應的機台，無法完全滿足客戶的需求。對科技業的人來說，這代表 AI 需求可能讓先進晶片和記憶體的產能在未來兩年都很吃緊。"
+      "en": "But the move does not end other limits. Export controls still make it hard for ChangXin to buy advanced chipmaking equipment, and the department said it could add the company back to the list later. For people in the tech industry, this shows that memory supply and prices can depend on government decisions, not only on demand.",
+      "zh": "不過這次移除並沒有取消其他限制。出口管制仍然讓長鑫很難買到先進的晶片製造設備，國防部也表示之後可能再把它列回名單。對科技業的人來說，這說明記憶體的供應和價格，不只看需求，也可能受政府決定影響。"
     }
   ]
 }
