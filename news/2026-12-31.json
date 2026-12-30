@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-31",
+  "headline": "Chinese chip designer Moore Threads unveils a new AI training chip days before new American export rules take effect",
+  "source_name": "Fortune",
+  "source_url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect",
+  "summary_zh": "中國 GPU 設計公司摩爾線程在北京發表新一代 AI 訓練晶片 MTT S6000，宣稱算力是上一代的三倍；發表時間就在美國新的出口管制 1 月 1 日生效前幾天。",
+  "brief": "A Chinese chip designer called Moore Threads has shown a new chip for artificial intelligence. It is called the S six thousand, and the company presented it at an event in Beijing on Tuesday. The launch came just days before new American export controls take effect on January first. The new chip is made for training. Training means teaching an AI model by showing it huge amounts of data. It needs thousands of powerful chips working together for weeks. Today, most of that work runs on Nvidia chips. Moore Threads says the new chip has three times the AI computing power of its last model. It also says a system with two hundred fifty six of these chips trained an AI model slightly faster than a system from a foreign rival. But it did not share full test details, and a company filing said it has no sales revenue from the chip yet. For people in the tech industry, this shows that China is pushing hard to build its own AI chips, which could change who buys from whom in the years ahead.",
+  "key_terms": [
+    {
+      "term": "export controls",
+      "meaning_zh": "出口管制"
+    },
+    {
+      "term": "take effect",
+      "meaning_zh": "生效"
+    },
+    {
+      "term": "training",
+      "meaning_zh": "（AI 模型的）訓練"
+    },
+    {
+      "term": "computing power",
+      "meaning_zh": "運算能力、算力"
+    },
+    {
+      "term": "rival",
+      "meaning_zh": "競爭對手"
+    },
+    {
+      "term": "revenue",
+      "meaning_zh": "營收"
+    }
+  ],
+  "paragraphs": [
+    {
+      "en": "A Chinese chip designer called Moore Threads has shown a new chip for artificial intelligence. It is called the S six thousand, and the company presented it at an event in Beijing on Tuesday. The launch came just days before new American export controls take effect on January first.",
+      "zh": "中國晶片設計公司摩爾線程發表了一款新的人工智慧晶片，名叫 S6000，週二在北京的活動上亮相。發表時間就在美國新的出口管制 1 月 1 日生效前幾天。"
+    },
+    {
+      "en": "The new chip is made for training. Training means teaching an AI model by showing it huge amounts of data. It needs thousands of powerful chips working together for weeks. Today, most of that work runs on Nvidia chips.",
+      "zh": "這款新晶片是做「訓練」用的。訓練就是讓 AI 模型看大量資料、從中學習，需要成千上萬顆高效能晶片一起運作好幾週。目前這類工作大多是用 Nvidia 的晶片。"
+    },
+    {
+      "en": "Moore Threads says the new chip has three times the AI computing power of its last model. It also says a system with two hundred fifty six of these chips trained an AI model slightly faster than a system from a foreign rival. But it did not share full test details, and a company filing said it has no sales revenue from the chip yet.",
+      "zh": "摩爾線程表示，新晶片的 AI 算力是上一代的三倍。它也說，用 256 顆這種晶片組成的系統，訓練 AI 模型的速度比一家外國競爭對手的系統稍微快一點。不過公司沒有公開完整的測試細節，而且公司的申報文件顯示，這款晶片目前還沒有銷售營收。"
+    },
+    {
+      "en": "For people in the tech industry, this shows that China is pushing hard to build its own AI chips, which could change who buys from whom in the years ahead.",
+      "zh": "對科技業的人來說，這說明中國正全力發展自己的 AI 晶片，未來幾年誰向誰採購的局面可能會因此改變。"
+    }
+  ]
+}

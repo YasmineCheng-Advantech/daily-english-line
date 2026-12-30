@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-30",
-  "headline": "Micron and SK Hynix shares fall after the Pentagon drops China's top memory maker from a military list",
-  "source_name": "Benzinga",
-  "source_url": "https://www.benzinga.com/markets/tech/26/12/64469744/micron-sk-hynix-shares-slide-as-pentagon-removes-chinese-biggest-dram-chipmaker-cxmt-from-military-blacklist",
-  "summary_zh": "美國國防部把中國最大的 DRAM 記憶體廠長鑫存儲從「中國軍方關聯企業」名單移除，美光和 SK 海力士股價應聲下跌；不過出口管制仍在，長鑫還是很難買到先進設備。",
-  "brief": "The United States Defense Department has removed China's biggest memory chip maker, ChangXin Memory, from a list of companies it links to China's military. The change was filed on Monday. After the news, shares of the American memory maker Micron and Korea's SK Hynix fell. ChangXin makes DRAM. DRAM is the main working memory in computers, phones and servers. It holds data while a device is running, and AI servers need huge amounts of it. Investors worry that more customers may now feel comfortable buying from ChangXin. That could mean more competition for Micron and SK Hynix. Micron's stock closed almost two percent lower on Monday, and it kept falling on Tuesday. But the move does not end other limits. Export controls still make it hard for ChangXin to buy advanced chipmaking equipment, and the department said it could add the company back to the list later. For people in the tech industry, this shows that memory supply and prices can depend on government decisions, not only on demand.",
+  "date": "2026-12-31",
+  "headline": "Chinese chip designer Moore Threads unveils a new AI training chip days before new American export rules take effect",
+  "source_name": "Fortune",
+  "source_url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect",
+  "summary_zh": "中國 GPU 設計公司摩爾線程在北京發表新一代 AI 訓練晶片 MTT S6000，宣稱算力是上一代的三倍；發表時間就在美國新的出口管制 1 月 1 日生效前幾天。",
+  "brief": "A Chinese chip designer called Moore Threads has shown a new chip for artificial intelligence. It is called the S six thousand, and the company presented it at an event in Beijing on Tuesday. The launch came just days before new American export controls take effect on January first. The new chip is made for training. Training means teaching an AI model by showing it huge amounts of data. It needs thousands of powerful chips working together for weeks. Today, most of that work runs on Nvidia chips. Moore Threads says the new chip has three times the AI computing power of its last model. It also says a system with two hundred fifty six of these chips trained an AI model slightly faster than a system from a foreign rival. But it did not share full test details, and a company filing said it has no sales revenue from the chip yet. For people in the tech industry, this shows that China is pushing hard to build its own AI chips, which could change who buys from whom in the years ahead.",
   "key_terms": [
-    {
-      "term": "shares",
-      "meaning_zh": "股票、股價"
-    },
-    {
-      "term": "working memory",
-      "meaning_zh": "工作記憶體（裝置運作時暫存資料的記憶體）"
-    },
-    {
-      "term": "investors",
-      "meaning_zh": "投資人"
-    },
-    {
-      "term": "competition",
-      "meaning_zh": "競爭"
-    },
     {
       "term": "export controls",
       "meaning_zh": "出口管制"
     },
     {
-      "term": "chipmaking equipment",
-      "meaning_zh": "晶片製造設備"
+      "term": "take effect",
+      "meaning_zh": "生效"
+    },
+    {
+      "term": "training",
+      "meaning_zh": "（AI 模型的）訓練"
+    },
+    {
+      "term": "computing power",
+      "meaning_zh": "運算能力、算力"
+    },
+    {
+      "term": "rival",
+      "meaning_zh": "競爭對手"
+    },
+    {
+      "term": "revenue",
+      "meaning_zh": "營收"
     }
   ],
   "paragraphs": [
     {
-      "en": "The United States Defense Department has removed China's biggest memory chip maker, ChangXin Memory, from a list of companies it links to China's military. The change was filed on Monday. After the news, shares of the American memory maker Micron and Korea's SK Hynix fell.",
-      "zh": "美國國防部把中國最大的記憶體晶片廠長鑫存儲，從它認定和中國軍方有關的企業名單中移除。這項變更在週一提出。消息出來後，美國記憶體廠美光和韓國 SK 海力士的股價都下跌。"
+      "en": "A Chinese chip designer called Moore Threads has shown a new chip for artificial intelligence. It is called the S six thousand, and the company presented it at an event in Beijing on Tuesday. The launch came just days before new American export controls take effect on January first.",
+      "zh": "中國晶片設計公司摩爾線程發表了一款新的人工智慧晶片，名叫 S6000，週二在北京的活動上亮相。發表時間就在美國新的出口管制 1 月 1 日生效前幾天。"
     },
     {
-      "en": "ChangXin makes DRAM. DRAM is the main working memory in computers, phones and servers. It holds data while a device is running, and AI servers need huge amounts of it.",
-      "zh": "長鑫生產的是 DRAM。DRAM 是電腦、手機和伺服器主要的工作記憶體，在裝置運作時暫存資料，而 AI 伺服器需要非常大量的 DRAM。"
+      "en": "The new chip is made for training. Training means teaching an AI model by showing it huge amounts of data. It needs thousands of powerful chips working together for weeks. Today, most of that work runs on Nvidia chips.",
+      "zh": "這款新晶片是做「訓練」用的。訓練就是讓 AI 模型看大量資料、從中學習，需要成千上萬顆高效能晶片一起運作好幾週。目前這類工作大多是用 Nvidia 的晶片。"
     },
     {
-      "en": "Investors worry that more customers may now feel comfortable buying from ChangXin. That could mean more competition for Micron and SK Hynix. Micron's stock closed almost two percent lower on Monday, and it kept falling on Tuesday.",
-      "zh": "投資人擔心，現在可能會有更多客戶願意向長鑫採購，美光和 SK 海力士面臨的競爭可能會變多。美光股價週一收盤跌了將近 2%，週二繼續下跌。"
+      "en": "Moore Threads says the new chip has three times the AI computing power of its last model. It also says a system with two hundred fifty six of these chips trained an AI model slightly faster than a system from a foreign rival. But it did not share full test details, and a company filing said it has no sales revenue from the chip yet.",
+      "zh": "摩爾線程表示，新晶片的 AI 算力是上一代的三倍。它也說，用 256 顆這種晶片組成的系統，訓練 AI 模型的速度比一家外國競爭對手的系統稍微快一點。不過公司沒有公開完整的測試細節，而且公司的申報文件顯示，這款晶片目前還沒有銷售營收。"
     },
     {
-      "en": "But the move does not end other limits. Export controls still make it hard for ChangXin to buy advanced chipmaking equipment, and the department said it could add the company back to the list later. For people in the tech industry, this shows that memory supply and prices can depend on government decisions, not only on demand.",
-      "zh": "不過這次移除並沒有取消其他限制。出口管制仍然讓長鑫很難買到先進的晶片製造設備，國防部也表示之後可能再把它列回名單。對科技業的人來說，這說明記憶體的供應和價格，不只看需求，也可能受政府決定影響。"
+      "en": "For people in the tech industry, this shows that China is pushing hard to build its own AI chips, which could change who buys from whom in the years ahead.",
+      "zh": "對科技業的人來說，這說明中國正全力發展自己的 AI 晶片，未來幾年誰向誰採購的局面可能會因此改變。"
     }
   ]
 }
