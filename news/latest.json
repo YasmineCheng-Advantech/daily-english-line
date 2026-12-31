@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-31",
-  "headline": "Chinese chip designer Moore Threads unveils a new AI training chip days before new American export rules take effect",
-  "source_name": "Fortune",
-  "source_url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect",
-  "summary_zh": "中國 GPU 設計公司摩爾線程在北京發表新一代 AI 訓練晶片 MTT S6000，宣稱算力是上一代的三倍；發表時間就在美國新的出口管制 1 月 1 日生效前幾天。",
-  "brief": "A Chinese chip designer called Moore Threads has shown a new chip for artificial intelligence. It is called the S six thousand, and the company presented it at an event in Beijing on Tuesday. The launch came just days before new American export controls take effect on January first. The new chip is made for training. Training means teaching an AI model by showing it huge amounts of data. It needs thousands of powerful chips working together for weeks. Today, most of that work runs on Nvidia chips. Moore Threads says the new chip has three times the AI computing power of its last model. It also says a system with two hundred fifty six of these chips trained an AI model slightly faster than a system from a foreign rival. But it did not share full test details, and a company filing said it has no sales revenue from the chip yet. For people in the tech industry, this shows that China is pushing hard to build its own AI chips, which could change who buys from whom in the years ahead.",
+  "date": "2027-01-01",
+  "headline": "Thailand plans talks with the United States after shipments of advanced AI chips are paused",
+  "source_name": "The Star",
+  "source_url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/30/thailand-plans-us-talks-over-stalled-advanced-chip-shipments",
+  "summary_zh": "晶片供應商暫停出貨先進 AI 晶片給泰國買家，影響泰國的資料中心投資計畫；泰國準備和美國談判，希望證明自己的規定能防止晶片被轉運到中國。",
+  "brief": "Thailand is getting ready to hold talks with the United States after chip suppliers stopped sending advanced AI chips that Thai buyers had ordered. Thai officials say the pause is already hurting some planned investments in data centers. A data center is a large building full of servers. Companies use them to store data and run online services, and today many are built to run AI. Without the newest AI chips, these projects are hard to finish. The pause is linked to American export rules. Since November, sellers have needed a license, which is official permission from the government, to ship some advanced chips to Thailand, Malaysia, Indonesia, Singapore and Brazil. Washington worries that chips could be sent on to China. Thailand wants to show that its own rules can stop that. Malaysia has already started its own talks. For people in the tech industry, this shows that selling AI chips and servers in Southeast Asia now depends on export licenses, not only on customer demand.",
   "key_terms": [
     {
-      "term": "export controls",
-      "meaning_zh": "出口管制"
+      "term": "suppliers",
+      "meaning_zh": "供應商"
     },
     {
-      "term": "take effect",
-      "meaning_zh": "生效"
+      "term": "investments",
+      "meaning_zh": "投資（案）"
     },
     {
-      "term": "training",
-      "meaning_zh": "（AI 模型的）訓練"
+      "term": "data center",
+      "meaning_zh": "資料中心"
     },
     {
-      "term": "computing power",
-      "meaning_zh": "運算能力、算力"
+      "term": "license",
+      "meaning_zh": "許可證、執照"
     },
     {
-      "term": "rival",
-      "meaning_zh": "競爭對手"
+      "term": "official permission",
+      "meaning_zh": "官方許可"
     },
     {
-      "term": "revenue",
-      "meaning_zh": "營收"
+      "term": "Southeast Asia",
+      "meaning_zh": "東南亞"
     }
   ],
   "paragraphs": [
     {
-      "en": "A Chinese chip designer called Moore Threads has shown a new chip for artificial intelligence. It is called the S six thousand, and the company presented it at an event in Beijing on Tuesday. The launch came just days before new American export controls take effect on January first.",
-      "zh": "中國晶片設計公司摩爾線程發表了一款新的人工智慧晶片，名叫 S6000，週二在北京的活動上亮相。發表時間就在美國新的出口管制 1 月 1 日生效前幾天。"
+      "en": "Thailand is getting ready to hold talks with the United States after chip suppliers stopped sending advanced AI chips that Thai buyers had ordered. Thai officials say the pause is already hurting some planned investments in data centers.",
+      "zh": "晶片供應商停止出貨泰國買家訂購的先進 AI 晶片後，泰國正準備和美國展開談判。泰國官員表示，這次暫停出貨已經影響到一些規劃中的資料中心投資案。"
     },
     {
-      "en": "The new chip is made for training. Training means teaching an AI model by showing it huge amounts of data. It needs thousands of powerful chips working together for weeks. Today, most of that work runs on Nvidia chips.",
-      "zh": "這款新晶片是做「訓練」用的。訓練就是讓 AI 模型看大量資料、從中學習，需要成千上萬顆高效能晶片一起運作好幾週。目前這類工作大多是用 Nvidia 的晶片。"
+      "en": "A data center is a large building full of servers. Companies use them to store data and run online services, and today many are built to run AI. Without the newest AI chips, these projects are hard to finish.",
+      "zh": "資料中心是放滿伺服器的大型建築，企業用它來儲存資料、提供線上服務，現在很多資料中心是為了跑 AI 而蓋的。少了最新的 AI 晶片，這些計畫就很難完成。"
     },
     {
-      "en": "Moore Threads says the new chip has three times the AI computing power of its last model. It also says a system with two hundred fifty six of these chips trained an AI model slightly faster than a system from a foreign rival. But it did not share full test details, and a company filing said it has no sales revenue from the chip yet.",
-      "zh": "摩爾線程表示，新晶片的 AI 算力是上一代的三倍。它也說，用 256 顆這種晶片組成的系統，訓練 AI 模型的速度比一家外國競爭對手的系統稍微快一點。不過公司沒有公開完整的測試細節，而且公司的申報文件顯示，這款晶片目前還沒有銷售營收。"
+      "en": "The pause is linked to American export rules. Since November, sellers have needed a license, which is official permission from the government, to ship some advanced chips to Thailand, Malaysia, Indonesia, Singapore and Brazil. Washington worries that chips could be sent on to China. Thailand wants to show that its own rules can stop that. Malaysia has already started its own talks.",
+      "zh": "這次暫停出貨和美國的出口規定有關。從去年十一月起，賣方要把某些先進晶片運到泰國、馬來西亞、印尼、新加坡和巴西，都需要政府的官方許可，也就是許可證。美國擔心晶片會被轉運到中國，泰國則想證明自己的規定能阻止這種情況。馬來西亞已經先和美國展開談判。"
     },
     {
-      "en": "For people in the tech industry, this shows that China is pushing hard to build its own AI chips, which could change who buys from whom in the years ahead.",
-      "zh": "對科技業的人來說，這說明中國正全力發展自己的 AI 晶片，未來幾年誰向誰採購的局面可能會因此改變。"
+      "en": "For people in the tech industry, this shows that selling AI chips and servers in Southeast Asia now depends on export licenses, not only on customer demand.",
+      "zh": "對科技業的人來說，這說明現在要在東南亞賣 AI 晶片和伺服器，不只要看客戶需求，還要看能不能拿到出口許可。"
     }
   ]
 }
