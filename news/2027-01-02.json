@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-02",
+  "headline": "South Korea's exports hit a record in December as chip sales more than triple",
+  "source_name": "The Korea Times",
+  "source_url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales",
+  "summary_zh": "韓國 12 月出口創下單月新高約 1,413 億美元，半導體出口年增 258.5%、達 744.5 億美元，占出口一半以上；2026 全年出口首度突破 1 兆美元。",
+  "brief": "South Korea sold more goods to the world in December than in any month before. Exports reached about one hundred forty one billion dollars. That is more than double the level of December last year. Chips drove most of this growth. Chip exports rose about two hundred fifty eight percent year on year, to almost seventy four and a half billion dollars. Year on year means compared with the same month one year before. Chips made up more than half of all of Korea's exports that month. The main reason is demand from AI data centers, which need huge amounts of memory. For the whole year, South Korea's exports passed one trillion dollars for the first time. But higher memory prices also hurt some products, and exports of display panels and wireless equipment fell. The government warned that 2027 could be harder, as protectionism grows in the United States and Europe. For people in the tech industry, this shows how strong the AI memory boom is, and how much it is lifting Korea's chip makers.",
+  "key_terms": [
+    {
+      "term": "exports",
+      "meaning_zh": "出口（額）"
+    },
+    {
+      "term": "year on year",
+      "meaning_zh": "年增、和去年同期相比"
+    },
+    {
+      "term": "data centers",
+      "meaning_zh": "資料中心"
+    },
+    {
+      "term": "display panels",
+      "meaning_zh": "顯示面板"
+    },
+    {
+      "term": "protectionism",
+      "meaning_zh": "保護主義"
+    },
+    {
+      "term": "boom",
+      "meaning_zh": "熱潮、榮景"
+    }
+  ],
+  "paragraphs": [
+    {
+      "en": "South Korea sold more goods to the world in December than in any month before. Exports reached about one hundred forty one billion dollars. That is more than double the level of December last year.",
+      "zh": "韓國 12 月賣到全世界的商品，比以往任何一個月都多。出口金額達到大約 1,410 億美元，是前一年 12 月的兩倍多。"
+    },
+    {
+      "en": "Chips drove most of this growth. Chip exports rose about two hundred fifty eight percent year on year, to almost seventy four and a half billion dollars. Year on year means compared with the same month one year before. Chips made up more than half of all of Korea's exports that month.",
+      "zh": "這波成長主要靠晶片。晶片出口年增大約 258%，達到將近 745 億美元。「年增」的意思是和前一年同一個月相比。那個月晶片占了韓國全部出口的一半以上。"
+    },
+    {
+      "en": "The main reason is demand from AI data centers, which need huge amounts of memory. For the whole year, South Korea's exports passed one trillion dollars for the first time. But higher memory prices also hurt some products, and exports of display panels and wireless equipment fell.",
+      "zh": "主要原因是 AI 資料中心的需求，它們需要大量的記憶體。韓國全年出口也首度突破 1 兆美元。不過記憶體漲價也拖累了一些產品，顯示面板和無線通訊設備的出口都下滑。"
+    },
+    {
+      "en": "The government warned that 2027 could be harder, as protectionism grows in the United States and Europe. For people in the tech industry, this shows how strong the AI memory boom is, and how much it is lifting Korea's chip makers.",
+      "zh": "韓國政府警告，隨著美國和歐洲的保護主義升溫，2027 年可能會比較辛苦。對科技業的人來說，這顯示 AI 帶動的記憶體熱潮有多強，也讓韓國晶片廠大幅受惠。"
+    }
+  ]
+}
